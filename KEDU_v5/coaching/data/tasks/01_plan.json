@@ -1,0 +1,89 @@
+{
+  "id": "PLAN_MIN5_V2",
+  "version": "2",
+  "title": "앞으로의 생활 습관과 학습 계획",
+  "genre": "personal_plan",
+  "instruction": "앞으로의 생활 습관이나 학습 계획을 5문장 이상으로 쓰세요. 계획을 세운 이유, 실천 방법, 앞으로의 일정이나 예정된 일을 포함하세요. ‘규칙적’, ‘미루다’, ‘세우다’, ‘예정’, ‘짜다’를 모두 문맥에 맞게 사용하세요. 쉬운 문장으로 차례대로 쓰고 조사, 어미, 띄어쓰기도 확인하세요. 같은 내용을 반복하여 문장 수만 늘리지 않아도 됩니다.",
+  "targets": [
+    "규칙적",
+    "미루다",
+    "세우다",
+    "예정",
+    "짜다"
+  ],
+  "goals": [
+    {
+      "id": "vocab.regular",
+      "domain": "vocabulary",
+      "label": "규칙적",
+      "description": "규칙적를 문맥에 맞게 사용하기. 활용형도 허용하며 단어 존재만으로 판정하지 않는다."
+    },
+    {
+      "id": "vocab.postpone",
+      "domain": "vocabulary",
+      "label": "미루다",
+      "description": "미루다를 문맥에 맞게 사용하기. 활용형도 허용하며 단어 존재만으로 판정하지 않는다."
+    },
+    {
+      "id": "vocab.plan",
+      "domain": "vocabulary",
+      "label": "세우다",
+      "description": "세우다를 문맥에 맞게 사용하기. 활용형도 허용하며 단어 존재만으로 판정하지 않는다."
+    },
+    {
+      "id": "vocab.scheduled",
+      "domain": "vocabulary",
+      "label": "예정",
+      "description": "예정를 문맥에 맞게 사용하기. 활용형도 허용하며 단어 존재만으로 판정하지 않는다."
+    },
+    {
+      "id": "vocab.timetable",
+      "domain": "vocabulary",
+      "label": "짜다",
+      "description": "짜다를 문맥에 맞게 사용하기. 활용형도 허용하며 단어 존재만으로 판정하지 않는다."
+    },
+    {
+      "id": "grammar.particle",
+      "domain": "grammar",
+      "label": "조사 사용",
+      "description": "문맥에 맞는 조사를 사용하여 장소와 행동의 관계를 표현하기."
+    },
+    {
+      "id": "grammar.spelling",
+      "domain": "grammar",
+      "label": "표기와 띄어쓰기",
+      "description": "맞춤법과 띄어쓰기를 확인하기."
+    },
+    {
+      "id": "writing.reason",
+      "domain": "writing",
+      "label": "계획을 세운 이유",
+      "description": "계획을 세운 이유를 설명하기."
+    },
+    {
+      "id": "writing.method",
+      "domain": "writing",
+      "label": "실천 방법",
+      "description": "계획을 실천할 구체적인 방법을 설명하기."
+    },
+    {
+      "id": "writing.schedule",
+      "domain": "writing",
+      "label": "앞으로의 일정",
+      "description": "앞으로의 일정이나 예정된 일을 설명하기."
+    }
+  ],
+  "min_sentences": 5,
+  "max_sentences": null,
+  "length_policy": "guidance",
+  "length_declared_in_instruction": true,
+  "source_ids": [
+    "concept_3A_0054",
+    "concept_3A_0055",
+    "concept_3A_0056",
+    "concept_3A_0057",
+    "concept_3A_0058"
+  ],
+  "rubric_id": null,
+  "learner_level": "교재 3A"
+}

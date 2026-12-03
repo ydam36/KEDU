@@ -1,0 +1,66 @@
+{
+  "status": "illustrative_not_complete",
+  "note": "예시 형태 목록은 전체 활용 규칙이나 불규칙 활용 검사기를 대신하지 않는다. 문법 문자열 포함 여부만으로 의미의 적합성을 판정하지 않는다.",
+  "cards": [
+    {
+      "grammar_id": "GCOND_PURPOSE",
+      "notation": "-(으)려면",
+      "function": "의도한 일을 이루기 위한 조건·방법",
+      "predicate": "의도적 행위 동사",
+      "forms": [
+        {
+          "lemma": "가다",
+          "surface": "가려면"
+        },
+        {
+          "lemma": "먹다",
+          "surface": "먹으려면"
+        },
+        {
+          "lemma": "만들다",
+          "surface": "만들려면"
+        }
+      ]
+    },
+    {
+      "grammar_id": "GCOND_SUFFICIENCY",
+      "notation": "-(으)면 되다",
+      "function": "방법·조건의 충분성",
+      "predicate": "문맥에 적합한 행위 동사",
+      "forms": [
+        {
+          "lemma": "가다",
+          "surface": "가면 돼요"
+        },
+        {
+          "lemma": "먹다",
+          "surface": "먹으면 돼요"
+        },
+        {
+          "lemma": "살다",
+          "surface": "살면 돼요"
+        }
+      ]
+    },
+    {
+      "grammar_id": "GCOND_PROHIBITION",
+      "notation": "-(으)면 안 되다",
+      "function": "금지",
+      "predicate": "금지 가능한 행위 동사",
+      "forms": [
+        {
+          "lemma": "하다",
+          "surface": "하면 안 돼요"
+        },
+        {
+          "lemma": "먹다",
+          "surface": "먹으면 안 돼요"
+        },
+        {
+          "lemma": "놀다",
+          "surface": "놀면 안 돼요"
+        }
+      ]
+    }
+  ]
+}

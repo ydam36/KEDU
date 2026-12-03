@@ -1,0 +1,490 @@
+{
+  "version": "0.1.0",
+  "status": "design_draft",
+  "source_document": "https://docs.google.com/document/d/1Jtfw0yZmsZaqnO9PDCYbeZQer6rHFw70pjoP_wYEoJo",
+  "source_checked": "2026-11-19",
+  "classification_policy": {
+    "exclusive": false,
+    "note": "G·W는 기존 교육적 분류명이다. 응답 형식·제시 자료·수행 절차가 섞여 있어 category_codes는 복수 값을 허용한다. W1~W4는 도움·절차, W5~W8은 과제 특성을 강조한다. V1·V2는 신규 제안 코드이다."
+  },
+  "category_count": 19,
+  "categories": [
+    {
+      "code": "G1",
+      "name_ko": "알맞은 문법 선택",
+      "domain": "grammar",
+      "operations": [
+        "select_grammar"
+      ],
+      "response_unit": "word_or_phrase",
+      "support": [
+        "options",
+        "context"
+      ],
+      "invariant": "문맥에 맞는 문법 표현을 고르는 선택 작업을 유지한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "문맥에 맞는 문법 표현을 보기에서 고른다.\n예: “저는 … 해외여행을 가고 싶어요 / 가고 싶어 해요.”\n하위형: 인칭에 따른 표현 선택, -던/-은 구별 등.",
+      "source_refs": [
+        "3A 익힘책 40쪽",
+        "3B 연습문제 43쪽 2번"
+      ]
+    },
+    {
+      "code": "G2",
+      "name_ko": "활용표 완성",
+      "domain": "grammar",
+      "operations": [
+        "inflect"
+      ],
+      "response_unit": "table_cells",
+      "support": [
+        "lemma",
+        "table"
+      ],
+      "invariant": "기본형과 목표 형태의 행·열 대응을 유지한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "기본형을 목표 문법 형태로 바꾸어 표에 채운다.\n예: 가다 → 간다 / 가지 않는다.\n품사, 받침 유무, 불규칙 활용, 긍정·부정 형태를 함께 연습한다.",
+      "source_refs": [
+        "3A 익힘책 78쪽",
+        "3A 본교재 82쪽"
+      ]
+    },
+    {
+      "code": "G3",
+      "name_ko": "제시어 활용 빈칸 완성",
+      "domain": "grammar",
+      "operations": [
+        "inflect",
+        "fill_blank"
+      ],
+      "response_unit": "word_or_phrase",
+      "support": [
+        "lemma_per_item"
+      ],
+      "invariant": "문항마다 사용할 기본형을 지정한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "각 문항에 주어진 기본형을 활용해 문장의 빈칸을 채운다.\n예: “옷을 ___ 영수증을 가지고 오세요. (환불하다)” → 환불하려면.\n정해진 단어에 목표 문법을 붙이는 것이 중심이다.",
+      "source_refs": [
+        "3A 본교재 24쪽"
+      ]
+    },
+    {
+      "code": "G4",
+      "name_ko": "단어 선택 후 활용",
+      "domain": "grammar",
+      "operations": [
+        "select_word",
+        "inflect",
+        "fill_blank"
+      ],
+      "response_unit": "word_or_phrase",
+      "support": [
+        "shared_word_bank"
+      ],
+      "invariant": "단어 선택과 활용을 모두 요구한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "단어 목록에서 문맥에 맞는 단어를 고르고 목표 문법 형태로 바꾼다.\n예: 만들다·사귀다·사다·타다 중 선택하여 -으려면/-려면 문장 완성.\n단어 선택과 문법 활용을 함께 요구한다.",
+      "source_refs": [
+        "3A 익힘책 17쪽"
+      ]
+    },
+    {
+      "code": "G5",
+      "name_ko": "연결 후 문장 구성",
+      "domain": "grammar",
+      "operations": [
+        "match_meaning",
+        "compose_sentence"
+      ],
+      "response_unit": "sentence",
+      "support": [
+        "unmatched_fragments"
+      ],
+      "invariant": "앞뒤 의미를 연결한 뒤 목표 문법으로 문장을 만든다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "어울리는 앞뒤 내용을 연결하고 목표 문법으로 한 문장을 만든다.\n예: 눈이 와서 + 길이 미끄럽다 → “눈이 와서 길이 미끄러워졌어요.”\n의미 관계를 판단한 뒤 필요한 형태를 바꾼다.",
+      "source_refs": [
+        "3A 연습문제 23쪽",
+        "3A 익힘책 18쪽"
+      ]
+    },
+    {
+      "code": "G6",
+      "name_ko": "문장 변환",
+      "domain": "grammar",
+      "operations": [
+        "transform"
+      ],
+      "response_unit": "sentence_or_passage",
+      "support": [
+        "source_text"
+      ],
+      "invariant": "핵심 명제와 지정한 인칭·시제·인용 관계를 보존하여 변환한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "주어진 문장의 내용을 유지하면서 문체나 문법 구조를 바꾼다.\n하위형 ① 합니다체 → 한다체 ② 직접 인용 → 간접 인용 ③ 상황 설명 → 관형절이 들어간 문장.\n예: “떡볶이를 … 자주 먹어요.” → “… 자주 먹는다고 했다.”",
+      "source_refs": [
+        "3A 익힘책 79쪽",
+        "3B 익힘책 101~104쪽",
+        "3B 연습문제 43쪽 1번"
+      ]
+    },
+    {
+      "code": "G7",
+      "name_ko": "대화 완성",
+      "domain": "grammar",
+      "operations": [
+        "complete_dialogue"
+      ],
+      "response_unit": "word_phrase_or_turn",
+      "support": [
+        "dialogue_context"
+      ],
+      "invariant": "대화 차례와 빈칸이 놓인 발화를 명시한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "앞뒤 발화를 읽고 질문이나 응답의 빈칸을 목표 문법으로 채운다.\n예: 도서관에 가자는 제안에 “거기는 너무 멀잖아.”라고 응답.\n형태뿐 아니라 발화 사이의 관계를 고려한다.",
+      "source_refs": [
+        "3A 연습문제 14쪽",
+        "3A 본교재 107쪽"
+      ]
+    },
+    {
+      "code": "G8",
+      "name_ko": "이야기나 글 속 문법 완성",
+      "domain": "grammar",
+      "operations": [
+        "complete_connected_text"
+      ],
+      "response_unit": "word_phrase_or_sentence",
+      "support": [
+        "passage_or_sequence"
+      ],
+      "invariant": "이미 제시된 이야기의 연결성을 보존하며 문법을 적용한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "하나의 짧은 글이나 연속 장면 안에서 목표 문법을 반복 적용한다.\n예: 축구 응원 이야기에서 -도록으로 빈칸 채우기; 그림 순서에 따라 -는 중에 사용하기.\n글 전체를 창작하는 과제와 구별한다.",
+      "source_refs": [
+        "3B 연습문제 15쪽 2번",
+        "3B 연습문제 27쪽"
+      ]
+    },
+    {
+      "code": "G9",
+      "name_ko": "정보나 경험을 활용한 문장 생성",
+      "domain": "grammar",
+      "operations": [
+        "compose_sentence"
+      ],
+      "response_unit": "sentence",
+      "support": [
+        "table_picture_or_personal_information"
+      ],
+      "invariant": "주어진 정보 또는 자기 정보를 목표 문법을 포함한 문장으로 표현한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "표·그림·자신의 경험을 바탕으로 목표 문법이 들어간 문장을 쓴다.\n예: 하고 싶은 일과 필요한 행동을 -으려면으로 표현하기; 자신의 성향을 -는 편이다로 쓰기.\n정해진 정보 기반과 개인화된 응답으로 세분할 수 있다.",
+      "source_refs": [
+        "3A 연습문제 9쪽 2번",
+        "3A 연습문제 11쪽",
+        "3A 연습문제 48쪽 2번"
+      ]
+    },
+    {
+      "code": "W1",
+      "name_ko": "선택형 글 완성",
+      "domain": "writing",
+      "operations": [
+        "select_information",
+        "complete_text"
+      ],
+      "response_unit": "words_in_text",
+      "support": [
+        "word_bank",
+        "text_frame"
+      ],
+      "invariant": "글의 구조와 빈칸의 정보 역할을 유지한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "단어·정보를 골라 안내문이나 모범 글의 빈칸에 넣는다.\n예: 동호회명, 회장, 일정, 장소, 회비를 골라 모임 안내 글 완성.\n글 전체의 구성과 정보가 들어갈 위치를 익히는 준비 단계다.",
+      "source_refs": [
+        "3A 익힘책 26쪽 1번"
+      ]
+    },
+    {
+      "code": "W2",
+      "name_ko": "제시어와 문장 틀로 글 완성",
+      "domain": "writing",
+      "operations": [
+        "expand_cues",
+        "complete_text"
+      ],
+      "response_unit": "connected_sentences",
+      "support": [
+        "word_or_phrase_cues",
+        "text_frame"
+      ],
+      "invariant": "제시어를 문장으로 만들고 글의 틀 안에서 연결한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "제시된 단어·구를 문장으로 바꾸어 정해진 글의 틀을 채운다.\n예: 떡볶이의 재료와 조리 동작을 이용해 “먼저 …”로 이어지는 글 작성.\n문장 만들기와 문장 사이 연결을 함께 연습한다.",
+      "source_refs": [
+        "3B 익힘책 67쪽",
+        "3B 본교재 73쪽"
+      ]
+    },
+    {
+      "code": "W3",
+      "name_ko": "메모나 개요를 글로 확장",
+      "domain": "writing",
+      "operations": [
+        "expand_notes",
+        "organize_text"
+      ],
+      "response_unit": "text",
+      "support": [
+        "provided_notes"
+      ],
+      "invariant": "제공된 메모의 필수 정보를 보존하여 글로 확장한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "내용 요소별로 정리된 메모를 연결된 문장과 글로 바꾼다.\n예: 언제·무슨 일·느낀 점·이후의 일을 보고 “잊지 못할 순간” 쓰기.\n정보의 순서와 연결 표현을 선택하는 것이 중심이다.",
+      "source_refs": [
+        "3A 익힘책 47쪽",
+        "3A 익힘책 127쪽"
+      ]
+    },
+    {
+      "code": "W4",
+      "name_ko": "질문에 답한 뒤 자기 글쓰기",
+      "domain": "writing",
+      "operations": [
+        "answer_planning_questions",
+        "compose_text"
+      ],
+      "response_unit": "planning_answers_and_text",
+      "support": [
+        "planning_questions"
+      ],
+      "invariant": "자기 내용을 정리하는 단계와 글을 쓰는 단계를 모두 유지한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "질문으로 자신의 경험·생각을 먼저 정리하고 이를 한 편의 글로 구성한다.\n예: 친구의 첫인상, 실제 성격, 함께한 추억을 정리한 뒤 친구 소개 글 쓰기.\n주어진 사실을 옮기는 W3보다 내용 선택의 자유가 크다.",
+      "source_refs": [
+        "3A 익힘책 182~183쪽",
+        "3A 익힘책 145~146쪽"
+      ]
+    },
+    {
+      "code": "W5",
+      "name_ko": "자료를 보고 결과 보고",
+      "domain": "writing",
+      "operations": [
+        "interpret_data",
+        "report_results"
+      ],
+      "response_unit": "report",
+      "support": [
+        "source_data"
+      ],
+      "invariant": "주어진 조사 정보·순위·수치를 정확하게 보고한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "조사의 목적·대상·순위 등 자료를 문장으로 풀어 결과를 전달한다.\n예: 성인 남녀 1,000명의 채소 선호 조사에서 1~3위를 소개하고 관련 정보를 덧붙인다.\n이 자료의 예는 순위 보고이며, 복잡한 그래프 분석은 아니다.",
+      "source_refs": [
+        "3B 익힘책 28~29쪽",
+        "3B 본교재 36~37쪽"
+      ]
+    },
+    {
+      "code": "W6",
+      "name_ko": "짧은 평가 글쓰기",
+      "domain": "writing",
+      "operations": [
+        "evaluate",
+        "summarize_opinion"
+      ],
+      "response_unit": "short_review",
+      "support": [
+        "rating_scale_or_review_prompt"
+      ],
+      "invariant": "짧은 분량으로 평가와 그 근거를 표현한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "별점과 짧은 평가 문장으로 감상을 압축한다.\n예: 최근에 본 영화나 가장 재미있게 본 영화의 제목·별점·한 줄 평 작성.\n길이가 짧아도 자신의 판단을 전달하는 쓰기다.",
+      "source_refs": [
+        "3A 익힘책 108쪽",
+        "3A 본교재 116~117쪽"
+      ]
+    },
+    {
+      "code": "W7",
+      "name_ko": "지정 문법과 표현을 활용한 글쓰기",
+      "domain": "writing",
+      "operations": [
+        "compose_text",
+        "use_target_grammar"
+      ],
+      "response_unit": "text",
+      "support": [
+        "topic",
+        "required_grammar"
+      ],
+      "invariant": "내용 구성과 지정 문법 사용을 함께 요구한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "주제와 질문에 맞춰 내용을 구성하면서 지정 문법을 사용한다.\n예: 하고 싶은 일을 -는다, -어야, -으나로 설명하기; 가게를 추천하는 글에 여러 목표 문법 적용.\n문법 정확성과 내용 구성을 함께 볼 수 있다.",
+      "source_refs": [
+        "3A 본교재 95쪽",
+        "3A 본교재 139쪽",
+        "3A 본교재 183쪽"
+      ]
+    },
+    {
+      "code": "W8",
+      "name_ko": "목적과 독자에 맞춘 실용문 작성",
+      "domain": "writing",
+      "operations": [
+        "compose_for_audience_and_purpose"
+      ],
+      "response_unit": "functional_text",
+      "support": [
+        "audience",
+        "purpose",
+        "genre"
+      ],
+      "invariant": "독자·매체·목적에 맞는 필수 내용과 형식을 유지한다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "받는 사람·매체·목적에 맞게 글을 구성한다.\n예: 교수님께 부탁하는 이메일, 회의 안내 메신저, 회원 모집 포스터.\n필수 정보, 호칭과 인사, 요청 표현, 매체의 형식을 고려한다.",
+      "source_refs": [
+        "3B 익힘책 196~197쪽",
+        "3B 익힘책 219~220쪽",
+        "3A 본교재 56~57쪽"
+      ]
+    },
+    {
+      "code": "V1",
+      "name_ko": "그림–단어 대응",
+      "domain": "vocabulary",
+      "operations": [
+        "recognize_image",
+        "select_word"
+      ],
+      "response_unit": "word",
+      "support": [
+        "picture",
+        "shared_word_bank"
+      ],
+      "invariant": "그림의 의미와 보기의 어휘를 대응시킨다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "2026-11-19 첨부 어휘 연습 캡처에서 추가한 분류 초안.",
+      "source_refs": [
+        "첨부 어휘 연습 1번"
+      ]
+    },
+    {
+      "code": "V2",
+      "name_ko": "문맥에 맞는 어휘 선택",
+      "domain": "vocabulary",
+      "operations": [
+        "select_word",
+        "fill_blank"
+      ],
+      "response_unit": "word",
+      "support": [
+        "sentence_context",
+        "shared_word_bank"
+      ],
+      "invariant": "어휘 의미로 문맥을 완성하며 목표 문법 활용을 별도로 요구하지 않는다.",
+      "variable_fields": [
+        "topic",
+        "entities",
+        "vocabulary",
+        "situation"
+      ],
+      "original_description": "2026-11-19 첨부 어휘 연습 캡처에서 추가한 분류 초안.",
+      "source_refs": [
+        "첨부 어휘 연습 2번"
+      ]
+    }
+  ]
+}

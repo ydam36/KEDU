@@ -1,0 +1,27 @@
+{
+  "source_document": "https://docs.google.com/document/d/1Jtfw0yZmsZaqnO9PDCYbeZQer6rHFw70pjoP_wYEoJo",
+  "classification_checked": "2026-11-19",
+  "screenshots": {
+    "vocab": {
+      "file_name": "image(20261119-013052).png",
+      "library_file_id": "libfile_68c4c5c25d148191816af607a6fff39e"
+    },
+    "purpose": {
+      "file_name": "image(20261119-013117).png",
+      "library_file_id": "libfile_c6dae4f041948191b7e6863d56bf4a9d"
+    },
+    "sufficiency": {
+      "file_name": "image(20261119-013132).png",
+      "library_file_id": "libfile_90ae2de362908191a3d3aed3c7c3560b"
+    },
+    "prohibition": {
+      "file_name": "image(20261119-013152).png",
+      "library_file_id": "libfile_831818fe2e2c8191a33264434ad172a7"
+    }
+  },
+  "note": "원문 캡처는 별도 참조 자료로 유지한다. 이 패키지에는 이미지를 재수록하지 않았다. 새 예문은 설명용으로 작성했으며 학습자 난도 검증이나 실제 모델 생성 실험을 마친 문항이 아니다.",
+  "technical_refs": [
+    "https://json-schema.org/understanding-json-schema/reference/object",
+    "https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+  ]
+}

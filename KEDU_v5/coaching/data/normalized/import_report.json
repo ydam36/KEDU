@@ -1,0 +1,70 @@
+{
+  "kolla_correction_sentences": 1418,
+  "l2k_essays": 484,
+  "l2k_scored": 363,
+  "kolla_score_rows_unlinked": 8,
+  "l2k_holdout": 80,
+  "warnings": [
+    "KoLLA v2 CSV에는 원문·열 이름·글 ID가 없어 점수와 글을 임의로 연결하지 않았습니다. 공식 대응표 확인 전 글별 채점 검증에 사용하지 않습니다.",
+    "KoLLA M2에는 글/학습자 대응 ID가 없어 문장 사례 참조로만 사용합니다. 학습자별 분리 검증에는 새 자료 또는 검증된 대응표가 필요합니다.",
+    "L2K-ARG 쓰기 점수가 없는 글은 점수 0이 아니라 미평가 상태입니다.",
+    "L2K-ARG 원래 루브릭의 줄 수 기준은 문장 수와 다릅니다. 현재 과제에 자동 적용하지 않습니다."
+  ],
+  "manifest": [
+    {
+      "file": "download_manifest.json",
+      "bytes": 2228,
+      "sha256": "5df31d8e50d057606258bb9dafeefe0134fc593d0ce1fa41d19abf0a6062266c"
+    },
+    {
+      "file": "kolla_m2",
+      "bytes": 349760,
+      "sha256": "d848bac8095bf4280e9c8f6bb7ef2733434cf0eb2c2977d34fd4a0eb6c061ed4"
+    },
+    {
+      "file": "kolla_v2_FB.csv",
+      "bytes": 2082,
+      "sha256": "0f5e2fb7e27ad4a43b2d065c1889a26c207c6ef8eda48f22e00ebf70c00d03b2"
+    },
+    {
+      "file": "kolla_v2_FI.csv",
+      "bytes": 2086,
+      "sha256": "d2712084234e618d02ea303ca065078dc440e899ed19c6d6e290b4000aac05fb"
+    },
+    {
+      "file": "kolla_v2_HB.csv",
+      "bytes": 2082,
+      "sha256": "09874de6496bae42ff005d42271b1df5e10b38048999661526256cce0b1380d7"
+    },
+    {
+      "file": "kolla_v2_HI.csv",
+      "bytes": 2082,
+      "sha256": "1ccc6f2fa049e42bb126bb1a0239a6390f864b0af31a6e92b096c485dd589f16"
+    },
+    {
+      "file": "l2k_ctest",
+      "bytes": 11774,
+      "sha256": "e05d756ffcc3ce54c976bd7ed4871b6cae14e23f7cf417229baf35cdf6581280"
+    },
+    {
+      "file": "l2k_jsonl",
+      "bytes": 4613564,
+      "sha256": "106e6c6d8547e545ef2e4b8e7e533f264f5caeb99d16b2fbda078a391e5ba853"
+    },
+    {
+      "file": "l2k_readme",
+      "bytes": 3565,
+      "sha256": "9c35ce34de19f7a494deefac07a178efcb01552675d099ab24a8496e76c41ec4"
+    },
+    {
+      "file": "l2k_rubric",
+      "bytes": 99226,
+      "sha256": "0391838af95170fd97023805cc2ced8333631ad7eb75aff3047fb11aa744d438"
+    },
+    {
+      "file": "l2k_scores",
+      "bytes": 12731,
+      "sha256": "b8cd14e3ad98ad3ac9feaa40dd92a2cd4129b01e2ba59c33c05c79c97e145d2c"
+    }
+  ]
+}

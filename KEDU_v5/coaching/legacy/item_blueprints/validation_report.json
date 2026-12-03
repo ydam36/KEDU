@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "valid_output": true,
+    "wrong_blank_speaker_rejected": true,
+    "broken_answer_id_rejected": true,
+    "wrong_count_rejected": true,
+    "self_approval_rejected": true,
+    "teacher_answers_not_in_student_view": true,
+    "unapproved_profile_blocked": true,
+    "demo_prompt_built": true,
+    "catalog_count_19": true,
+    "capture_variants_6": true
+  },
+  "api_generation_tested": false,
+  "curriculum_level_validated": false,
+  "date": "2026-11-19"
+}

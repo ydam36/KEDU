@@ -1,0 +1,18 @@
+{
+  "count": 1265,
+  "by_level": {
+    "1": 404,
+    "2": 358,
+    "3A": 239,
+    "3B": 264
+  },
+  "by_type": {
+    "vocab": 819,
+    "expressions": 108,
+    "grammar": 152,
+    "sentence": 186
+  },
+  "source": "concept_all_metadata.json",
+  "sha256": "fecdc3f42a279b1bb885fbb3dbd96ad4fcba360a4d21ffe9acb2948bed7ec689",
+  "deduplication": "combined metadata only; do not append per-book files"
+}

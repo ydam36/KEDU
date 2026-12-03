@@ -1,0 +1,7 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K-EDU · 교사 검토</title><link rel="stylesheet" href="./assets/style.css"></head><body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="./"><span class="brand-icon">K</span><span>K-EDU<small>한국어 쓰기 코칭</small></span></a><nav><a href="./">쓰기 코칭</a><a class="active" href="./teacher">교사 검토</a></nav></div></header>
+<main class="page" style="max-width:1200px"><div class="page-heading"><div><p class="eyebrow">TEACHER REVIEW</p><h1>평가 초안 검토</h1><p class="lead">원문과 근거를 확인하고, 판단과 수정 예시를 검토하세요.</p></div></div>
+<section class="card"><div class="teacher-auth"><label>교사 접근 키<input type="password" id="teacher-token" autocomplete="off"></label><label>검토자 이름 또는 연구용 ID<input id="reviewer-name" maxlength="100" autocomplete="off"></label><button id="load-queue" class="button primary">검토 목록 열기</button></div><p class="muted small-text">접근 키는 이 창의 메모리에만 사용합니다. 실제 서비스에서는 기관의 교사 로그인과 연결하세요.</p></section>
+<div id="teacher-notice" role="status" class="notice" hidden></div>
+<div class="teacher-layout"><aside><h2 style="font-size:18px;margin-bottom:16px">제출된 글</h2><ul id="queue" class="teacher-queue"></ul></aside><section id="teacher-details" class="teacher-details"><p class="muted">검토할 글을 선택하세요.</p></section></div>
+</main><script src="./assets/teacher.js" defer></script></body></html>

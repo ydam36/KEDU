@@ -1,0 +1,859 @@
+{
+  "version": "0.4-conference",
+  "base_commit": "12d9ee0a6f237310c62b0e6ea169b240b4571bcf",
+  "deployed": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "3cd3162ce6500e8e991eb6dd732a9d9ca05c0b6404b4167dc3a270fb9110c915"
+    },
+    {
+      "path": "KEDU_cloud_railway/agents/concept_agent.py",
+      "sha256": "de402b81cf4bdb21764085e203008d29a7becc8b063abfa4ae6e01689156b9f5"
+    },
+    {
+      "path": "KEDU_cloud_railway/agents/writing_pipeline.py",
+      "sha256": "043a82c217ef8539765e992c86e9724013c15e6f9fa9501f11e1907829ea3f3a"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/.env.example",
+      "sha256": "2f8bbc4a53ded8e7dc1129ba62982eb9d066092ae5bf7c013e1e23840b069de4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/NOTICE_DATA.md",
+      "sha256": "180fbe94b4831ed15c5c6af7d1459b57fa4ca6222fd7cc24657e7739c8520cc1"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/README.md",
+      "sha256": "686eb0e3e247a987dc806fcab50dd6281766b15e00a55ae61251e38405fb1bce"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/__init__.py",
+      "sha256": "d306fe2b2ac456e05697e046e6f0e551a30703d156ba6d7a8874a3df4cbd8f99"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/demo/plan_demo.json",
+      "sha256": "9bdb958f484968da760b7fc33bfd381953e25c6ff58b632d803bfd1c5451bc89"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/normalized/import_report.json",
+      "sha256": "ad4555a5c4ab8b60ca35047ecc093d34bfdc3855a4b988ade91331c6dbf4899f"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/normalized/kolla_corrections.jsonl",
+      "sha256": "0466a8ccf42ff6bd5ad86261edc5a88c197440bafdbbb0bcae90504854bee775"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/normalized/kolla_scores_unlinked.jsonl",
+      "sha256": "36971f0e05218778e25280c4072a5221f3d35570da1b4e8a2d469ece9391b6b1"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/normalized/l2k_essays.jsonl",
+      "sha256": "099f94f400547a3896094ee8ab6a6cd5de86bcb2ef952d33b9c7603226d0e891"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/prompts/analysis.schema.json",
+      "sha256": "3b6792fc334eb0cda774cf4289f5823527c870178b60bb760aa6d7334b37a30b"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/prompts/task.schema.json",
+      "sha256": "83860f2847afeb841a89c0849f6698290b6491aa488d38d85d6a18d3f639cffc"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/prompts/writing_coach.json",
+      "sha256": "a368f2bc5f8744097216d6f96e3a48777423d2721d8ae62b68ff9ec7c87ce304"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/download_manifest.json",
+      "sha256": "5df31d8e50d057606258bb9dafeefe0134fc593d0ce1fa41d19abf0a6062266c"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/kolla_m2",
+      "sha256": "d848bac8095bf4280e9c8f6bb7ef2733434cf0eb2c2977d34fd4a0eb6c061ed4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/kolla_v2_FB.csv",
+      "sha256": "0f5e2fb7e27ad4a43b2d065c1889a26c207c6ef8eda48f22e00ebf70c00d03b2"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/kolla_v2_FI.csv",
+      "sha256": "d2712084234e618d02ea303ca065078dc440e899ed19c6d6e290b4000aac05fb"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/kolla_v2_HB.csv",
+      "sha256": "09874de6496bae42ff005d42271b1df5e10b38048999661526256cce0b1380d7"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/kolla_v2_HI.csv",
+      "sha256": "1ccc6f2fa049e42bb126bb1a0239a6390f864b0af31a6e92b096c485dd589f16"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/l2k_ctest",
+      "sha256": "e05d756ffcc3ce54c976bd7ed4871b6cae14e23f7cf417229baf35cdf6581280"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/l2k_jsonl",
+      "sha256": "106e6c6d8547e545ef2e4b8e7e533f264f5caeb99d16b2fbda078a391e5ba853"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/l2k_readme",
+      "sha256": "9c35ce34de19f7a494deefac07a178efcb01552675d099ab24a8496e76c41ec4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/l2k_rubric",
+      "sha256": "0391838af95170fd97023805cc2ced8333631ad7eb75aff3047fb11aa744d438"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/l2k_scores",
+      "sha256": "b8cd14e3ad98ad3ac9feaa40dd92a2cd4129b01e2ba59c33c05c79c97e145d2c"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/concept_2_metadata.json",
+      "sha256": "578580d84a9433f349d6e973e458fdd3f60aa22c634a7dd4bcfb826666b6846e"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/concept_3A_metadata.json",
+      "sha256": "d199010290c208b5330d24a68e5c9e994eae7d791e18a849af8bc07a810bc00c"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/concept_3B_metadata.json",
+      "sha256": "36f3378764794758bcb18daa4ede0178286eb7ded6bf4325b2e961a886617847"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/concept_all_metadata.json",
+      "sha256": "fecdc3f42a279b1bb885fbb3dbd96ad4fcba360a4d21ffe9acb2948bed7ec689"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/세종1_개념_수정완료.json",
+      "sha256": "6dadbc15dc89f4729a9965bbe440e7a8e69a03b4857ae213cb30400839c43528"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/세종2_개념_수정완료.json",
+      "sha256": "d676a23e329281133ccc0f303417c7ce2973445fdf5b928d4d5fec0138e0a440"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/세종3A_개념_수정완료.json",
+      "sha256": "883c94209b19d053f762fba853c663da76aa720d61211e6d8ab741ac9134a58d"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/raw/textbooks/세종3B_개념_수정완료.json",
+      "sha256": "f544a261343f0213abf4447c291ffcac93ca3bc3c6956f3eccfdd0c52a95ed44"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/reference/import_report.json",
+      "sha256": "c5565be18b95275240c6a2414248501e9cd2d47e2726b9c4479ae7f704ecdaa0"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/reference/textbooks.json",
+      "sha256": "0c01d8c5ef59c0cf11990f1460a2ba46322bc60b1786de14ba01892494676273"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/rubrics/argument_draft.json",
+      "sha256": "93a1b5c938506e33174180c8215e4a4f60296886b38bb206bd0097bf0f05bf2a"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/rubrics/l2k_original_metadata.json",
+      "sha256": "a84b91ae2970164bf99474a3756c0948d5013592ad11d658bcb02efa68593335"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/tasks/01_plan.json",
+      "sha256": "545dc78885c750379c1a03bda3564a533b755889914cafd1aa8b331183433d3c"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/tasks/02_argument.json",
+      "sha256": "6a63dd33cb74dbe2ba4eb7fb828b550f56e3a23bdb68ff749166ae2141dbdbf1"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/data/tasks/03_free.json",
+      "sha256": "20d1fed363ae4be2c21ecbaa90d82c0472ccfd5203cf8a3175bd8dd9cebface3"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/host.py",
+      "sha256": "da26dc81a6a3b89c948ea8190f034dffae7d19b2edcfef4206f17d0c17e418aa"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/host_web/index.html",
+      "sha256": "ae74c34bafc4ce1b3e88cbc824b4a04bf742ae725b211f6490cf545bcc2c598a"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/host_web/main.js",
+      "sha256": "bac9dddb46a277bdc8d561da98e514f932954f411bd19660331e4bef5b19627e"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/host_web/results.js",
+      "sha256": "b7214d64c8daee126b5661e4becaee74bb73476fcb7e6872568093e52a42573f"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/host_web/style.css",
+      "sha256": "a4560728ed321fc88c249f6b608865b160168e1588c1c0c6f31c16b494b763f8"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/__init__.py",
+      "sha256": "e2d8b376ca112b26795a263daad50b2f7a236b6a8fd2fa67da19a6a0d2c534f0"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/app.py",
+      "sha256": "55c1668cdae9d109bb7721aae2452087f952fa2ced2807fef21fe218c73a5e2a"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/config.py",
+      "sha256": "7caba1fe07b33a5fdc27e91ec988834302fed412948e3ac98cb4f400e777343d"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/corpus.py",
+      "sha256": "4a37444690596a0ca6eb4e2822c30b09fadcb0febdbcde5a3ca267408efb4e28"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/graph.py",
+      "sha256": "306f05ad818cb1110b42aab47739150ddd68830f7008af6fda3e83d9eeed6102"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/importers.py",
+      "sha256": "2224d2952c4b5a18d3f26aa70ee2ce5709e50a63ef1b009b722f3989db4899f8"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/models.py",
+      "sha256": "7525731b07163414efd3c9456ce8af062d13c4db3b1fe802d7d073f697c68011"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/provider.py",
+      "sha256": "6a6ccb99e7075ef2c5a3e4e6ae57ca2e44e4a6684a82c0fcd394d3f6a0514086"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/server.py",
+      "sha256": "380f50de6091a80f0b2c2b7c230db4c97e4ff05421f564b1d8b4c1bd0f16287f"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/service.py",
+      "sha256": "78406979f5a415cdad9e5ba382675357faa187b37065e734fa25eaae94d04ede"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/kedu_coaching/storage.py",
+      "sha256": "e239fe6d7966067c03b715df194ecaada35649f52d8c4c606cb323dc322aebe0"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/01_prompt_template.json",
+      "sha256": "51861a05a509fc0713aabc44eacbc031a326708f426a0ed299792d1955f73f34"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/02_database_catalog.json",
+      "sha256": "2673ed1c068f2e8afd9a94161edecb19e57aad24abf68c0735aaa189229bab34"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/03_demo_retrieved_context.json",
+      "sha256": "10c123377d39e490e4bba4aece635bd435d8eb24182ea9345bc19f6fe0682d8f"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/05_report.schema.json",
+      "sha256": "264ef27e0404148f7fb2dde960e0f121e9f10d4cf0a1333c72bc885f68497201"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/06_sample_report.json",
+      "sha256": "7c056c39b5587c2636e2a1cc148d02c8012ff0d1b3de2b0799f1b1a283aa7c89"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/10_report_narrative.schema.json",
+      "sha256": "337118da653cd1bcee8208b1f18f71477614da8ba7f2d205f4af49cd1f1c1411"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/11_db_chunks.json",
+      "sha256": "8cdcb3303f5e26bd5c0b05378f18e4ac8838ba5e9b135386c006dbaa19ed2dfb"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/01_type_catalog.json",
+      "sha256": "e5586f95ca813ae37205f70e0f93919075a6f18d42e22d03fea7ed539de72342"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/02_capture_blueprints.json",
+      "sha256": "ab0b3b3c242d89f010ba5572b0a9380e62ca71125e9558c948c7abe022e2e894"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/03_level_profile_template.json",
+      "sha256": "1b037ac618cccbea7bbccae0ca2b6fa862182b876e0c8763103b4daaa15fbe1a"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/04_grammar_cards_demo.json",
+      "sha256": "0039f7d2f0268e963c61ccb48514d9f2ff59c80d41871cdd4c0674d896dfad4d"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/05_dialogue_output.schema.json",
+      "sha256": "5067f388e6ef65224e42cbd57c974197f0f7a3b02b6a252a589bdeec02dab0bf"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/06_demo_request.json",
+      "sha256": "b2e94a9e6daa0819bdca2ec2c124a2e83d6349dd5a545c93e77ce2526ce51947"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/07_demo_dialogue_output.json",
+      "sha256": "a2e5f1bbbb0fbb24520ec6c563001eb72e5040f5b37a353c743c549d03e4e719"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/08_writing_composition_demo.json",
+      "sha256": "cf96ac66fd7202ac21b3b3437dd1222a108d357ec76cd12e6e633877a4257ba4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/09_source_provenance.json",
+      "sha256": "3074573dd4866286378417be60c1cd50e8d8190789b1be01e3f361aebd555e89"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/README_ko.md",
+      "sha256": "0621a86f238f0affc050e63ef5c74b69c5c25aa2b62f0ee3f3b87f6a38d573e2"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/build_prompt.py",
+      "sha256": "f36141f11e84abb8ca81c9ff37827ca7c09d039300641774d0817fa6ee195b58"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/requirements.txt",
+      "sha256": "8c6a0d4bad6f0ce354f14ee9d1369ffb2ffc2551b5676089e4489feb330dfdcc"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/validate_local.py",
+      "sha256": "d1796a759d9b297f3b7eddd9124466df554e8059794a8be5b71228ade4740aff"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/legacy/item_blueprints/validation_report.json",
+      "sha256": "6207e37b62b9b3aac2b1e4041c085cd1cd4594d2f224eac8fd2fdccd8d8a28de"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/requirements-langgraph.txt",
+      "sha256": "46134c478060fba7ac6783ade05b1ced6169d29f7338fd80f65f80796ba76939"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/requirements.txt",
+      "sha256": "5e4719b2f5e0c975c700de1a6d42d74159508c9c337f509a5d31ed2de64f0df3"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tests/test_coaching.py",
+      "sha256": "2b35ab6d9b53640d0e73986ac231e7ca8ce3e04fe95bcf69bcd5d4f6e7e3894e"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tests/test_host_integration.py",
+      "sha256": "2a88d0495f18725e368178e18c4d244617bf4671216cb7e23581c35db1c6b536"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tests/test_learning_actions.py",
+      "sha256": "f231e937d2b122e0aad5ca24dd31b06fe720d0c450c8c23d7799bd241921b8fc"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/build_preview.py",
+      "sha256": "811259d8d455c7e70e2f28b8007ee6dbcbd5fff48b2cdc3be73a74431aeac4a1"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/build_teacher_preview.py",
+      "sha256": "09b8b8f0b6b8c8d5098d9873a796a73505771bbd973f3c538b5ee98bba999ea4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/fetch_public_data.py",
+      "sha256": "4a5fd08fec998b1b6762f0d4caddcaecff1e7e21043e7d476077b1c0db76dd96"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/import_corpora.py",
+      "sha256": "45aafba80f2be3f0067a7e1530e8dbf5fe354e7a9aa13bdb0f54e3e7cbe82db4"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/import_textbooks.py",
+      "sha256": "0d0e8d88102f1e4f0f8ec2293f23615ec871b7de9e8ef026d94abad9a92330b5"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/tools/seed_demo.py",
+      "sha256": "d98701acdfee0c40aed49d0c011dcef811c02e1eb00be0d7ebe440275a872564"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/app.js",
+      "sha256": "0c93a6de6f677f7e5b9f4e0f9367afcf3016825e1d80d7a5556c66eeddea343b"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/index.html",
+      "sha256": "dd2a1f60e819cf18d849251bc2ba680f8ffb64f88ea9f8dc8efb57a8baa17b45"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/learning.js",
+      "sha256": "63d2d29e7f0e3dd546ceca534b7d263352c34e8ded75115f760b7a64862a6922"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/style.css",
+      "sha256": "aae7fa1a740c7b6203049e45ce09e2da3c95f3a5d800baf619aa77f43d498d59"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/teacher.html",
+      "sha256": "dea0ad9332d6ff71819a89650144c1bb95e1b41a80fa6aab9821949444b20aa3"
+    },
+    {
+      "path": "KEDU_cloud_railway/coaching/web/teacher.js",
+      "sha256": "03364c7d5f6858d8f3a61102a1874e85c001eef5b1f12d525b84cc813e4c107f"
+    },
+    {
+      "path": "KEDU_cloud_railway/schemas/concept_review.py",
+      "sha256": "ee17aadceeb935738b8e2e1953abb5998f5197551e54105e75f89bb386583c58"
+    },
+    {
+      "path": "KEDU_cloud_railway/web/app.py",
+      "sha256": "418e598cbb98e8852050c24a07c611d253f63058db5e2d48d1cc71bf15d73ad5"
+    },
+    {
+      "path": "KEDU_cloud_railway/web/index.html",
+      "sha256": "ae74c34bafc4ce1b3e88cbc824b4a04bf742ae725b211f6490cf545bcc2c598a"
+    },
+    {
+      "path": "KEDU_cloud_railway/web/main.js",
+      "sha256": "bac9dddb46a277bdc8d561da98e514f932954f411bd19660331e4bef5b19627e"
+    },
+    {
+      "path": "KEDU_cloud_railway/web/results.js",
+      "sha256": "b7214d64c8daee126b5661e4becaee74bb73476fcb7e6872568093e52a42573f"
+    },
+    {
+      "path": "KEDU_cloud_railway/web/style.css",
+      "sha256": "a4560728ed321fc88c249f6b608865b160168e1588c1c0c6f31c16b494b763f8"
+    },
+    {
+      "path": "KEDU_v4/web/index.html",
+      "sha256": "ae74c34bafc4ce1b3e88cbc824b4a04bf742ae725b211f6490cf545bcc2c598a"
+    },
+    {
+      "path": "KEDU_v4/web/main.js",
+      "sha256": "bac9dddb46a277bdc8d561da98e514f932954f411bd19660331e4bef5b19627e"
+    },
+    {
+      "path": "KEDU_v4/web/results.js",
+      "sha256": "b7214d64c8daee126b5661e4becaee74bb73476fcb7e6872568093e52a42573f"
+    },
+    {
+      "path": "KEDU_v4/web/style.css",
+      "sha256": "a4560728ed321fc88c249f6b608865b160168e1588c1c0c6f31c16b494b763f8"
+    },
+    {
+      "path": "KEDU_v4_full/agents/concept_agent.py",
+      "sha256": "de402b81cf4bdb21764085e203008d29a7becc8b063abfa4ae6e01689156b9f5"
+    },
+    {
+      "path": "KEDU_v4_full/agents/writing_pipeline.py",
+      "sha256": "f86c83e3c243b111cc0a5ffa1eb72d49fe716623d047d7021c1010e1b3e59cb5"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/.env.example",
+      "sha256": "2f8bbc4a53ded8e7dc1129ba62982eb9d066092ae5bf7c013e1e23840b069de4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/NOTICE_DATA.md",
+      "sha256": "180fbe94b4831ed15c5c6af7d1459b57fa4ca6222fd7cc24657e7739c8520cc1"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/README.md",
+      "sha256": "686eb0e3e247a987dc806fcab50dd6281766b15e00a55ae61251e38405fb1bce"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/__init__.py",
+      "sha256": "d306fe2b2ac456e05697e046e6f0e551a30703d156ba6d7a8874a3df4cbd8f99"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/demo/plan_demo.json",
+      "sha256": "9bdb958f484968da760b7fc33bfd381953e25c6ff58b632d803bfd1c5451bc89"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/normalized/import_report.json",
+      "sha256": "ad4555a5c4ab8b60ca35047ecc093d34bfdc3855a4b988ade91331c6dbf4899f"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/normalized/kolla_corrections.jsonl",
+      "sha256": "0466a8ccf42ff6bd5ad86261edc5a88c197440bafdbbb0bcae90504854bee775"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/normalized/kolla_scores_unlinked.jsonl",
+      "sha256": "36971f0e05218778e25280c4072a5221f3d35570da1b4e8a2d469ece9391b6b1"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/normalized/l2k_essays.jsonl",
+      "sha256": "099f94f400547a3896094ee8ab6a6cd5de86bcb2ef952d33b9c7603226d0e891"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/prompts/analysis.schema.json",
+      "sha256": "3b6792fc334eb0cda774cf4289f5823527c870178b60bb760aa6d7334b37a30b"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/prompts/task.schema.json",
+      "sha256": "83860f2847afeb841a89c0849f6698290b6491aa488d38d85d6a18d3f639cffc"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/prompts/writing_coach.json",
+      "sha256": "a368f2bc5f8744097216d6f96e3a48777423d2721d8ae62b68ff9ec7c87ce304"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/download_manifest.json",
+      "sha256": "5df31d8e50d057606258bb9dafeefe0134fc593d0ce1fa41d19abf0a6062266c"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/kolla_m2",
+      "sha256": "d848bac8095bf4280e9c8f6bb7ef2733434cf0eb2c2977d34fd4a0eb6c061ed4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/kolla_v2_FB.csv",
+      "sha256": "0f5e2fb7e27ad4a43b2d065c1889a26c207c6ef8eda48f22e00ebf70c00d03b2"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/kolla_v2_FI.csv",
+      "sha256": "d2712084234e618d02ea303ca065078dc440e899ed19c6d6e290b4000aac05fb"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/kolla_v2_HB.csv",
+      "sha256": "09874de6496bae42ff005d42271b1df5e10b38048999661526256cce0b1380d7"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/kolla_v2_HI.csv",
+      "sha256": "1ccc6f2fa049e42bb126bb1a0239a6390f864b0af31a6e92b096c485dd589f16"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/l2k_ctest",
+      "sha256": "e05d756ffcc3ce54c976bd7ed4871b6cae14e23f7cf417229baf35cdf6581280"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/l2k_jsonl",
+      "sha256": "106e6c6d8547e545ef2e4b8e7e533f264f5caeb99d16b2fbda078a391e5ba853"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/l2k_readme",
+      "sha256": "9c35ce34de19f7a494deefac07a178efcb01552675d099ab24a8496e76c41ec4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/l2k_rubric",
+      "sha256": "0391838af95170fd97023805cc2ced8333631ad7eb75aff3047fb11aa744d438"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/l2k_scores",
+      "sha256": "b8cd14e3ad98ad3ac9feaa40dd92a2cd4129b01e2ba59c33c05c79c97e145d2c"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/concept_2_metadata.json",
+      "sha256": "578580d84a9433f349d6e973e458fdd3f60aa22c634a7dd4bcfb826666b6846e"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/concept_3A_metadata.json",
+      "sha256": "d199010290c208b5330d24a68e5c9e994eae7d791e18a849af8bc07a810bc00c"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/concept_3B_metadata.json",
+      "sha256": "36f3378764794758bcb18daa4ede0178286eb7ded6bf4325b2e961a886617847"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/concept_all_metadata.json",
+      "sha256": "fecdc3f42a279b1bb885fbb3dbd96ad4fcba360a4d21ffe9acb2948bed7ec689"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/세종1_개념_수정완료.json",
+      "sha256": "6dadbc15dc89f4729a9965bbe440e7a8e69a03b4857ae213cb30400839c43528"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/세종2_개념_수정완료.json",
+      "sha256": "d676a23e329281133ccc0f303417c7ce2973445fdf5b928d4d5fec0138e0a440"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/세종3A_개념_수정완료.json",
+      "sha256": "883c94209b19d053f762fba853c663da76aa720d61211e6d8ab741ac9134a58d"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/raw/textbooks/세종3B_개념_수정완료.json",
+      "sha256": "f544a261343f0213abf4447c291ffcac93ca3bc3c6956f3eccfdd0c52a95ed44"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/reference/import_report.json",
+      "sha256": "c5565be18b95275240c6a2414248501e9cd2d47e2726b9c4479ae7f704ecdaa0"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/reference/textbooks.json",
+      "sha256": "0c01d8c5ef59c0cf11990f1460a2ba46322bc60b1786de14ba01892494676273"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/rubrics/argument_draft.json",
+      "sha256": "93a1b5c938506e33174180c8215e4a4f60296886b38bb206bd0097bf0f05bf2a"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/rubrics/l2k_original_metadata.json",
+      "sha256": "a84b91ae2970164bf99474a3756c0948d5013592ad11d658bcb02efa68593335"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/tasks/01_plan.json",
+      "sha256": "545dc78885c750379c1a03bda3564a533b755889914cafd1aa8b331183433d3c"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/tasks/02_argument.json",
+      "sha256": "6a63dd33cb74dbe2ba4eb7fb828b550f56e3a23bdb68ff749166ae2141dbdbf1"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/data/tasks/03_free.json",
+      "sha256": "20d1fed363ae4be2c21ecbaa90d82c0472ccfd5203cf8a3175bd8dd9cebface3"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/host.py",
+      "sha256": "da26dc81a6a3b89c948ea8190f034dffae7d19b2edcfef4206f17d0c17e418aa"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/host_web/index.html",
+      "sha256": "ae74c34bafc4ce1b3e88cbc824b4a04bf742ae725b211f6490cf545bcc2c598a"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/host_web/main.js",
+      "sha256": "bac9dddb46a277bdc8d561da98e514f932954f411bd19660331e4bef5b19627e"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/host_web/results.js",
+      "sha256": "b7214d64c8daee126b5661e4becaee74bb73476fcb7e6872568093e52a42573f"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/host_web/style.css",
+      "sha256": "a4560728ed321fc88c249f6b608865b160168e1588c1c0c6f31c16b494b763f8"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/__init__.py",
+      "sha256": "e2d8b376ca112b26795a263daad50b2f7a236b6a8fd2fa67da19a6a0d2c534f0"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/app.py",
+      "sha256": "55c1668cdae9d109bb7721aae2452087f952fa2ced2807fef21fe218c73a5e2a"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/config.py",
+      "sha256": "7caba1fe07b33a5fdc27e91ec988834302fed412948e3ac98cb4f400e777343d"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/corpus.py",
+      "sha256": "4a37444690596a0ca6eb4e2822c30b09fadcb0febdbcde5a3ca267408efb4e28"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/graph.py",
+      "sha256": "306f05ad818cb1110b42aab47739150ddd68830f7008af6fda3e83d9eeed6102"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/importers.py",
+      "sha256": "2224d2952c4b5a18d3f26aa70ee2ce5709e50a63ef1b009b722f3989db4899f8"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/models.py",
+      "sha256": "7525731b07163414efd3c9456ce8af062d13c4db3b1fe802d7d073f697c68011"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/provider.py",
+      "sha256": "6a6ccb99e7075ef2c5a3e4e6ae57ca2e44e4a6684a82c0fcd394d3f6a0514086"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/server.py",
+      "sha256": "380f50de6091a80f0b2c2b7c230db4c97e4ff05421f564b1d8b4c1bd0f16287f"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/service.py",
+      "sha256": "78406979f5a415cdad9e5ba382675357faa187b37065e734fa25eaae94d04ede"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/kedu_coaching/storage.py",
+      "sha256": "e239fe6d7966067c03b715df194ecaada35649f52d8c4c606cb323dc322aebe0"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/01_prompt_template.json",
+      "sha256": "51861a05a509fc0713aabc44eacbc031a326708f426a0ed299792d1955f73f34"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/02_database_catalog.json",
+      "sha256": "2673ed1c068f2e8afd9a94161edecb19e57aad24abf68c0735aaa189229bab34"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/03_demo_retrieved_context.json",
+      "sha256": "10c123377d39e490e4bba4aece635bd435d8eb24182ea9345bc19f6fe0682d8f"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/05_report.schema.json",
+      "sha256": "264ef27e0404148f7fb2dde960e0f121e9f10d4cf0a1333c72bc885f68497201"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/06_sample_report.json",
+      "sha256": "7c056c39b5587c2636e2a1cc148d02c8012ff0d1b3de2b0799f1b1a283aa7c89"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/10_report_narrative.schema.json",
+      "sha256": "337118da653cd1bcee8208b1f18f71477614da8ba7f2d205f4af49cd1f1c1411"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/11_db_chunks.json",
+      "sha256": "8cdcb3303f5e26bd5c0b05378f18e4ac8838ba5e9b135386c006dbaa19ed2dfb"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/01_type_catalog.json",
+      "sha256": "e5586f95ca813ae37205f70e0f93919075a6f18d42e22d03fea7ed539de72342"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/02_capture_blueprints.json",
+      "sha256": "ab0b3b3c242d89f010ba5572b0a9380e62ca71125e9558c948c7abe022e2e894"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/03_level_profile_template.json",
+      "sha256": "1b037ac618cccbea7bbccae0ca2b6fa862182b876e0c8763103b4daaa15fbe1a"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/04_grammar_cards_demo.json",
+      "sha256": "0039f7d2f0268e963c61ccb48514d9f2ff59c80d41871cdd4c0674d896dfad4d"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/05_dialogue_output.schema.json",
+      "sha256": "5067f388e6ef65224e42cbd57c974197f0f7a3b02b6a252a589bdeec02dab0bf"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/06_demo_request.json",
+      "sha256": "b2e94a9e6daa0819bdca2ec2c124a2e83d6349dd5a545c93e77ce2526ce51947"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/07_demo_dialogue_output.json",
+      "sha256": "a2e5f1bbbb0fbb24520ec6c563001eb72e5040f5b37a353c743c549d03e4e719"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/08_writing_composition_demo.json",
+      "sha256": "cf96ac66fd7202ac21b3b3437dd1222a108d357ec76cd12e6e633877a4257ba4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/09_source_provenance.json",
+      "sha256": "3074573dd4866286378417be60c1cd50e8d8190789b1be01e3f361aebd555e89"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/README_ko.md",
+      "sha256": "0621a86f238f0affc050e63ef5c74b69c5c25aa2b62f0ee3f3b87f6a38d573e2"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/build_prompt.py",
+      "sha256": "f36141f11e84abb8ca81c9ff37827ca7c09d039300641774d0817fa6ee195b58"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/requirements.txt",
+      "sha256": "8c6a0d4bad6f0ce354f14ee9d1369ffb2ffc2551b5676089e4489feb330dfdcc"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/validate_local.py",
+      "sha256": "d1796a759d9b297f3b7eddd9124466df554e8059794a8be5b71228ade4740aff"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/legacy/item_blueprints/validation_report.json",
+      "sha256": "6207e37b62b9b3aac2b1e4041c085cd1cd4594d2f224eac8fd2fdccd8d8a28de"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/requirements-langgraph.txt",
+      "sha256": "46134c478060fba7ac6783ade05b1ced6169d29f7338fd80f65f80796ba76939"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/requirements.txt",
+      "sha256": "5e4719b2f5e0c975c700de1a6d42d74159508c9c337f509a5d31ed2de64f0df3"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tests/test_coaching.py",
+      "sha256": "2b35ab6d9b53640d0e73986ac231e7ca8ce3e04fe95bcf69bcd5d4f6e7e3894e"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tests/test_host_integration.py",
+      "sha256": "2a88d0495f18725e368178e18c4d244617bf4671216cb7e23581c35db1c6b536"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tests/test_learning_actions.py",
+      "sha256": "f231e937d2b122e0aad5ca24dd31b06fe720d0c450c8c23d7799bd241921b8fc"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/build_preview.py",
+      "sha256": "811259d8d455c7e70e2f28b8007ee6dbcbd5fff48b2cdc3be73a74431aeac4a1"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/build_teacher_preview.py",
+      "sha256": "09b8b8f0b6b8c8d5098d9873a796a73505771bbd973f3c538b5ee98bba999ea4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/fetch_public_data.py",
+      "sha256": "4a5fd08fec998b1b6762f0d4caddcaecff1e7e21043e7d476077b1c0db76dd96"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/import_corpora.py",
+      "sha256": "45aafba80f2be3f0067a7e1530e8dbf5fe354e7a9aa13bdb0f54e3e7cbe82db4"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/import_textbooks.py",
+      "sha256": "0d0e8d88102f1e4f0f8ec2293f23615ec871b7de9e8ef026d94abad9a92330b5"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/tools/seed_demo.py",
+      "sha256": "d98701acdfee0c40aed49d0c011dcef811c02e1eb00be0d7ebe440275a872564"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/app.js",
+      "sha256": "0c93a6de6f677f7e5b9f4e0f9367afcf3016825e1d80d7a5556c66eeddea343b"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/index.html",
+      "sha256": "dd2a1f60e819cf18d849251bc2ba680f8ffb64f88ea9f8dc8efb57a8baa17b45"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/learning.js",
+      "sha256": "63d2d29e7f0e3dd546ceca534b7d263352c34e8ded75115f760b7a64862a6922"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/style.css",
+      "sha256": "aae7fa1a740c7b6203049e45ce09e2da3c95f3a5d800baf619aa77f43d498d59"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/teacher.html",
+      "sha256": "dea0ad9332d6ff71819a89650144c1bb95e1b41a80fa6aab9821949444b20aa3"
+    },
+    {
+      "path": "KEDU_v4_full/coaching/web/teacher.js",
+      "sha256": "03364c7d5f6858d8f3a61102a1874e85c001eef5b1f12d525b84cc813e4c107f"
+    },
+    {
+      "path": "KEDU_v4_full/schemas/concept_review.py",
+      "sha256": "ee17aadceeb935738b8e2e1953abb5998f5197551e54105e75f89bb386583c58"
+    },
+    {
+      "path": "KEDU_v4_full/web/app.py",
+      "sha256": "418e598cbb98e8852050c24a07c611d253f63058db5e2d48d1cc71bf15d73ad5"
+    },
+    {
+      "path": "KEDU_v4_full/web/index.html",
+      "sha256": "ae74c34bafc4ce1b3e88cbc824b4a04bf742ae725b211f6490cf545bcc2c598a"
+    },
+    {
+      "path": "KEDU_v4_full/web/main.js",
+      "sha256": "bac9dddb46a277bdc8d561da98e514f932954f411bd19660331e4bef5b19627e"
+    },
+    {
+      "path": "KEDU_v4_full/web/results.js",
+      "sha256": "b7214d64c8daee126b5661e4becaee74bb73476fcb7e6872568093e52a42573f"
+    },
+    {
+      "path": "KEDU_v4_full/web/style.css",
+      "sha256": "a4560728ed321fc88c249f6b608865b160168e1588c1c0c6f31c16b494b763f8"
+    },
+    {
+      "path": "docs/APPLY_UPDATE.md",
+      "sha256": "409f6b5aa7f4f3c549437f1ee25a0289d6253b677afbe8c5de3247aadd9845bb"
+    },
+    {
+      "path": "docs/BILINGUAL_VOCABULARY.md",
+      "sha256": "421c2a366f4016dcf44bc1dfb1d43a8d7f23e421d7cc9c801eac78208cd65177"
+    },
+    {
+      "path": "docs/CONFERENCE_DB_GUIDE.md",
+      "sha256": "e520e4a66da831819a09ad0b75d7d4be1fba13a9f3e0c6eca0f3a459b80f9f47"
+    },
+    {
+      "path": "docs/CONFERENCE_DEMO.md",
+      "sha256": "1edaf6fcbb7c59674e71f8d93416be23dbd008f2f3040bb608ebea293bf50e06"
+    },
+    {
+      "path": "docs/K-EDU_implementation_guide.md",
+      "sha256": "6e2c9b37efa20951b8a0986031abc3d56726a6d33a06c2131fde48e856ca6f12"
+    },
+    {
+      "path": "docs/K-EDU_preview.html",
+      "sha256": "f0788fe3611e2e8410b22bce417c960c0e035a2865f3c39ed4158e3a33ac4c4e"
+    },
+    {
+      "path": "docs/K-EDU_teacher_preview.html",
+      "sha256": "142fef99d2b9700d74c8df06de46e4dbb972f59485981123894782d158fab5cb"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "5bf2a2caeb1d14626aaa91185caf11d9394ecf8603345136aef4dd59ff535945"
+    }
+  ]
+}

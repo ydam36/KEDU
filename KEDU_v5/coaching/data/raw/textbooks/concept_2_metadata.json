@@ -1,0 +1,3940 @@
+[
+  {
+    "id": "concept_2_0001",
+    "page_content": "Vocabulary: 기온이 높다\nMeaning: The temperature is high.\nExample: 기온이 높아서 날씨가 더워요.\nTranslation: It's hot because the temperature is high.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "기온이 높다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0002",
+    "page_content": "Vocabulary: 기온이 낮다\nMeaning: The temperature is low.\nExample: 기온이 낮아서 날씨가 추워요.\nTranslation: It’s cold because the temperature is low.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "기온이 낮다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0003",
+    "page_content": "Vocabulary: 장마\nMeaning: rainy season\nExample: 장마가 와요. 밖에서 놀 수 없어요.\nTranslation: The rainy season is coming. I can’t play outside.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "장마",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0004",
+    "page_content": "Vocabulary: 태풍\nMeaning: typhoon\nExample: 태풍이 와요. 바람이 강하게 불고 비도 많이 내려요.\nTranslation: The typhoon is approaching. The wind is strong and it rains a lot.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "태풍",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0005",
+    "page_content": "Vocabulary: 사계절\nMeaning: four seasons\nExample: 한국에는 사계절이 있어요. 봄, 여름, 가을, 겨울이에요.\nTranslation: There are four seasons in Korea. They're spring, summer, fall, and winter.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "사계절",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0006",
+    "page_content": "Vocabulary: 햇빛\nMeaning: sunlight\nExample: 햇빛이 강해요. 땀이 나요.\nTranslation: The sunlight is strong. I’m sweating.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "햇빛",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0007",
+    "page_content": "Vocabulary: 비가 그치다\nMeaning: rain stops\nExample: 비가 그쳐서 우산을 쓰지 않아요.\nTranslation: I don’t use an umbrella because the rain stopped.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "비가 그치다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0008",
+    "page_content": "Vocabulary: 선선하다\nMeaning: cool\nExample: 가을이 되니까 날씨가 선선해요.\nTranslation: The weather is cool in fall.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "선선하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0009",
+    "page_content": "Vocabulary: 쌀쌀하다\nMeaning: chilly\nExample: 날씨가 쌀쌀해요. 옷을 두껍게 입어요.\nTranslation: The weather is chilly. I put on warm clothes.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "쌀쌀하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0010",
+    "page_content": "Vocabulary: 구름이 끼다\nMeaning: cloudy\nExample: 구름이 껴서 해가 보이지 않아요.\nTranslation: I can't see the sun because it’s cloudy.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "구름이 끼다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0011",
+    "page_content": "Vocabulary: 안개가 끼다\nMeaning: foggy\nExample: 안개가 껴서 운전할 수 없어요.\nTranslation: I can’t drive because it’s foggy.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "안개가 끼다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0012",
+    "page_content": "Vocabulary: 바람이 불다\nMeaning: windy\nExample: 바람이 많이 불어서 날씨가 추워요.\nTranslation: The weather is cold because it’s very windy.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "vocab",
+      "concept": "바람이 불다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0013",
+    "page_content": "Expression: 날씨가 좋다/나쁘다\nMeaning: The weather is good/bad\nExample: 오늘은 날씨가 좋아요.\nTranslation: Today's weather is good.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "expressions",
+      "concept": "날씨가 좋다/나쁘다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0014",
+    "page_content": "Expression: 비가 오다/내리다\nMeaning: rain\nExample: 비가 오니까 우산을 쓰세요.\nTranslation: It's raining so use your umbrella.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "expressions",
+      "concept": "비가 오다/내리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0015",
+    "page_content": "Expression: 계절이 바뀌다\nMeaning: season changes\nExample: 계절이 바뀌고 있어요.\nTranslation: The season is changing.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "expressions",
+      "concept": "계절이 바뀌다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0016",
+    "page_content": "Grammar: -겠-\nMeaning: Indicates one's speculation to an action or a situation.\nForm 1:\nForm: Verb, Adjective + -겠-\nExample: 정말 좋겠어요. 저는 바빠서 못 가요.\nTranslation: That must be nice. I'm too busy to go.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "grammar",
+      "concept": "-겠-",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0017",
+    "page_content": "Grammar: -네\nMeaning: Indicates that the fact is newly known from seeing or hearing now.\nForm 1:\nForm: Verb, Adjective + -네\nExample: 와, 귀걸이가 예쁘네요.\nTranslation: Wow, those earrings are pretty!",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "grammar",
+      "concept": "-네",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0018",
+    "page_content": "Sentence: 오늘 날씨가 어때요?\nMeaning: How's the weather today?",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "sentence",
+      "concept": "오늘 날씨가 어때요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0019",
+    "page_content": "Sentence: 날씨를 알고 싶어요. 어떻게 해요?\nMeaning: You want to know the weather. What do you do?",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "sentence",
+      "concept": "날씨를 알고 싶어요. 어떻게 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0020",
+    "page_content": "Sentence: 오늘 오전에는 구름이 많이 끼지만 비는 오지 않겠습니다. 하지만 오후부터는 비가 많이 오고 바람도 불겠습니다. 내일 오전에는 비가 그치고 날씨가 선선하겠습니다. 오후에도 날씨가 맑아 야외 활동에 좋겠습니다.\nMeaning: This morning will be cloudy, but it won't rain. Starting this afternoon, however, there will be heavy rain and wind. Tomorrow morning the rain will stop and the weather will be cool. The afternoon will be clear as well, making it a good time for outdoor activities.",
+    "metadata": {
+      "level": "2",
+      "unit": 1,
+      "type": "sentence",
+      "concept": "오늘 오전에는 구름이 많이 끼지만 비는 오지 않겠습니다. 하지만 오후부터는 비가 많이 오고 바람도 불겠습니다. 내일 오전에는 비가 그치고 날씨가 선선하겠습니다. 오후에도 날씨가 맑아 야외 활동에 좋겠습니다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0021",
+    "page_content": "Vocabulary: 명동\nMeaning: Myeong-dong\nExample: 명동에는 화장품 가게가 많이 있어요.\nTranslation: There are many cosmetic shops in Myeong-dong.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "명동",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0022",
+    "page_content": "Vocabulary: 동대문\nMeaning: Dongdaemun\nExample: 동대문에는 옷 가게가 많이 있어요.\nTranslation: There are many clothing stores in Dongdaemun.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "동대문",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0023",
+    "page_content": "Vocabulary: 강남\nMeaning: Gangnam\nExample: 강남에는 사무실이 많이 있어요.\nTranslation: There are many offices in Gangnam.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "강남",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0024",
+    "page_content": "Vocabulary: 인사동\nMeaning: Insa-dong\nExample: 인사동에서 선물을 살 거예요.\nTranslation: I'm going to buy a present in Insa-dong.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "인사동",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0025",
+    "page_content": "Vocabulary: 카페\nMeaning: cafe\nExample: 카페에서 친구를 만나요.\nTranslation: I meet a friend at the cafe.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "카페",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0026",
+    "page_content": "Vocabulary: 시장\nMeaning: market\nExample: 시장에서 옷을 사요.\nTranslation: I buy clothes at the market.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "시장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0027",
+    "page_content": "Vocabulary: 더럽다\nMeaning: dirty\nExample: 거리가 더러워요.\nTranslation: The street is dirty.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "더럽다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0028",
+    "page_content": "Vocabulary: 깨끗하다\nMeaning: clean\nExample: 거리가 깨끗해요.\nTranslation: The street is clean.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "깨끗하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0029",
+    "page_content": "Vocabulary: 복잡하다\nMeaning: crowded\nExample: 길이 복잡해요.\nTranslation: The street is crowded.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "복잡하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0030",
+    "page_content": "Vocabulary: 시끄럽다\nMeaning: noisy\nExample: 그곳은 너무 시끄러워요.\nTranslation: It's too noisy there.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "vocab",
+      "concept": "시끄럽다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0031",
+    "page_content": "Expression: 그러면\nMeaning: then\nExample: 가: 점심은 한식이 먹고 싶어요.\n나: 그러면 비빔밥은 어때요?\nTranslation: A: I want to eat Korean food for lunch.\nB: Then how about Bibimbap?",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "expressions",
+      "concept": "그러면",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0032",
+    "page_content": "Expression: (장소/물건/음식)은 어때요?\nMeaning: How/what about (place/item/food)?\nExample: 친구 선물로 책은 어때요?\nTranslation: How about a book as a gift to your friend?",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "expressions",
+      "concept": "(장소/물건/음식)은 어때요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0033",
+    "page_content": "Expression: 알겠어요\nMeaning: Okay\nExample: 가: 여러분 같이 청소해요.\n나: 알겠어요. 같이 청소해요.\nTranslation: A: Everyone, Let's clean together.\nB: Okay. Let's clean together.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "expressions",
+      "concept": "알겠어요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0034",
+    "page_content": "Grammar: 에게서/한테서\nMeaning: It indicates the starting point or the subject of a specific action.\nForm 1:\nForm: Noun + 에게서\nExample: 언니에게서 들었어요.\nTranslation: I heard it from my older sister.\nForm 2:\nForm: Noun + 한테서\nExample: 언니한테서 들었어요.\nTranslation: I heard it from my older sister.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "grammar",
+      "concept": "에게서/한테서",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0035",
+    "page_content": "Grammar: -어 보다\nMeaning: It indicates an attempt of an action without prior experience.\nForm 1:\nForm: Verb + (ㅏ,ㅓ X) + -어 보다\nExample: 이 옷을 보세요.\nTranslation: Try this clothes.\nForm 2:\nForm: Verb + (ㅏ,ㅓ O) + -아 보다\nExample: 강남에 가 보세요.\nTranslation: Try going to Gangnam.\nForm 3:\nForm: Verb + -하다 → -해 보다\nExample: 한국어를 공부해 보세요.\nTranslation: Try studying Korean.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "grammar",
+      "concept": "-어 보다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0036",
+    "page_content": "Sentence: 여러분은 옷을 어디에서 사요?\nMeaning: Where do you buy clothes?",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "sentence",
+      "concept": "여러분은 옷을 어디에서 사요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0037",
+    "page_content": "Sentence: 그곳은 어때요?\nMeaning: How about there?",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "sentence",
+      "concept": "그곳은 어때요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0038",
+    "page_content": "Sentence: 귀걸이를 선물하려고 해요. 어디에서 살 수 있어요?\n명동에 가 보세요.\n명동은 너무 시끄러웠어요. 명동에 가고 싶지 않아요.\n강남은 어때요? 강남에 귀걸이 가게가 많으니까요. 후안 씨에게서 들었어요.\n아, 알겠어요. 고마워요.\nMeaning: I'd like to give someone a pair of earrings. Where can I buy them?\nTry Myeong-dong.\nMyeong-dong was too noisy. I don't want to go there.\nHow about Gangnam? There are lots of shops selling earrings there. I heard that from Juan.\nOh, okay. Thank you.",
+    "metadata": {
+      "level": "2",
+      "unit": 2,
+      "type": "sentence",
+      "concept": "귀걸이를 선물하려고 해요. 어디에서 살 수 있어요?\n명동에 가 보세요.\n명동은 너무 시끄러웠어요. 명동에 가고 싶지 않아요.\n강남은 어때요? 강남에 귀걸이 가게가 많으니까요. 후안 씨에게서 들었어요.\n아, 알겠어요. 고마워요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0039",
+    "page_content": "Vocabulary: 멋있다\nMeaning: handsome\nExample: 제 남자친구는 아주 멋있어요.\nTranslation: My boyfriend is very handsome.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "멋있다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0040",
+    "page_content": "Vocabulary: 귀엽다\nMeaning: cute\nExample: 제 동생은 5살이에요. 정말 귀여워요.\nTranslation: My little brother is five years old. He is so cute.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "귀엽다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0041",
+    "page_content": "Vocabulary: 얼굴\nMeaning: face\nExample: 그 사람의 얼굴을 알아요?\nTranslation: Do you know his face?",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "얼굴",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0042",
+    "page_content": "Vocabulary: 까만색\nMeaning: black\nExample: 저는 까만색 바지를 입고 있어요.\nTranslation: I'm wearing black pants.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "까만색",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0043",
+    "page_content": "Vocabulary: 빨간색\nMeaning: red\nExample: 제 가방은 빨간색이에요.\nTranslation: My bag is red.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "빨간색",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0044",
+    "page_content": "Vocabulary: 하얀색\nMeaning: white\nExample: 제 동생은 하얀색 모자를 좋아해요.\nTranslation: My little brother likes white hats.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "하얀색",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0045",
+    "page_content": "Vocabulary: 파란색\nMeaning: blue\nExample: 우리 형은 파란색 티셔츠를 자주 입어요.\nTranslation: My older brother often wears a blue T-shirt.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "vocab",
+      "concept": "파란색",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0046",
+    "page_content": "Expression: (사람)은 어떻게 생겼어요?\nMeaning: What does (someone) look like?\nExample: 동생은 어떻게 생겼어요?\nTranslation: What does your little brother look like?",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "expressions",
+      "concept": "(사람)은 어떻게 생겼어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0047",
+    "page_content": "Expression: 키가 크다/작다\nMeaning: tall/short\nExample: 우리 언니는 키가 커요.\nTranslation: My big sister is tall.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "expressions",
+      "concept": "키가 크다/작다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0048",
+    "page_content": "Expression: 머리가 길다/짧다\nMeaning: have long/short hair\nExample: 제 여자 친구는 머리가 길어요.\nTranslation: My girlfriend has long hair.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "expressions",
+      "concept": "머리가 길다/짧다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0049",
+    "page_content": "Grammar: -은\nMeaning: It is attached to an adjective to decorate the verb, and indicates the current state.\nForm 1:\nForm: Adjective + (받침 O) + -은\nExample: 머리가 짧은 사람이 제 누나예요.\nTranslation: The person with short hair is my older sister.\nForm 2:\nForm: Adjective + (받침 X) + -ㄴ\nExample: 머리가 긴 사람이 제 누나예요.\nTranslation: The person with long hair is my older sister.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "grammar",
+      "concept": "-은",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0050",
+    "page_content": "Grammar: -는\nMeaning: It is attached to a verb to decorate the noun, and indicates the current progression of an incident or action.\nForm 1:\nForm: Adjective + -는\nExample: 아이스크림 먹는 사람이 제 누나에요.\nTranslation: The person eating ice cream is my older sister.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "grammar",
+      "concept": "-는",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0051",
+    "page_content": "Grammar: 께\nMeaning: It is attached to a noun of the person subject to the honorific to indicate that he or she is influenced by a specific action.\nForm 1:\nForm: Noun + 께\nExample: 고향에 계신 부모님께 편지를 써요.\nTranslation: I'm writing a letter to my parents back home.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "grammar",
+      "concept": "께",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0052",
+    "page_content": "Sentence: 여러분은 처음 만나는 사람과 약속을 해봤어요?\nMeaning: Have you ever made a date with someone you met for the first time?",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "sentence",
+      "concept": "여러분은 처음 만나는 사람과 약속을 해봤어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0053",
+    "page_content": "Sentence: 그때 약속 장소에서 어떻게 그 사람을 찾았어요?\nMeaning: How did you find that person at the meeting place then?",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "sentence",
+      "concept": "그때 약속 장소에서 어떻게 그 사람을 찾았어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0054",
+    "page_content": "Sentence: 나는 반 친구들하고 같이 공원에 소풍을 갔습니다. 우리는 큰 나무 밑에 앉아서 이야기를 하고 놀았습니다. 이것은 그때 찍은 사진입니다. 나는 긴 머리에 짧은 바지를 입고 있습니다. 그리고 큰 가방을 메고 있습니다. 나는 어디에 있습니까? 나를 찾아보세요.\nMeaning: I went on a picnic in the park with my classmates. We sat under a big tree, talked, and had fun. This is a photo we took that day. I have long hair and I'm wearing shorts. I'm also carrying a large bag over my shoulder. Where am I? See if you can find me.",
+    "metadata": {
+      "level": "2",
+      "unit": 3,
+      "type": "sentence",
+      "concept": "나는 반 친구들하고 같이 공원에 소풍을 갔습니다. 우리는 큰 나무 밑에 앉아서 이야기를 하고 놀았습니다. 이것은 그때 찍은 사진입니다. 나는 긴 머리에 짧은 바지를 입고 있습니다. 그리고 큰 가방을 메고 있습니다. 나는 어디에 있습니까? 나를 찾아보세요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0055",
+    "page_content": "Vocabulary: 마트\nMeaning: mart\nExample: 마트에서 장을 보고 음식을 만들어요.\nTranslation: I shop at the mart and make food.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "마트",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0056",
+    "page_content": "Vocabulary: 공짜\nMeaning: free\nExample: 오늘 사과 5개를 사세요. 그럼 하나는 공짜예요.\nTranslation: Buy five apples today and get one for free.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "공짜",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0057",
+    "page_content": "Vocabulary: 할인\nMeaning: discount\nExample: 쿠폰으로 할인 받을 수 있어요?\nTranslation: Can I get a discount with a coupon?",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "할인",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0058",
+    "page_content": "Vocabulary: 고추장\nMeaning: gochujang (korean chili paste)\nExample: 떡볶이를 만들 거예요. 떡과 고추장이 필요해요.\nTranslation: I'm going to make tteokbokki. I will need ttock (rice cakes) and gochujang.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "고추장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0059",
+    "page_content": "Vocabulary: 된장\nMeaning: doenjang (soybean paste)\nExample: 된장찌개에는 된장, 호박, 두부가 필요해요.\nTranslation: Doenjang-jjigae [soybean paste stew] requires Doenjang, pumpkin, and tofu.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "된장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0060",
+    "page_content": "Vocabulary: 간장\nMeaning: soy sauce\nExample: 간장을 많이 넣어서 짜요.\nTranslation: It’s salty because I added a lot of soy sauce.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "간장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0061",
+    "page_content": "Vocabulary: 설탕\nMeaning: sugar\nExample: 저는 커피에 설탕을 안 넣어요.\nTranslation: I don’t put sugar in my coffee.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "설탕",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0062",
+    "page_content": "Vocabulary: 쌀\nMeaning: rice\nExample: 쌀을 씻어서 밥을 지어요.\nTranslation: Wash rice and cook rice.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "쌀",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0063",
+    "page_content": "Vocabulary: 밀가루\nMeaning: flour\nExample: 빵을 만들 거예요. 밀가루가 필요해요.\nTranslation: I'm going to make bread. I will need some flour.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "밀가루",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0064",
+    "page_content": "Vocabulary: 소고기\nMeaning: beef\nExample: 저녁에 소고기로 불고기를 해 먹어요.\nTranslation: Let's make beef bulgogi for dinner.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "소고기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0065",
+    "page_content": "Vocabulary: 돼지고기\nMeaning: pork\nExample: 저는 돼지고기 중에서 삼겹살을 제일 좋아해요.\nTranslation: I like samgyeopsal (grilled pork belly) the most among pork.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "돼지고기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0066",
+    "page_content": "Vocabulary: 닭고기\nMeaning: chicken\nExample: 닭고기를 튀겨서 치킨을 만들어요.\nTranslation: Let’s fry chicken to make fried chicken.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "닭고기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0067",
+    "page_content": "Vocabulary: 야채\nMeaning: vegetable\nExample: 고기와 야채를 같이 먹어야 해요.\nTranslation: You should eat meat and vegetables together.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "vocab",
+      "concept": "야채",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0068",
+    "page_content": "Expression: 여기 있어요\nMeaning: Here it is\nExample: 사과가 어디에 있어요? 여기 있어요.\nTranslation: Where is the apple? Here it is.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "expressions",
+      "concept": "여기 있어요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0069",
+    "page_content": "Expression: 국을 끓이다\nMeaning: make soup\nExample: 생일이라서 미역국을 끓였어요.\nTranslation: I made seaweed soup because it's your birthday.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "expressions",
+      "concept": "국을 끓이다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0070",
+    "page_content": "Expression: 고기를 굽다\nMeaning: roast meat\nExample: 고기를 구워서 먹어요.\nTranslation: I roast meat and eat it.",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "expressions",
+      "concept": "고기를 굽다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0071",
+    "page_content": "Grammar: -는데\nMeaning: It indicates the environment or situation of the following sentence.\nForm 1:\nForm: Verb + -는데\nExample: 어제 백화점에서 치마를 샀는데 어때요?\nTranslation: I bought a skirt at the department store yesterday. What do you think?\nForm 2:\nForm: Adjective + (받침 O) + -은데\nExample: 치마가 작은데 환불할까요?\nTranslation: The skirt is small. Should I get a refund?\nForm 3:\nForm: Adjective + (받침 X) + -ㄴ데\nExample: 치마가 큰데 환불할까요?\nTranslation: The skirt is big. Should I get a refund?",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "grammar",
+      "concept": "-는데",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0072",
+    "page_content": "Grammar: -는 것\nMeaning: It is attached after a verb to indicate that it functions as a noun.\nForm 1:\nForm: Verb + -는 것\nExample: 이번 주말에 가족여행으로 어디를 가는 것이 좋을까?\nTranslation: Where should we go for a family trip this weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "grammar",
+      "concept": "-는 것",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0073",
+    "page_content": "Sentence: 무슨 요리를 할 수 있어요?\nMeaning: What food can you cook?",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "sentence",
+      "concept": "무슨 요리를 할 수 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0074",
+    "page_content": "Sentence: 여러분은 마트에서 주로 무엇을 사요?\nMeaning: What do you usually buy at the mart?",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "sentence",
+      "concept": "여러분은 마트에서 주로 무엇을 사요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0075",
+    "page_content": "Sentence: 대한마트 추석 특별 할인행사\n대한마트에서 추석을 맞아 특별한 할인 행사를 합니다. 일주일 동안 일부 양념과 고기 가격을 할인합니다. 자세한 내용은 아래를 읽어보세요.\n- 기간: 9월 1일~9월 7일\n- 할인율: 양념 10%, 고기 20%\n양념: 간장, 고추장\n고기: 돼지고기, 닭고기\n빨리 오시는 100분께는 선물도 드립니다. 대한마트로 오세요!\nMeaning: Daehan Mart's special Chuseok sale\nTo celebrate Chuseok, Daehan Mart is offering discounts on selected seasonings and meats for one week. See the details below.\nDates: September 1–7.\nDiscounts: 10% off seasonings and 20% off meat.\nSeasonings: soy sauce and gochujang. Meat: pork and chicken.\nThe first 100 customers will also receive a gift. Come to Daehan Mart!",
+    "metadata": {
+      "level": "2",
+      "unit": 4,
+      "type": "sentence",
+      "concept": "대한마트 추석 특별 할인행사\n대한마트에서 추석을 맞아 특별한 할인 행사를 합니다. 일주일 동안 일부 양념과 고기 가격을 할인합니다. 자세한 내용은 아래를 읽어보세요.\n- 기간: 9월 1일~9월 7일\n- 할인율: 양념 10%, 고기 20%\n양념: 간장, 고추장\n고기: 돼지고기, 닭고기\n빨리 오시는 100분께는 선물도 드립니다. 대한마트로 오세요!",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0076",
+    "page_content": "Vocabulary: 예약\nMeaning: reservation\nExample: 이 메뉴는 예약하셔야 돼요.\nTranslation: You have to make a reservation for this menu.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "예약",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0077",
+    "page_content": "Vocabulary: 주문\nMeaning: order\nExample: 저희 주문할게요.\nTranslation: We'd like to order.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "주문",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0078",
+    "page_content": "Vocabulary: 취소\nMeaning: cancel\nExample: 메뉴 하나는 취소하고 싶어요.\nTranslation: I'd like to cancel one menu.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "취소",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0079",
+    "page_content": "Vocabulary: 포장\nMeaning: to-go, take-out\nExample: 이 음식을 포장해 주세요.\nTranslation: Can I take this to go?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "포장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0080",
+    "page_content": "Vocabulary: 접시\nMeaning: plate\nExample: 이 접시에 음식을 담으세요.\nTranslation: Put the food on this plate.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "접시",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0081",
+    "page_content": "Vocabulary: 숟가락\nMeaning: spoon\nExample: 숟가락 좀 바꿔주세요.\nTranslation: Please change the spoon.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "숟가락",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0082",
+    "page_content": "Vocabulary: 수저\nMeaning: spoon & chopsticks\nExample: 여기 수저 좀 주세요.\nTranslation: Please give me a set of spoon & chopsticks.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "수저",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0083",
+    "page_content": "Vocabulary: 젓가락\nMeaning: chopsticks\nExample: 젓가락으로 자장면을 먹어요.\nTranslation: I eat jajangmyeon with chopsticks.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "젓가락",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0084",
+    "page_content": "Vocabulary: 계산\nMeaning: bill\nExample: 다 먹었으니까 계산을 할까요?\nTranslation: Since we're done eating, shall we pay our bill?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "계산",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0085",
+    "page_content": "Vocabulary: 영수증\nMeaning: receipt\nExample: 영수증을 드릴까요?\nTranslation: Would you like a receipt?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "vocab",
+      "concept": "영수증",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0086",
+    "page_content": "Expression: 주문할게요\nMeaning: I'd like to order\nExample: 저희 주문할게요.\nTranslation: We'd like to order.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "expressions",
+      "concept": "주문할게요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0087",
+    "page_content": "Expression: 뭘 드릴까요?\nMeaning: What can I get for you?\nExample: 주문하시겠어요? 뭘 드릴까요?\nTranslation: May I take your order? What can I get for you?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "expressions",
+      "concept": "뭘 드릴까요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0088",
+    "page_content": "Expression: 반찬이 나오다\nMeaning: get banchan (side dishes)\nExample: 밥하고 다섯 가지 반찬이 나왔어요.\nTranslation: We got rice and five different side dishes.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "expressions",
+      "concept": "반찬이 나오다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0089",
+    "page_content": "Grammar: -을게\nMeaning: It comes after a verb to indicate a will or promise to do something in the future.\nForm 1:\nForm: Verb + (받침 o) + -을게\nExample: 내일 할게요.\nTranslation: I'll do it tomorrow.\nForm 2:\nForm: Verb + (받침 X) + -ㄹ게\nExample: 내일 전화할게\nTranslation: I'll call you tomorrow.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "grammar",
+      "concept": "-을게",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0090",
+    "page_content": "Grammar: -기\nMeaning: It comes after a verb or adjective to indicate that it functions as a noun.\nForm 1:\nForm: Verb, Adjective + -기\nExample: 집 근처에 슈퍼마켓이 있어서 살기가 편해요.\nTranslation: There's a supermarket near my home, so it's a convenient place to live.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "grammar",
+      "concept": "-기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0091",
+    "page_content": "Sentence: 두 사람이 어디에 있어요?\nMeaning: Where are the two people?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "sentence",
+      "concept": "두 사람이 어디에 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0092",
+    "page_content": "Sentence: 누구하고 대화를 하고 있어요?\nMeaning: Who are they talking with?",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "sentence",
+      "concept": "누구하고 대화를 하고 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0093",
+    "page_content": "Sentence: ○○○○년 ○○월 ○○일 ○요일, 날씨: 맑음\n한국 여행 첫날. 드디어 한국 식당에 갔다. 한국 식당에는 신기한 것이 많다. 하나는 주문할 때 벨을 사용하는 것이다. 처음에는 몰라서 주문하기 어려웠지만 나중에는 정말 편했다. 또 메뉴를 두 가지 시켰는데 반찬이 다섯 개가 나왔다. 계산할 때 보니까 반찬은 다 공짜였다! 내일 또 한국 식당에 가고 싶다.\nMeaning: Year __, month __, day __, weekday __. Weather: clear.\nFirst day of my trip to Korea. I finally went to a Korean restaurant. There were many things I'd never seen before. One was the bell you use to order. At first it was hard to order because I didn't know about it, but once I knew, it was really convenient. I ordered two dishes and got five side dishes as well. When I paid, I realized all the side dishes were free! I'd like to go to a Korean restaurant again tomorrow.",
+    "metadata": {
+      "level": "2",
+      "unit": 5,
+      "type": "sentence",
+      "concept": "○○○○년 ○○월 ○○일 ○요일, 날씨: 맑음\n한국 여행 첫날. 드디어 한국 식당에 갔다. 한국 식당에는 신기한 것이 많다. 하나는 주문할 때 벨을 사용하는 것이다. 처음에는 몰라서 주문하기 어려웠지만 나중에는 정말 편했다. 또 메뉴를 두 가지 시켰는데 반찬이 다섯 개가 나왔다. 계산할 때 보니까 반찬은 다 공짜였다! 내일 또 한국 식당에 가고 싶다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0094",
+    "page_content": "Vocabulary: 하루\nMeaning: a day\nExample: 하루 동안 방을 청소해요.\nTranslation: I clean my room for a day.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "하루",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0095",
+    "page_content": "Vocabulary: 이틀\nMeaning: two days\nExample: 이틀 동안 수영을 배워요.\nTranslation: I learn swimming for two days.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "이틀",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0096",
+    "page_content": "Vocabulary: 사흘\nMeaning: three days\nExample: 사흘 동안 시험을 봐요.\nTranslation: I take the test for three days.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "사흘",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0097",
+    "page_content": "Vocabulary: 해외여행\nMeaning: overseas trip\nExample: 이번에 해외여행을 갈 거예요.\nTranslation: I'm going on an overseas trip this time.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "해외여행",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0098",
+    "page_content": "Vocabulary: 항공권\nMeaning: flight ticket\nExample: 항공권을 싸게 샀어요.\nTranslation: I bought my flight ticket at a cheap price.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "항공권",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0099",
+    "page_content": "Vocabulary: 기차표\nMeaning: train ticket\nExample: 기차표를 샀어요.\nTranslation: I bought a train ticket.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "기차표",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0100",
+    "page_content": "Vocabulary: 경치\nMeaning: scenery\nExample: 경치가 아름다워요.\nTranslation: The scenery is beautiful.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "경치",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0101",
+    "page_content": "Vocabulary: 관광\nMeaning: sightseeing\nExample: 거기에 가서 관광을 할 거예요.\nTranslation: I'm going to go sightseeing there.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "vocab",
+      "concept": "관광",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0102",
+    "page_content": "Expression: 계획을 세우다\nMeaning: make a plan\nExample: 휴가 계획을 다 세웠어요.\nTranslation: I've made all my vacation plans.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "expressions",
+      "concept": "계획을 세우다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0103",
+    "page_content": "Expression: 부럽다\nMeaning: envy\nExample: 와, 부러워요.\nTranslation: Wow, I envy you.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "expressions",
+      "concept": "부럽다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0104",
+    "page_content": "Expression: (정보)를 알아보다\nMeaning: look up (information)\nExample: 항공권을 알아봤어요.\nTranslation: I looked up an airline ticket.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "expressions",
+      "concept": "(정보)를 알아보다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0105",
+    "page_content": "Grammar: -기로 하다\nMeaning: It indicates a plan or decision over whether to carry out a specific action.\nForm 1:\nForm: Verb + -기로 하다\nExample: 도서관에서 만나기로 해요.\nTranslation: Let's meet at the library.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "grammar",
+      "concept": "-기로 하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0106",
+    "page_content": "Grammar: -은 적이 있다\nMeaning: It is used to talk about an incident or experience from the past.\nForm 1:\nForm: Verb + (받침 O) + -은 적이 있다\nExample: 네, 불고기를 먹은 적이 있어요.\nTranslation: Yes, I've had bulgogi before.\nForm 2:\nForm: Verb + (받침 X,ㄹ) + -ㄴ 적이 있다\nExample: 네, 불고기를 만든 적이 있어요.\nTranslation: Yes, I've made bulgogi before.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "grammar",
+      "concept": "-은 적이 있다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0107",
+    "page_content": "Sentence: 여름휴가에 무엇을 할까요?\nMeaning: What do you want to do for this summer vacation?",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "sentence",
+      "concept": "여름휴가에 무엇을 할까요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0108",
+    "page_content": "Sentence: 여름휴가에 어디에 가고 싶어요?\nMeaning: Where do you want to go for your summer vacation?",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "sentence",
+      "concept": "여름휴가에 어디에 가고 싶어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0109",
+    "page_content": "Sentence: 여러분은 부산을 알아요? 부산에 가 봤어요?\nMeaning: Do you know Busan? Have you been to Busan?",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "sentence",
+      "concept": "여러분은 부산을 알아요? 부산에 가 봤어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0110",
+    "page_content": "Sentence: 부모님과 함께하는 제주도 여행\n날짜: 4월 5일 ~ 4월 7일\n4월 5일: 제주도 도착 / 유채꽃 구경 / 자유 관광\n4월 6일: 성산일출봉 등산 / 자유 관광\n4월 7일: 자유 관광 / 인천공항 출발\n저는 이번 여름휴가 때 부모님과 함께 여행을 갈 겁니다. 부모님께서는 제주도에 다녀오신 적이 없으십니다. 그래서 제주도에 가기로 했습니다. 제주도 여행 광고를 보고 제주도 여행 계획을 세웠습니다. 자유 관광을 할 때 부모님께서 가고 싶으신 곳에 가기로 했습니다. 우리는 유채꽃을 구경할 겁니다. 그리고 제주도에서 유명한 성산일출봉도 등산할 겁니다. 등산을 하고 바다도 구경할 겁니다. 부모님과 함께 아름다운 제주도의 경치를 구경하고 즐거운 휴가를 보내고 싶습니다.\nMeaning: Trip to Jeju Island with my parents, April 5–7.\nApril 5: Arrive on Jeju Island, see the canola flowers, and explore independently. April 6: Hike Seongsan Ilchulbong and explore independently. April 7: Free time for sightseeing, then depart for Incheon Airport.\nThis summer vacation I'm going on a trip with my parents. They've never visited Jeju Island, so we decided to go there. I planned the trip after seeing an advertisement for Jeju. During our free time, we've decided to go wherever my parents would like. We'll see the canola flowers and hike Seongsan Ilchulbong, a famous peak on Jeju. After the hike we'll go see the sea. I want to enjoy the beautiful scenery and have a lovely vacation with my parents.",
+    "metadata": {
+      "level": "2",
+      "unit": 6,
+      "type": "sentence",
+      "concept": "부모님과 함께하는 제주도 여행\n날짜: 4월 5일 ~ 4월 7일\n4월 5일: 제주도 도착 / 유채꽃 구경 / 자유 관광\n4월 6일: 성산일출봉 등산 / 자유 관광\n4월 7일: 자유 관광 / 인천공항 출발\n저는 이번 여름휴가 때 부모님과 함께 여행을 갈 겁니다. 부모님께서는 제주도에 다녀오신 적이 없으십니다. 그래서 제주도에 가기로 했습니다. 제주도 여행 광고를 보고 제주도 여행 계획을 세웠습니다. 자유 관광을 할 때 부모님께서 가고 싶으신 곳에 가기로 했습니다. 우리는 유채꽃을 구경할 겁니다. 그리고 제주도에서 유명한 성산일출봉도 등산할 겁니다. 등산을 하고 바다도 구경할 겁니다. 부모님과 함께 아름다운 제주도의 경치를 구경하고 즐거운 휴가를 보내고 싶습니다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0111",
+    "page_content": "Vocabulary: 내과\nMeaning: internal medicine department\nExample: 배가 아파서 내과에 가요.\nTranslation: I have a stomachache so I will go to the internal medicine department.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "내과",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0112",
+    "page_content": "Vocabulary: 치과\nMeaning: dentist\nExample: 이를 뽑으러 치과에 가요.\nTranslation: I will go to the dentist to pull out my tooth.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "치과",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0113",
+    "page_content": "Vocabulary: 기침\nMeaning: cough\nExample: 감기에 걸려서 기침이 나요.\nTranslation: I have a cough because I caught a cold.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "기침",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0114",
+    "page_content": "Vocabulary: 두통\nMeaning: headache\nExample: 스트레스를 받아서 두통이 생겼어요.\nTranslation: I got a headache because of stress.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "두통",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0115",
+    "page_content": "Vocabulary: 배탈\nMeaning: stomachache\nExample: 매운 음식을 자주 먹어서 배탈이 났어요.\nTranslation: I got a stomachache because I eat spicy food too often.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "배탈",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0116",
+    "page_content": "Vocabulary: 재채기\nMeaning: sneeze\nExample: 봄에 꽃가루가 날려요. 재채기가 나요.\nTranslation: I'm sneezing because of the pollen flying around in spring.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "재채기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0117",
+    "page_content": "Vocabulary: 콧물\nMeaning: runny nose\nExample: 감기에 걸려서 콧물이 나와요.\nTranslation: I have a runny nose because I caught a cold.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "콧물",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0118",
+    "page_content": "Vocabulary: 열\nMeaning: fever\nExample: 감기에 걸려서 몸에서 열이 나요.\nTranslation: I have a fever because I caught a cold.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "열",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0119",
+    "page_content": "Vocabulary: 치료\nMeaning: treatment\nExample: 의사 선생님이 치료해 주실 거예요.\nTranslation: The doctor will give you treatment.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "치료",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0120",
+    "page_content": "Vocabulary: 감기약\nMeaning: cold medicine\nExample: 감기에 걸렸어요. 약국에서 감기약을 사요.\nTranslation: I caught a cold, so I will buy cold medicine at the pharmacy.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "감기약",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0121",
+    "page_content": "Vocabulary: 소화제\nMeaning: digestive medicine\nExample: 소화가 잘 안 돼서 소화제를 먹었어요.\nTranslation: I had indigestion, so I took digestive medicine.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "소화제",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0122",
+    "page_content": "Vocabulary: 수술\nMeaning: operation\nExample: 큰 병이 있네요. 빨리 수술하세요.\nTranslation: You have a serious disease. You have to get an operation quick.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "vocab",
+      "concept": "수술",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0123",
+    "page_content": "Expression: 어떻게 오셨어요?\nMeaning: What brought you here?\nExample: 어떻게 오셨어요? 배가 아파서 왔어요?\nTranslation: What brought you here? Do you have a stomachache?",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "expressions",
+      "concept": "어떻게 오셨어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0124",
+    "page_content": "Expression: 감기에 걸리다\nMeaning: catch a cold\nExample: 감기에 걸려서 콧물이 나요.\nTranslation: I caught a cold, so I have a runny nose.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "expressions",
+      "concept": "감기에 걸리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0125",
+    "page_content": "Expression: 소화가 되다\nMeaning: digestion\nExample: 식사 후에 가벼운 운동을 하면 소화가 잘 돼요.\nTranslation: Light exercise after a meal helps digestion.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "expressions",
+      "concept": "소화가 되다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0126",
+    "page_content": "Grammar: -게\nMeaning: It indicates the purpose or result of an action.\nForm 1:\nForm: Verb, Adjective + -게\nExample: 바람이 들어오지 않게 창문을 닫으세요.\nTranslation: Close the window so the wind doesn't come in.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "grammar",
+      "concept": "-게",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0127",
+    "page_content": "Grammar: -지 말다\nMeaning: It indicates a restriction on an action.\nForm 1:\nForm: Verb + -지 말다\nExample: 사진을 찍지 마세요.\nTranslation: Please don't take photos.",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "grammar",
+      "concept": "-지 말다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0128",
+    "page_content": "Sentence: 여러분은 아프면 어떻게 해요?\nMeaning: What do you do when you're sick?",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "sentence",
+      "concept": "여러분은 아프면 어떻게 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0129",
+    "page_content": "Sentence: 여러분은 병원에 가 본 적이 있어요?\nMeaning: Have you ever been to a hospital?",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "sentence",
+      "concept": "여러분은 병원에 가 본 적이 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0130",
+    "page_content": "Sentence: 김세종 교수님께.\n교수님, 안녕하세요. 샤오위입니다. 제가 어제 수업에 못 갔는데, 미리 말씀을 못 드렸어요. 죄송합니다. 어제 아침에 갑자기 두통이 생기고 열이 많이 나서 병원에 갔습니다. 지금은 감기약을 먹어서 괜찮습니다. 다음 수업 때는 건강한 모습으로 뵙겠습니다. 감사합니다.\n샤오위 올림\nMeaning: Dear Professor Kim Sejong,\nThis is Xiaowei. I missed class yesterday and wasn't able to let you know beforehand. I'm sorry. Yesterday morning I suddenly developed a headache and a high fever, so I went to the hospital. I've taken cold medicine and feel fine now. I look forward to seeing you in good health at our next class. Thank you.\nSincerely, Xiaowei",
+    "metadata": {
+      "level": "2",
+      "unit": 7,
+      "type": "sentence",
+      "concept": "김세종 교수님께.\n교수님, 안녕하세요. 샤오위입니다. 제가 어제 수업에 못 갔는데, 미리 말씀을 못 드렸어요. 죄송합니다. 어제 아침에 갑자기 두통이 생기고 열이 많이 나서 병원에 갔습니다. 지금은 감기약을 먹어서 괜찮습니다. 다음 수업 때는 건강한 모습으로 뵙겠습니다. 감사합니다.\n샤오위 올림",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0131",
+    "page_content": "Vocabulary: 예매\nMeaning: reserve\nExample: 영화 표는 제가 예매할게요.\nTranslation: I'll reserve the movie tickets.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "예매",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0132",
+    "page_content": "Vocabulary: 시간표\nMeaning: schedule\nExample: 영화 시간표를 확인해 볼게요.\nTranslation: Let me check the movie schedule.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "시간표",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0133",
+    "page_content": "Vocabulary: 자리\nMeaning: seat\nExample: 자리가 없어요.\nTranslation: There are no seats available.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "자리",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0134",
+    "page_content": "Vocabulary: 평일\nMeaning: weekday\nExample: 평일이라서 표가 많아요.\nTranslation: There are a lot of tickets avaliable because it's a weekday.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "평일",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0135",
+    "page_content": "Vocabulary: 휴일\nMeaning: holiday\nExample: 휴일에 영화 볼까요?\nTranslation: Shall we watch a movie during the holiday?",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "휴일",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0136",
+    "page_content": "Vocabulary: 무료\nMeaning: free\nExample: 한 명은 무료로 볼 수 있어요.\nTranslation: One person can watch for free.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "무료",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0137",
+    "page_content": "Vocabulary: 팔리다\nMeaning: sell\nExample: 표가 다 팔렸어요.\nTranslation: The tickets are sold out.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "팔리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0138",
+    "page_content": "Vocabulary: 남다\nMeaning: be left\nExample: 시간이 남았어요.\nTranslation: There's time left.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "남다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0139",
+    "page_content": "Vocabulary: 무섭다\nMeaning: scary\nExample: 이 영화는 정말 무서워요.\nTranslation: This movie is really scary.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "무섭다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0140",
+    "page_content": "Vocabulary: 지루하다\nMeaning: boring\nExample: 영화가 좀 지루했어요.\nTranslation: The movie was a bit boring.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "vocab",
+      "concept": "지루하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0141",
+    "page_content": "Expression: (그럼) 지금 바로\nMeaning: (then) right now\nExample: (그럼) 지금 바로 예매할 수 있는 영화는 뭐예요?\nTranslation: (Then) What movie can I book right now?",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "expressions",
+      "concept": "(그럼) 지금 바로",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0142",
+    "page_content": "Expression: 얼른 가져올게요\nMeaning: I'll bring (something) right away\nExample: 얼른 노트북을 가져올게요.\nTranslation: I'll bring the laptop right away.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "expressions",
+      "concept": "얼른 가져올게요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0143",
+    "page_content": "Expression: (표)를 예매하다\nMeaning: to book (a ticket)\nExample: 휴대 전화로 영화 표를 예매했어요.\nTranslation: I booked movie tickets on my cell phone.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "expressions",
+      "concept": "(표)를 예매하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0144",
+    "page_content": "Grammar: -을래\nMeaning: It indicates a person's intention or interests on a matter or a choice as a question. It is widely used in informal speech.\nForm 1:\nForm: Verb + (받침 O) + -을래\nExample: 오늘 불고기 먹을래?\nTranslation: Do you want to eat bulgogi today?\nForm 2:\nForm: Verb + (받침 X,ㄹ) + -ㄹ래\nExample: 오늘 영화 볼래?\nTranslation: Do you want to see a movie today?",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "grammar",
+      "concept": "-을래",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0145",
+    "page_content": "Grammar: 밖에\nMeaning: It indicates that there are no chances of selecting different choice or that it is the only option. It must be used right before an expression of denial.\nForm 1:\nForm: Noun + 밖에\nExample: 조금밖에 안 남았어요. 빨리 가요.\nTranslation: There's only a little time left. Let's hurry.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "grammar",
+      "concept": "밖에",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0146",
+    "page_content": "Sentence: 남자 친구, 여자 친구가 같이 데이트를 해요.\nMeaning: A boy and a girl go out on a date together.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "sentence",
+      "concept": "남자 친구, 여자 친구가 같이 데이트를 해요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0147",
+    "page_content": "Sentence: 만나면 보통 뭐해요? 영화를 봐요?\nMeaning: What do you usually do when you meet someone? Do you watch movies?",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "sentence",
+      "concept": "만나면 보통 뭐해요? 영화를 봐요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0148",
+    "page_content": "Sentence: 나타샤 씨, 우리 화요일에 영화 볼래요? 이번에 하는 영화를 나타샤 씨와 함께 보고 싶어요. 인기가 많은 영화라서 자리가 많이 안 남았어요. 휴일에는 자리가 없어서 평일에 봐야 해요. 평일에 같이 영화를 볼 수 있어요? 화요일 오전에만 자리가 있어요. 다섯 자리밖에 안 남아서 빨리 예매해야 돼요. 연락 주세요.\nMeaning: Natasha, would you like to see a movie on Tuesday? I'd like to see the movie that's showing now with you. It's popular, so there aren't many seats left. There are no seats on the holiday, so we'll have to go on a weekday. Can you see it with me on a weekday? Only Tuesday morning has seats available. There are just five seats left, so we need to book quickly. Please let me know.",
+    "metadata": {
+      "level": "2",
+      "unit": 8,
+      "type": "sentence",
+      "concept": "나타샤 씨, 우리 화요일에 영화 볼래요? 이번에 하는 영화를 나타샤 씨와 함께 보고 싶어요. 인기가 많은 영화라서 자리가 많이 안 남았어요. 휴일에는 자리가 없어서 평일에 봐야 해요. 평일에 같이 영화를 볼 수 있어요? 화요일 오전에만 자리가 있어요. 다섯 자리밖에 안 남아서 빨리 예매해야 돼요. 연락 주세요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0149",
+    "page_content": "Vocabulary: 낚시\nMeaning: fishing\nExample: 주말에 낚시하러 갈 거예요.\nTranslation: I'm going fishing this weekend.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "낚시",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0150",
+    "page_content": "Vocabulary: 경기\nMeaning: game\nExample: 주말에 같이 운동 경기를 보러 갈래요?\nTranslation: Do you want to go to the sports game together this weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "경기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0151",
+    "page_content": "Vocabulary: 소풍\nMeaning: picnic\nExample: 주말에 공원으로 소풍 갈래요?\nTranslation: Would you like to go on a picnic to the park this weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "소풍",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0152",
+    "page_content": "Vocabulary: 부지런하다\nMeaning: diligent\nExample: 정말 부지런하네요.\nTranslation: You're very diligent.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "부지런하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0153",
+    "page_content": "Vocabulary: 귀찮다\nMeaning: feel lazy\nExample: 나가기 귀찮아요.\nTranslation: I feel lazy to go out.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "귀찮다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0154",
+    "page_content": "Vocabulary: 가끔\nMeaning: sometimes\nExample: 가끔 한국 음식을 먹어요.\nTranslation: I sometimes eat Korean food.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "가끔",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0155",
+    "page_content": "Vocabulary: 늘\nMeaning: always\nExample: 늘 한국어 공부를 해요.\nTranslation: I always study Korean.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "늘",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0156",
+    "page_content": "Vocabulary: 거의\nMeaning: almost\nExample: 주말에는 거의 친구와 약속이 있어요.\nTranslation: I almost always see my friends on the weekends.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "거의",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0157",
+    "page_content": "Vocabulary: 매주\nMeaning: every\nExample: 매주 주말에 친구를 만나요.\nTranslation: I meet my friend every weekend.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "vocab",
+      "concept": "매주",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0158",
+    "page_content": "Expression: (사람/동물)이랑 같이\nMeaning: with (people / animals)\nExample: 친구랑 같이 영화를 봐요.\nTranslation: I watch movies with my friend.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "expressions",
+      "concept": "(사람/동물)이랑 같이",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0159",
+    "page_content": "Expression: 하지만\nMeaning: but (however)\nExample: 저는 한국어를 잘해요. 하지만 영어는 잘 못해요.\nTranslation: I'm good at Korean, but I'm not good at English.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "expressions",
+      "concept": "하지만",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0160",
+    "page_content": "Expression: (인물/사물/활동)에 관심이 있어요/없어요/많아요\nMeaning: be interested in/not interested in/very interested in\nExample: 저는 한국 음식에 관심이 있어요. 저는 여행하는 것에 관심이 없어요. 저는 요리하는 것에 관심이 많아요.\nTranslation: I'm interested in Korean food. I'm not interested in traveling. I'm very interested in cooking.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "expressions",
+      "concept": "(인물/사물/활동)에 관심이 있어요/없어요/많아요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0161",
+    "page_content": "Grammar: -는데\nMeaning: It is used when waiting for the other person's reaction or to display admiration when talking about a fact.\nForm 1:\nForm: Verb + -는데\nExample: 후안 씨가 운동을 잘하는데요.\nTranslation: Juan is really good at sports!\nForm 2:\nForm: Adjective + (받침 O) + -은데\nExample: 후안 씨가 키가 작은데요.\nTranslation: Juan is short!\nForm 3:\nForm: Adjective + (받침 X) + -ㄴ데\nExample: 후안 씨가 키가 큰데요.\nTranslation: Juan is tall!\nForm 4:\nForm: Adjective + ㄹ 받침 → -ㄴ데\nExample: 후안 씨 집이 먼데요.\nTranslation: Juan's house is far!",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "grammar",
+      "concept": "-는데",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0162",
+    "page_content": "Grammar: 마다\nMeaning: It is used to indicate that all the circumstances are similar, or each situation repeats every time.\nForm 1:\nForm: Noun + 마다\nExample: 저는 주말마다 등산을 해요.\nTranslation: I go hiking every weekend.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "grammar",
+      "concept": "마다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0163",
+    "page_content": "Sentence: 여러분은 주말에 보통 무엇을 해요?\nMeaning: What do you usually do on weekends?",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "sentence",
+      "concept": "여러분은 주말에 보통 무엇을 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0164",
+    "page_content": "Sentence: 주말마다 하는 것이 있어요?\nMeaning: Is there something you do every weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "sentence",
+      "concept": "주말마다 하는 것이 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0165",
+    "page_content": "Sentence: 이번 달은 주말마다 정말 바빠요. 이번 달 첫째 주 토요일에는 농구 경기를 보러 가요. 둘째 주 토요일에는 남자친구와 영화를 보기로 했어요. 셋째 주 토요일에는 친구와 쇼핑하기로 했어요. 넷째 주 토요일에는 남자친구와 함께 전주로 농구 경기를 보러 가요. 그리고 그다음 날까지 전주 여행을 할 거예요. 첫째 주부터 셋째 주까지 일요일마다 운동도 해요. 그래서 이번 달은 주말에 다른 것을 할 수 없어요.\nMeaning: I'm really busy every weekend this month. On the first Saturday, I'm going to see a basketball game. On the second Saturday, I've arranged to see a movie with my boyfriend, and on the third, to go shopping with a friend. On the fourth Saturday, my boyfriend and I are going to Jeonju to watch a basketball game, and we'll stay until the next day to explore the city. I'm also exercising every Sunday for the first three weeks. That's why I can't do anything else on weekends this month.",
+    "metadata": {
+      "level": "2",
+      "unit": 9,
+      "type": "sentence",
+      "concept": "이번 달은 주말마다 정말 바빠요. 이번 달 첫째 주 토요일에는 농구 경기를 보러 가요. 둘째 주 토요일에는 남자친구와 영화를 보기로 했어요. 셋째 주 토요일에는 친구와 쇼핑하기로 했어요. 넷째 주 토요일에는 남자친구와 함께 전주로 농구 경기를 보러 가요. 그리고 그다음 날까지 전주 여행을 할 거예요. 첫째 주부터 셋째 주까지 일요일마다 운동도 해요. 그래서 이번 달은 주말에 다른 것을 할 수 없어요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0166",
+    "page_content": "Vocabulary: 교환 학생\nMeaning: an exchange student\nExample: 올해 교환 학생으로 한국에 가요.\nTranslation: I'm going to Korea as an exchange student this year.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "교환 학생",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0167",
+    "page_content": "Vocabulary: 대학원\nMeaning: graduate school\nExample: 대학교를 졸업한 후에 대학원을 갈 거예요.\nTranslation: I'm going to graduate school after graduating from university.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "대학원",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0168",
+    "page_content": "Vocabulary: 전공\nMeaning: major\nExample: 후안 씨는 전공이 뭐예요?\nTranslation: What is your major, Juan?",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "전공",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0169",
+    "page_content": "Vocabulary: 학년\nMeaning: grade\nExample: 벌써 1학년이 끝나고 2학년이 돼요.\nTranslation: First grade is already over, and I am moving onto second grade.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "학년",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0170",
+    "page_content": "Vocabulary: 학기\nMeaning: semester\nExample: 방학이 끝나고 새 학기를 시작했어요.\nTranslation: After a vacation, new semester started.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "학기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0171",
+    "page_content": "Vocabulary: 출석하다\nMeaning: attend\nExample: 학생들이 날마다 수업에 출석해요.\nTranslation: Students attend class every day.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "출석하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0172",
+    "page_content": "Vocabulary: 결석하다\nMeaning: absent\nExample: 오늘 아파서 수업에 못 가고 결석했어요.\nTranslation: I was absent from class today because I was sick.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "결석하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0173",
+    "page_content": "Vocabulary: 지각\nMeaning: late\nExample: 버스가 늦게 와서 수업에 지각했어요.\nTranslation: I was late for class because the bus came late.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "지각",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0174",
+    "page_content": "Vocabulary: 성적\nMeaning: grade\nExample: 열심히 공부해서 좋은 성적을 받았어요.\nTranslation: I studied hard and got good grades.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "성적",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0175",
+    "page_content": "Vocabulary: 규칙\nMeaning: rule\nExample: 기숙사에서는 규칙을 지켜 생활해요.\nTranslation: I live by the rules in the dormitory.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "규칙",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0176",
+    "page_content": "Vocabulary: 안내문\nMeaning: guide\nExample: 학교에 처음 와서 학교생활 안내문을 받았어요.\nTranslation: It's my first time at school and I got a school guide.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "안내문",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0177",
+    "page_content": "Vocabulary: 게시판\nMeaning: bulletin board\nExample: 궁금한 것이 있어서 학교 게시판을 봤어요.\nTranslation: I checked the school bulletin board because I had a question.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "게시판",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0178",
+    "page_content": "Vocabulary: 모임\nMeaning: gathering\nExample: 다음 주에 기숙사 식당에서 친구들과 모임이 있어요.\nTranslation: I'll gather with my friends at the dormitory restaurant next week.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "vocab",
+      "concept": "모임",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0179",
+    "page_content": "Expression: 회사에 취직하다\nMeaning: get a job at a company\nExample: 한국 회사에 취직하려고 한국어로 전공을 정했어요.\nTranslation: I decided to major in Korean to get a job in a Korean company.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "expressions",
+      "concept": "회사에 취직하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0180",
+    "page_content": "Expression: 성적이 좋다/나쁘다\nMeaning: good/bad grades\nExample: 성적이 좋아서 장학금을 받았어요.\nTranslation: I got a scholarship because of my good grades.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "expressions",
+      "concept": "성적이 좋다/나쁘다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0181",
+    "page_content": "Grammar: -을 것\nMeaning: It indicates an order or an instruction.\nForm 1:\nForm: Verb + (받침 O) + -을 것\nExample: 밥을 남기지 말고 다 먹을 것\nTranslation: Don't leave any food and eat it all.\nForm 2:\nForm: Verb + (받침 X) + -ㄹ 것\nExample: 40쪽까지 풀어 올 것\nTranslation: Complete the exercises up to page 40 before class.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "grammar",
+      "concept": "-을 것",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0182",
+    "page_content": "Grammar: -을 수밖에 없다\nMeaning: It indicates that there was no other option, or it was a matter of course.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -을 수밖에 없다\nExample: 배고파서 밥을 먹을 수밖에 없어요.\nTranslation: I'm hungry, so I have no choice but to eat.\nForm 2:\nForm: Verb, Adjective + (받침 X) +-ㄹ 수밖에 없다\nExample: 기차표가 없어서 비행기를 탈 수밖에 없어요.\nTranslation: There are no train tickets, so I have no choice but to fly.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "grammar",
+      "concept": "-을 수밖에 없다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0183",
+    "page_content": "Sentence: 여러분은 기숙사에 산 적 있어요?\nMeaning: Have you ever lived in a dormitory?",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "sentence",
+      "concept": "여러분은 기숙사에 산 적 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0184",
+    "page_content": "Sentence: 여러분 기숙사에는 어떤 규칙이 있어요?\nMeaning: What rules did you have in your dormitory?",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "sentence",
+      "concept": "여러분 기숙사에는 어떤 규칙이 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0185",
+    "page_content": "Sentence: 한국어 수업 안내문\n한국어 수업을 신청한 여러분, 반갑습니다. 여러분이 이 수업에서 많은 것을 얻어 가기를 바랍니다. 또, 아래 규칙을 잘 지키기를 바랍니다.\n첫째, 결석이 3번 이상인 학생은 다음 학기에 수업을 다시 들을 것. (지각 3번은 결석 1번과 같습니다.)\n둘째, 숙제는 매주 수업 시작 1시간 전까지 온라인 게시판에 낼 것.\n셋째, 매주 수업에 최선을 다할 것.\n그럼 다음 주 첫 수업에서 뵙겠습니다.\nMeaning: Korean class notice\nWelcome to everyone who signed up for Korean class. We hope you'll get a lot out of the course. Please follow the rules below.\nFirst, students with three or more absences must take the class again next semester. Being late three times counts as one absence.\nSecond, post your homework on the online bulletin board at least one hour before class each week.\nThird, do your best in class every week.\nSee you at our first class next week.",
+    "metadata": {
+      "level": "2",
+      "unit": 10,
+      "type": "sentence",
+      "concept": "한국어 수업 안내문\n한국어 수업을 신청한 여러분, 반갑습니다. 여러분이 이 수업에서 많은 것을 얻어 가기를 바랍니다. 또, 아래 규칙을 잘 지키기를 바랍니다.\n첫째, 결석이 3번 이상인 학생은 다음 학기에 수업을 다시 들을 것. (지각 3번은 결석 1번과 같습니다.)\n둘째, 숙제는 매주 수업 시작 1시간 전까지 온라인 게시판에 낼 것.\n셋째, 매주 수업에 최선을 다할 것.\n그럼 다음 주 첫 수업에서 뵙겠습니다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0186",
+    "page_content": "Vocabulary: 지갑\nMeaning: wallet\nExample: 지갑에 돈이 있어요.\nTranslation: I have money in my wallet.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "지갑",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0187",
+    "page_content": "Vocabulary: 우산\nMeaning: umbrella\nExample: 비가 와서 우산을 썼어요.\nTranslation: I used an umbrella because it was raining.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "우산",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0188",
+    "page_content": "Vocabulary: 휴대 전화/휴대폰\nMeaning: cell phone\nExample: 휴대폰이 안 보여요.\nTranslation: I can’t find my cell phone.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "휴대 전화/휴대폰",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0189",
+    "page_content": "Vocabulary: 신분증\nMeaning: ID card\nExample: 신분증을 가지고 있어요.\nTranslation: I have an ID card.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "신분증",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0190",
+    "page_content": "Vocabulary: 잃어버리다\nMeaning: lose\nExample: 지갑을 잃어버렸어요.\nTranslation: I lost my wallet.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "잃어버리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0191",
+    "page_content": "Vocabulary: 찾다\nMeaning: find\nExample: 버스 정류장에서 제 우산을 찾았어요.\nTranslation: I found my umbrella at the bus stop.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "찾다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0192",
+    "page_content": "Vocabulary: 걸어오다\nMeaning: walk\nExample: 여기까지 걸어왔어요.\nTranslation: I walked all the way here.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "걸어오다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0193",
+    "page_content": "Vocabulary: 멈추다\nMeaning: stop\nExample: 멈추고 돌아왔어요.\nTranslation: I stopped and came back.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "멈추다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0194",
+    "page_content": "Vocabulary: 가져오다\nMeaning: bring\nExample: 지갑을 가져왔어요.\nTranslation: I brought my wallet.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "가져오다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0195",
+    "page_content": "Vocabulary: 적다\nMeaning: write\nExample: 이름을 적으세요.\nTranslation: Write down your name.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "vocab",
+      "concept": "적다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0196",
+    "page_content": "Expression: 뭐 좀 물어볼게요\nMeaning: Let me ask you something\nExample: 저기요, 뭐 좀 물어볼게요.\nTranslation: Excuse me, let me ask you something.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "expressions",
+      "concept": "뭐 좀 물어볼게요",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0197",
+    "page_content": "Expression: 돈을 내다\nMeaning: pay\nExample: 택시에서 돈을 냈어요.\nTranslation: I paid in a taxi.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "expressions",
+      "concept": "돈을 내다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0198",
+    "page_content": "Expression: (장소)에 두다\nMeaning: leave at (place)\nExample: 노트북을 책상에 두고 왔어요.\nTranslation: I left my laptop on my desk.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "expressions",
+      "concept": "(장소)에 두다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0199",
+    "page_content": "Grammar: -다가\nMeaning: It indicates the end of an action or state which changes into a different action or state.\nForm 1:\nForm: Verb, Adjective + -다가\nExample: 아니요, 어젯밤에 숙제를 하다가 잤어요.\nTranslation: No, I fell asleep while doing my homework last night.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "grammar",
+      "concept": "-다가",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0200",
+    "page_content": "Grammar: 에서부터\nMeaning: It indicates the place or time where/when an action or state starts.\nForm 1:\nForm: Noun + 에서부터\nExample: 서울에서부터 출발해요.\nTranslation: It departs from Seoul.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "grammar",
+      "concept": "에서부터",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0201",
+    "page_content": "Sentence: 여러분은 물건을 잃어버린 적이 있어요?\nMeaning: Have you ever lost anything?",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "sentence",
+      "concept": "여러분은 물건을 잃어버린 적이 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0202",
+    "page_content": "Sentence: 물건을 잃어버렸어요. 어떻게 해야 해요?\nMeaning: If you lost something, what should you do?",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "sentence",
+      "concept": "물건을 잃어버렸어요. 어떻게 해야 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0203",
+    "page_content": "Sentence: 오늘 오후에 휴대폰을 잃어버렸다. 오늘은 아침부터 힘든 날이었다. 친구를 만나러 가다가 지갑을 두고 와서 다시 집으로 갔다. 지갑을 가지고 약속 장소에서 친구를 만났다. 친구와 함께 점심을 먹고 카페에 갔다. 그때 휴대폰이 없는 것을 알았다. 그래서 다시 식당으로 갔다. 하지만 휴대폰을 찾을 수 없었다. 식당에서부터 카페까지 걸어왔기 때문에 그 길을 다시 가 봤다. 하지만 그 길에서도 찾을 수 없었다. 오늘은 정말 슬프고 힘든 날이었다.\nMeaning: I lost my phone this afternoon. It was a difficult day from the start. On my way to meet a friend, I realized I'd left my wallet behind and went back home. I picked it up and met my friend where we'd arranged. We had lunch and went to a café. That's when I realized my phone was missing. I went back to the restaurant, but I couldn't find it. Since we'd walked from the restaurant to the café, I retraced our steps. I couldn't find it along the way either. It was a really sad, difficult day.",
+    "metadata": {
+      "level": "2",
+      "unit": 11,
+      "type": "sentence",
+      "concept": "오늘 오후에 휴대폰을 잃어버렸다. 오늘은 아침부터 힘든 날이었다. 친구를 만나러 가다가 지갑을 두고 와서 다시 집으로 갔다. 지갑을 가지고 약속 장소에서 친구를 만났다. 친구와 함께 점심을 먹고 카페에 갔다. 그때 휴대폰이 없는 것을 알았다. 그래서 다시 식당으로 갔다. 하지만 휴대폰을 찾을 수 없었다. 식당에서부터 카페까지 걸어왔기 때문에 그 길을 다시 가 봤다. 하지만 그 길에서도 찾을 수 없었다. 오늘은 정말 슬프고 힘든 날이었다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0204",
+    "page_content": "Vocabulary: 성격\nMeaning: personality\nExample: 제 친구는 성격이 좋아요.\nTranslation: My friend has a good personality.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "성격",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0205",
+    "page_content": "Vocabulary: 거짓말\nMeaning: lie\nExample: 친구에게 거짓말을 하면 안 돼요.\nTranslation: You shouldn't lie to your friends.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "거짓말",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0206",
+    "page_content": "Vocabulary: 돕다\nMeaning: help\nExample: 제 친구는 다른 사람들을 잘 돕는 사람이에요.\nTranslation: My friend often helps others.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "돕다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0207",
+    "page_content": "Vocabulary: 믿다\nMeaning: believe\nExample: 그 사람은 거짓말을 자주 해서 이제 믿을 수 없어요.\nTranslation: I can’t believe this person anymore because he lies too often.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "믿다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0208",
+    "page_content": "Vocabulary: 화나다\nMeaning: angry\nExample: 친구가 거짓말을 해서 화났어요.\nTranslation: I was angry because my friend lied.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "화나다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0209",
+    "page_content": "Vocabulary: 착하다\nMeaning: nice\nExample: 저는 착한 사람을 좋아해요.\nTranslation: I like nice people.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "착하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0210",
+    "page_content": "Vocabulary: 친절하다\nMeaning: kind\nExample: 백화점에 있는 점원이 아주 친절해요.\nTranslation: The clerk in the department store is very kind.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "친절하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0211",
+    "page_content": "Vocabulary: 부지런하다\nMeaning: diligent\nExample: 동생은 매일 6시에 일어나는 부지런한 사람이에요.\nTranslation: My little brother is a diligent person who gets up at 6 o'clock every day.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "부지런하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0212",
+    "page_content": "Vocabulary: 똑똑하다\nMeaning: smart\nExample: 제 친구는 똑똑해서 공부를 아주 잘해요.\nTranslation: My friend is smart, so he studies very well.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "똑똑하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0213",
+    "page_content": "Vocabulary: 게으르다\nMeaning: lazy\nExample: 저는 조금 게을러서 친구들보다 숙제를 늦게 시작해요.\nTranslation: I'm a little lazy, so I start my homework later than my friends.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "vocab",
+      "concept": "게으르다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0214",
+    "page_content": "Expression: (약속)을 지키다\nMeaning: keep one's promise\nExample: 저는 친구와 한 약속을 꼭 지켜요.\nTranslation: I always keep my promise with my friend.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "expressions",
+      "concept": "(약속)을 지키다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0215",
+    "page_content": "Expression: 성격이 좋다\nMeaning: have a good personality\nExample: 내 친구는 성격이 아주 좋아요.\nTranslation: My friend has a very good personality.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "expressions",
+      "concept": "성격이 좋다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0216",
+    "page_content": "Grammar: -은\nMeaning: It is attached to a verb to decorate the noun. If '-은' is attached to a verb, it indicates an action that happened in the past.\nForm 1:\nForm: Verb + (받침 O) + -은\nExample: 어제 먹은 음식이 맛있었어요.\nTranslation: The food I ate yesterday was delicious.\nForm 2:\nForm: Verb + (받침 X) + -ㄴ\nExample: 지난 주말에 본 영화 재미있었어요?\nTranslation: Did you enjoy the movie you saw last weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "grammar",
+      "concept": "-은",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0217",
+    "page_content": "Grammar: -어 주다\nMeaning: '-어 주다' indicates doing an action for someone else. It is usually used when asking for help or to say you would do something for others.\nForm 1:\nForm: Verb + (ㅏ, ㅗ X) + -어 주다\nExample: 제가 좀 들어 줄게요.\nTranslation: Let me carry some of them for you.\nForm 2:\nForm: Verb + (ㅏ, ㅗ X) + -아 주다\nExample: 제가 창문 닫아 줄게요.\nTranslation: Let me close the window for you.\nForm 3:\nForm: Verb + -하다 → -해 주다\nExample: 제가 요리를 해 줄게요.\nTranslation: Let me cook for you.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "grammar",
+      "concept": "-어 주다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0218",
+    "page_content": "Sentence: 여러분은 어떤 사람을 좋아해요?\nMeaning: What kind of people do you like?",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "sentence",
+      "concept": "여러분은 어떤 사람을 좋아해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0219",
+    "page_content": "Sentence: 여러분의 친구는 어떤 사람이에요?\nMeaning: What kind of person is your friend?",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "sentence",
+      "concept": "여러분의 친구는 어떤 사람이에요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0220",
+    "page_content": "Sentence: 저는 오늘 제 친구를 소개할 거예요. 이 친구 이름은 마르코예요. 우리는 아르바이트하는 식당에서 처음 만났어요. 처음에 마르코가 저를 많이 도와줬어요. 마르코는 아주 친절하고 한국말도 잘해요. 마르코는 지금 한국 친구가 없어요. 그래서 좋은 사람을 기다리고 있어요. 여러분, 마르코에게 연락해 주세요.\nMeaning: Today I'd like to introduce my friend Marco. We first met at the restaurant where we work part-time. When I started, Marco helped me a lot. He's very kind and speaks Korean well. He doesn't have any Korean friends yet, so he's hoping to meet someone nice. Please get in touch with him.",
+    "metadata": {
+      "level": "2",
+      "unit": 12,
+      "type": "sentence",
+      "concept": "저는 오늘 제 친구를 소개할 거예요. 이 친구 이름은 마르코예요. 우리는 아르바이트하는 식당에서 처음 만났어요. 처음에 마르코가 저를 많이 도와줬어요. 마르코는 아주 친절하고 한국말도 잘해요. 마르코는 지금 한국 친구가 없어요. 그래서 좋은 사람을 기다리고 있어요. 여러분, 마르코에게 연락해 주세요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0221",
+    "page_content": "Vocabulary: 빨래\nMeaning: laundry\nExample: 오늘은 날씨가 좋아서 빨래를 할 거예요.\nTranslation: I'm going to do the laundry today because the weather is nice.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "빨래",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0222",
+    "page_content": "Vocabulary: 요리\nMeaning: cooking\nExample: 누나가 만드는 요리는 모두 맛있어요.\nTranslation: All my sister cooks is delicious.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "요리",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0223",
+    "page_content": "Vocabulary: 설거지\nMeaning: washing dishes\nExample: 저녁을 먹은 후에 설거지를 했어요.\nTranslation: I washed the dishes after eating dinner.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "설거지",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0224",
+    "page_content": "Vocabulary: 세탁기\nMeaning: washing machine\nExample: 빨래하려고 옷을 세탁기에 넣었어요.\nTranslation: I put my clothes in the washing machine to do laundry.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "세탁기",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0225",
+    "page_content": "Vocabulary: 청소하다\nMeaning: clean\nExample: 저는 청소하는 것을 좋아해요.\nTranslation: I like cleaning.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "청소하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0226",
+    "page_content": "Vocabulary: 정리하다\nMeaning: organize\nExample: 지금 옷을 정리하고 있어요.\nTranslation: I'm organizing my clothes now.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "vocab",
+      "concept": "정리하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0227",
+    "page_content": "Expression: (창문)을 닦다\nMeaning: clean (a window)\nExample: 오늘 오후에 창문을 닦았어요.\nTranslation: I cleaned the window this afternoon.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "expressions",
+      "concept": "(창문)을 닦다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0228",
+    "page_content": "Expression: (세탁기)를 돌리다\nMeaning: run (the washing machine)\nExample: 세탁기를 돌리고 청소를 할 거예요.\nTranslation: I’m going to run the washing machine and clean the house.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "expressions",
+      "concept": "(세탁기)를 돌리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0229",
+    "page_content": "Expression: 집안일을 하다\nMeaning: do housework\nExample: 우리 가족은 요즘 바빠서 주말에만 집안일을 해요.\nTranslation: My family is busy these days so we only do the housework during the weekends.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "expressions",
+      "concept": "집안일을 하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0230",
+    "page_content": "Expression: 집안일을 나누다\nMeaning: share the housework\nExample: 저는 동생과 집안일을 나눠서 해요.\nTranslation: I share the housework with my younger brother.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "expressions",
+      "concept": "집안일을 나누다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0231",
+    "page_content": "Expression: 쓰레기를 버리다\nMeaning: throw away the trash\nExample: 휴지통에 쓰레기를 버리세요.\nTranslation: Throw away your trash in the trash can.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "expressions",
+      "concept": "쓰레기를 버리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0232",
+    "page_content": "Grammar: -는 동안에\nMeaning: It indicates the length of time for which an action continues.\nForm 1:\nForm: Verb + -는 동안에\nExample: 내가 음식을 만드는 동안에 너는 청소를 해 줘.\nTranslation: Please clean while I make the food.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "grammar",
+      "concept": "-는 동안에",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0233",
+    "page_content": "Grammar: -으면서\nMeaning: It indicates that two or more actions are carried out at the same time. It is used when two actions are carried out at the same time or two states are maintained at the same time.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -으면서\nExample: 저녁밥을 먹으면서 텔레비전을 볼 거예요.\nTranslation: I'm going to watch TV while eating dinner.\nForm 2:\nForm: Verb, Adjective + (받침 X) + -면서\nExample: 학교 가면서 준비물을 살거예요.\nTranslation: I'm going to buy supplies while going to school.",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "grammar",
+      "concept": "-으면서",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0234",
+    "page_content": "Sentence: 여러분은 보통 언제 집안일을 해요?\nMeaning: When do you usually do housework?",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "sentence",
+      "concept": "여러분은 보통 언제 집안일을 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0235",
+    "page_content": "Sentence: 여러분의 가족은 집안일을 나눠서 해요?\nMeaning: Does your family share the housework?",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "sentence",
+      "concept": "여러분의 가족은 집안일을 나눠서 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0236",
+    "page_content": "Sentence: 지연아, 엄마가 아빠하고 며칠 동안 할머니께 다녀올 거야. 할머니께서 갑자기 편찮으셔서 지금 가야 해. 엄마 없는 동안에 네가 요리 좀 해줘. 동생하고 밥 잘 먹고 방 정리도 부탁해. 그리고 요즘 저녁에 쌀쌀하니까 밤에는 창문도 잘 닫고 자. 서로 도와주면서 지내고, 문제 있으면 언제든지 연락해.\n10월 27일 사랑하는 엄마가\nMeaning: Jiyeon, Dad and I are going to visit Grandma for a few days. She's suddenly fallen ill, so we need to leave now. Please do the cooking while I'm away. Make sure you and your younger sibling eat well, and please tidy your room. The evenings are chilly now, so close the windows before bed. Help each other out, and call me anytime if there's a problem.\nOctober 27. Love, Mom",
+    "metadata": {
+      "level": "2",
+      "unit": 13,
+      "type": "sentence",
+      "concept": "지연아, 엄마가 아빠하고 며칠 동안 할머니께 다녀올 거야. 할머니께서 갑자기 편찮으셔서 지금 가야 해. 엄마 없는 동안에 네가 요리 좀 해줘. 동생하고 밥 잘 먹고 방 정리도 부탁해. 그리고 요즘 저녁에 쌀쌀하니까 밤에는 창문도 잘 닫고 자. 서로 도와주면서 지내고, 문제 있으면 언제든지 연락해.\n10월 27일 사랑하는 엄마가",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0237",
+    "page_content": "Vocabulary: 편의점\nMeaning: convenience store\nExample: 저는 편의점에서 일해요.\nTranslation: I work at a convenience store.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "편의점",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0238",
+    "page_content": "Vocabulary: 찜질방\nMeaning: jjimjilbang (sauna)\nExample: 친구들과 찜질방에서 계란과 음료수를 먹으면서 놀았어요.\nTranslation: I hung out with my friends eating boiled eggs and drinking beverage at a jjimjilbang.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "찜질방",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0239",
+    "page_content": "Vocabulary: 목욕탕\nMeaning: public bath\nExample: 찜질방에서 논 후에 목욕탕에 가서 목욕을 했어요.\nTranslation: After spending time in jjimjilbang, I went to the public bath and took a bath.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "목욕탕",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0240",
+    "page_content": "Vocabulary: 스포츠 센터\nMeaning: sports center\nExample: 주말에는 스포츠 센터에서 운동을 해요.\nTranslation: I work out at the sports center during the weekends.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "스포츠 센터",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0241",
+    "page_content": "Vocabulary: 주차장\nMeaning: parking lot\nExample: 주차장에 차를 주차했어요.\nTranslation: I parked my car in the parking lot.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "주차장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0242",
+    "page_content": "Vocabulary: 엘리베이터\nMeaning: elevator\nExample: 화장실 옆에 엘리베이터가 있어요.\nTranslation: There’s an elevator next to the bathroom.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "엘리베이터",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0243",
+    "page_content": "Vocabulary: 이용하다\nMeaning: use\nExample: 우리 학교의 학생들은 이 자전거를 이용할 수 있어요.\nTranslation: Students in our school can use this bicycle.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "이용하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0244",
+    "page_content": "Vocabulary: 편리하다\nMeaning: convenient\nExample: 이 건물에는 엘리베이터가 있어서 편리해요.\nTranslation: This building is convenient because it has an elevator.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "편리하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0245",
+    "page_content": "Vocabulary: 불편하다\nMeaning: uncomfortable\nExample: 신발이 불편해서 발이 아파요.\nTranslation: My feet hurt because my shoes were uncomfortable.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "vocab",
+      "concept": "불편하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0246",
+    "page_content": "Expression: 무료로 이용하다\nMeaning: use for free\nExample: 찜질방을 이용하시면 목욕탕을 무료로 이용할 수 있어요.\nTranslation: You can use the public bath for free if you pay for the jjimjilbang.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "expressions",
+      "concept": "무료로 이용하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0247",
+    "page_content": "Expression: (엘리베이터)를 타다\nMeaning: take the (elevator)\nExample: 엘리베이터를 타고 올라가면 아주 편리해요.\nTranslation: It’s very convenient to take the elevator.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "expressions",
+      "concept": "(엘리베이터)를 타다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0248",
+    "page_content": "Grammar: -지?\nMeaning: It is used to ask someone believing that he/she knows something or to confirm that the other person knows a certain fact.\nForm 1:\nForm: Verb, Adjective + -지?\nExample: 편의점은 밤에도 문을 열지요?\nTranslation: Convenience stores are open at night too, right?",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "grammar",
+      "concept": "-지?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0249",
+    "page_content": "Grammar: -기 때문에\nMeaning: It is used when the foregoing statement is a reason or cause of the following statement.\nForm 1:\nForm: Verb, Adjective + -기 때문에\nExample: 숙제가 많기 때문에 오늘은 못 가요.\nTranslation: I can't go today because I have a lot of homework.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "grammar",
+      "concept": "-기 때문에",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0250",
+    "page_content": "Grammar: -음\nMeaning: It makes the verb or adjective into the form of a noun to make the word to be used as a noun within the sentence.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -음\nExample: 가영 씨는 키가 작음이 분명해요.\nTranslation: It's clear that Gayeong is small.\nForm 2:\nForm: Verb, Adjective + (받침 X) + -ㅁ\nExample: 가영 씨는 고양이를 좋아함이 분명해요.\nTranslation: It's clear that Gayeong likes cats.\nForm 3:\nForm: Verb, Adjective + (ㄹ 받침) → ㄻ 받침\nExample: 이 요리는 가영씨가 만듦이 분명해요.\nTranslation: It's clear that Gayeong made this dish.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "grammar",
+      "concept": "-음",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0251",
+    "page_content": "Sentence: 여러분은 찜질방에 가봤어요? 어땠어요?\nMeaning: Have you ever been to a jjimjilbang? How was it?",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "sentence",
+      "concept": "여러분은 찜질방에 가봤어요? 어땠어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0252",
+    "page_content": "Sentence: 찜질방에서 뭐 했어요?\nMeaning: What did you do at the jjimjilbang?",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "sentence",
+      "concept": "찜질방에서 뭐 했어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0253",
+    "page_content": "Sentence: 편의 시설을 이용하는 방법을 알아요?\nMeaning: Do you know how to use these amenities?",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "sentence",
+      "concept": "편의 시설을 이용하는 방법을 알아요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0254",
+    "page_content": "Sentence: 여러분은 어떤 편의 시설을 이용해 보고 싶어요?\nMeaning: Which amenities would you like to try?",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "sentence",
+      "concept": "여러분은 어떤 편의 시설을 이용해 보고 싶어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0255",
+    "page_content": "Sentence: 찜질방 이용 안내\n세종찜질방을 이용해 주셔서 감사합니다. 다음 내용을 꼭 읽어 주세요.\n1. 한 사람이 수건을 두 장씩 쓸 수 있음.\n2. 찜질방을 이용하시면 목욕탕과 사우나를 무료로 이용할 수 있음.\n3. 찜질방 안에서 음식을 먹을 수 없음. (2층 식당을 이용해야 함)\n4. 아이들은 어른들과 같이 다녀야 함.\n5. 문제가 있으면 1층 사무실(02-123-4567)로 연락!\n즐거운 시간 보내세요.\nMeaning: Jjimjilbang visitor guide\nThank you for visiting Sejong Jjimjilbang. Please read the following information.\n1. Each person may use two towels.\n2. Admission includes free access to the bathhouse and sauna.\n3. Eating is not permitted inside the jjimjilbang. Please use the restaurant on the second floor.\n4. Children must be accompanied by adults.\n5. If there's a problem, contact the first-floor office at 02-123-4567.\nEnjoy your visit.",
+    "metadata": {
+      "level": "2",
+      "unit": 14,
+      "type": "sentence",
+      "concept": "찜질방 이용 안내\n세종찜질방을 이용해 주셔서 감사합니다. 다음 내용을 꼭 읽어 주세요.\n1. 한 사람이 수건을 두 장씩 쓸 수 있음.\n2. 찜질방을 이용하시면 목욕탕과 사우나를 무료로 이용할 수 있음.\n3. 찜질방 안에서 음식을 먹을 수 없음. (2층 식당을 이용해야 함)\n4. 아이들은 어른들과 같이 다녀야 함.\n5. 문제가 있으면 1층 사무실(02-123-4567)로 연락!\n즐거운 시간 보내세요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0256",
+    "page_content": "Vocabulary: 짜장면\nMeaning: jjajangmyeon\nExample: 이사하는 날에는 주로 짜장면을 먹어요.\nTranslation: I usually eat jjajangmyeon on the moving day.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "짜장면",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0257",
+    "page_content": "Vocabulary: 짬뽕\nMeaning: jjamppong\nExample: 짬뽕은 맵지만 맛있어요.\nTranslation: Jjamppong is spicy but delicious.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "짬뽕",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0258",
+    "page_content": "Vocabulary: 치킨\nMeaning: chicken\nExample: 한강 공원에서 치킨을 먹었어요.\nTranslation: I ate chicken at Hangang Park.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "치킨",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0259",
+    "page_content": "Vocabulary: 피자\nMeaning: pizza\nExample: 친구들과 집에서 피자를 먹고 놀았어요.\nTranslation: I ate pizza and had a good time with my friends at home.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "피자",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0260",
+    "page_content": "Vocabulary: 배달\nMeaning: delivery\nExample: 인터넷으로 배달 음식을 주문할 수 있어요.\nTranslation: You can order delivery food online.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "배달",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0261",
+    "page_content": "Vocabulary: 현금\nMeaning: cash\nExample: 여행을 가려고 은행에서 현금을 많이 찾았어요.\nTranslation: I'm going on a trip, so I withdrew a lot of cash.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "현금",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0262",
+    "page_content": "Vocabulary: 카드\nMeaning: card\nExample: 요즘에는 현금보다 카드를 많이 사용해요.\nTranslation: I use my card more than cash these days.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "카드",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0263",
+    "page_content": "Vocabulary: 개\nMeaning: piece, unit\nExample: 햄버거를 다섯 개 샀어요.\nTranslation: I bought five hamburgers.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "개",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0264",
+    "page_content": "Vocabulary: 명\nMeaning: person, people\nExample: 학생이 세 명 있어요.\nTranslation: There are three students.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "명",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0265",
+    "page_content": "Vocabulary: 마리\nMeaning: (number of animals)\nExample: 치킨을 두 마리 시켰어요.\nTranslation: I ordered two chickens.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "마리",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0266",
+    "page_content": "Vocabulary: 그릇\nMeaning: bowl\nExample: 짜장면 한 그릇과 짬뽕 두 그릇을 주문했어요.\nTranslation: I ordered a bowl of jjajangmyeon and two bowls of jjamppong.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "vocab",
+      "concept": "그릇",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0267",
+    "page_content": "Expression: (음식)을 시키다\nMeaning: order (food)\nExample: 식당에서 짬뽕을 시켰어요.\nTranslation: I ordered jjamppong at the restaurant.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "expressions",
+      "concept": "(음식)을 시키다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0268",
+    "page_content": "Expression: (시간)이 얼마나 걸려요?\nMeaning: How long does it take?\nExample: 집에서 학교까지 시간이 얼마나 걸려요?\nTranslation: How long does it take from your house to school?",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "expressions",
+      "concept": "(시간)이 얼마나 걸려요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0269",
+    "page_content": "Expression: 길이 막히다/차가 밀리다\nMeaning: Traffic is heavy or backed up.\nExample: 출퇴근 시간에는 길이 막혀요/차가 밀려요.\nTranslation: The road is jammed with traffic during rush hours.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "expressions",
+      "concept": "길이 막히다/차가 밀리다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0270",
+    "page_content": "Expression: (카드)로 계산하다\nMeaning: pay by (card)\nExample: 카드로 계산할 수 있어요?\nTranslation: Can I pay by credit card?",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "expressions",
+      "concept": "(카드)로 계산하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0271",
+    "page_content": "Grammar: 에다가\nMeaning: It indicates an addition on top of something.\nForm 1:\nForm: Noun + 에다가\nExample: 짜장면에다가 짬뽕 하나를 시켜 주세요.\nTranslation: Please order a bowl of jjamppong in addition to the jjajangmyeon.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "grammar",
+      "concept": "에다가",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0272",
+    "page_content": "Grammar: -으면\nMeaning: It indicates a condition or an assumption about something.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -으면\nExample: 밥을 다 먹으면 바로 갈 거야.\nTranslation: I'll go straight home when I finish eating.\nForm 2:\nForm: Verb, Adjective + (받침 X) + -면\nExample: 수업이 끝나면 바로 갈 거야.\nTranslation: I'll go straight home when class ends.",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "grammar",
+      "concept": "-으면",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0273",
+    "page_content": "Sentence: 배달 음식을 주문해 본 적이 있어요?\nMeaning: Have you ever ordered delivery food before?",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "sentence",
+      "concept": "배달 음식을 주문해 본 적이 있어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0274",
+    "page_content": "Sentence: 어떤 음식을 주문했어요? 어떻게 주문했어요?\nMeaning: What food did you order? How did you order it?",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "sentence",
+      "concept": "어떤 음식을 주문했어요? 어떻게 주문했어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0275",
+    "page_content": "Sentence: 맛있는 치킨을 집에서 먹고 싶은데 전화가 잘 안됩니까? 그럼 이제 배달앱 배달해요로 주문하세요. 스마트폰으로 간단하게! 맛있는 치킨에다가 피자까지 한 번에! 이제 스마트폰으로 주문해 보세요. 처음 쓰시면 10%, 3번 쓰시면 20% 할인 쿠폰을 드립니다. 주문하시고 할인 쿠폰 신청을 하면 쿠폰을 쉽게 받을 수 있습니다. 배달해요에서 만나요!\nMeaning: Want delicious fried chicken at home but have trouble ordering by phone? Order through the Baedalhaeyo delivery app. It's easy on your smartphone! Get delicious chicken and pizza in one order. Try ordering on your phone now. Get a 10% discount coupon the first time you use the app and a 20% coupon after three uses. Just place your order and request your coupon. See you on Baedalhaeyo!",
+    "metadata": {
+      "level": "2",
+      "unit": 15,
+      "type": "sentence",
+      "concept": "맛있는 치킨을 집에서 먹고 싶은데 전화가 잘 안됩니까? 그럼 이제 배달앱 배달해요로 주문하세요. 스마트폰으로 간단하게! 맛있는 치킨에다가 피자까지 한 번에! 이제 스마트폰으로 주문해 보세요. 처음 쓰시면 10%, 3번 쓰시면 20% 할인 쿠폰을 드립니다. 주문하시고 할인 쿠폰 신청을 하면 쿠폰을 쉽게 받을 수 있습니다. 배달해요에서 만나요!",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0276",
+    "page_content": "Vocabulary: 원피스\nMeaning: dress\nExample: 생일 선물로 원피스를 받았어요.\nTranslation: I got a dress for my birthday present.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "원피스",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0277",
+    "page_content": "Vocabulary: 바지\nMeaning: pants\nExample: 오늘 백화점에 가서 바지를 샀어요.\nTranslation: I bought a pair of pants at the department store today.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "바지",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0278",
+    "page_content": "Vocabulary: 치마\nMeaning: skirt\nExample: 이 까만색 치마가 제일 예뻐요.\nTranslation: This black skirt is the prettiest.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "치마",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0279",
+    "page_content": "Vocabulary: 티셔츠\nMeaning: T-shirt\nExample: 나는 티셔츠가 편해요.\nTranslation: I feel comfortable with a T-shirt on.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "티셔츠",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0280",
+    "page_content": "Vocabulary: 정장\nMeaning: suit\nExample: 이번 주말에 친구의 결혼식이 있어서 정장을 입을 거예요.\nTranslation: I'm going to wear a suit for my friend's wedding this weekend.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "정장",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0281",
+    "page_content": "Vocabulary: 코트\nMeaning: coat\nExample: 날씨가 추워서 오늘은 코트를 입었어요.\nTranslation: I wore a coat today because of the cold weather.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "코트",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0282",
+    "page_content": "Vocabulary: 가격\nMeaning: price\nExample: 이 신발은 가격이 비싸요.\nTranslation: These shoes are expensive.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "가격",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0283",
+    "page_content": "Vocabulary: 사이즈\nMeaning: size\nExample: 이 바지는 작아서 더 큰 사이즈로 바꾸고 싶어요.\nTranslation: The size of the pants is small, so I’d like to change them to a bigger size.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "사이즈",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0284",
+    "page_content": "Vocabulary: 색깔\nMeaning: color\nExample: 이 옷은 색깔이 아주 예뻐요.\nTranslation: The color of these clothes is very pretty.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "색깔",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0285",
+    "page_content": "Vocabulary: 디자인\nMeaning: design\nExample: 이 디자인으로 다른 색 원피스를 보고 싶어요.\nTranslation: I'd like to see a different colored dress with this design.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "vocab",
+      "concept": "디자인",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0286",
+    "page_content": "Expression: (옷)을 입다\nMeaning: wear (clothes)\nExample: 겨울에 두꺼운 옷을 입어요.\nTranslation: I wear thick clothes during winter.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "expressions",
+      "concept": "(옷)을 입다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0287",
+    "page_content": "Expression: (옷, 신발)을 벗다\nMeaning: take off (clothes/shoes)\nExample: 한국은 집 안에서 신발을 벗어요.\nTranslation: Koreans take off their shoes inside the house.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "expressions",
+      "concept": "(옷, 신발)을 벗다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0288",
+    "page_content": "Expression: (신발)을 신다\nMeaning: wear (shoes)\nExample: 오늘은 예쁜 신발을 신었어요.\nTranslation: I wore pretty shoes today.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "expressions",
+      "concept": "(신발)을 신다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0289",
+    "page_content": "Grammar: 처럼\nMeaning: Used when a shape or an act is similar or the same as other one.\nForm 1:\nForm: Noun + 처럼\nExample: 꼭 가수처럼 노래를 하네요.\nTranslation: She sings just like a professional singer.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "grammar",
+      "concept": "처럼",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0290",
+    "page_content": "Grammar: -어도 되다\nMeaning: Used to ask/grant permission for an act or a state.\nForm 1:\nForm: Verb, Adjective + (ㅏ, ㅗ X) + -어도 되다\nExample: 이 옷 한번 입어 봐도 돼요?\nTranslation: May I try on this outfit?\nForm 2:\nForm: Verb, Adjective + (받침 X) -아도 되다\nExample: 이 음식 한번 먹어 봐도 돼요?\nTranslation: May I try this food?\nForm 3:\nForm: Verb, Adjective + -하다 → 해도 되다\nExample: 제가 말해도 되요?\nTranslation: May I speak?",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "grammar",
+      "concept": "-어도 되다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0291",
+    "page_content": "Sentence: 옷을 사고 싶으면 어디에 가요??\nMeaning: Where do you go to buy clothes?",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "sentence",
+      "concept": "옷을 사고 싶으면 어디에 가요??",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0292",
+    "page_content": "Sentence: 여러분은 보통 어디에서 쇼핑을 해요?\nMeaning: Where do you usually go shopping?",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "sentence",
+      "concept": "여러분은 보통 어디에서 쇼핑을 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0293",
+    "page_content": "Sentence: “편한 옷이 최고!” 옷은 편하게 입는 것이 제일 좋습니다. 그래서 저는 바지와 티셔츠처럼 편한 옷을 자주 입습니다.\n“단정한 옷으로 예의 있게…” 저는 단정한 옷을 좋아합니다. 옷은 사람에 대한 예의입니다. 그래서 저는 중요한 곳에 갈 때 원피스나 정장처럼 단정한 옷을 입습니다.\n“옷으로 나를 표현하기” 저는 멋있는 옷이 좋습니다. 비싸지 않지만 멋진 옷이 많습니다. 제 얼굴과 몸에 맞는 디자인을 잘 골라서 입습니다. 옷은 나를 멋있게 해 줍니다.\nMeaning: “Comfortable clothes are the best!” Comfort matters most to me. I often wear comfortable clothes like pants and T-shirts.\n“Show respect by dressing neatly.” I like neat clothes. The way you dress shows respect for others. When I go somewhere important, I wear something neat, like a dress or a suit.\n“Expressing myself through clothes.” I like stylish clothes. Lots of clothes look great without being expensive. I choose designs that suit my face and body. Clothes help me look my best.",
+    "metadata": {
+      "level": "2",
+      "unit": 16,
+      "type": "sentence",
+      "concept": "“편한 옷이 최고!” 옷은 편하게 입는 것이 제일 좋습니다. 그래서 저는 바지와 티셔츠처럼 편한 옷을 자주 입습니다.\n“단정한 옷으로 예의 있게…” 저는 단정한 옷을 좋아합니다. 옷은 사람에 대한 예의입니다. 그래서 저는 중요한 곳에 갈 때 원피스나 정장처럼 단정한 옷을 입습니다.\n“옷으로 나를 표현하기” 저는 멋있는 옷이 좋습니다. 비싸지 않지만 멋진 옷이 많습니다. 제 얼굴과 몸에 맞는 디자인을 잘 골라서 입습니다. 옷은 나를 멋있게 해 줍니다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0294",
+    "page_content": "Vocabulary: 스키\nMeaning: ski\nExample: 겨울에는 친구들과 스키를 타요.\nTranslation: I ski with my friends in the winter.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "스키",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0295",
+    "page_content": "Vocabulary: 스케이트\nMeaning: skate\nExample: 지난 방학에 친구와 스케이트를 탔어요.\nTranslation: I skated with my friend last vacation.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "스케이트",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0296",
+    "page_content": "Vocabulary: 테니스\nMeaning: tennis\nExample: 오후에 동생과 테니스를 쳤어요.\nTranslation: I played tennis with my younger brother in the afternoon.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "테니스",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0297",
+    "page_content": "Vocabulary: 배드민턴\nMeaning: badminton\nExample: 오늘 오빠와 배드민턴을 칠 거예요.\nTranslation: I'm going to play badminton with my older brother today.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "배드민턴",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0298",
+    "page_content": "Vocabulary: 피아노\nMeaning: piano\nExample: 저는 피아노를 치는 것을 좋아해요.\nTranslation: I like playing the piano.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "피아노",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0299",
+    "page_content": "Vocabulary: 바이올린\nMeaning: violin\nExample: 저는 10살 때부터 바이올린을 켰어요.\nTranslation: I played the violin since I was 10 years old.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "바이올린",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0300",
+    "page_content": "Vocabulary: 기타\nMeaning: guitar\nExample: 친구들은 노래를 하고 저는 기타를 쳐요.\nTranslation: My friends sing while I play the guitar.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "vocab",
+      "concept": "기타",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0301",
+    "page_content": "Expression: (스키, 스케이트)을/를 타다\nMeaning: ride (skis/skates)\nExample: 이번 방학에는 친구들과 스키를 탈 거예요.\nTranslation: I am going to go skiing with my friends this vacation.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "expressions",
+      "concept": "(스키, 스케이트)을/를 타다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0302",
+    "page_content": "Expression: (테니스, 배드민턴, 피아노, 기타)을/를 치다\nMeaning: play (tennis, badminton, piano, guitar)\nExample: 저는 어제 기타를 쳤어요.\nTranslation: I played the guitar yesterday.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "expressions",
+      "concept": "(테니스, 배드민턴, 피아노, 기타)을/를 치다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0303",
+    "page_content": "Expression: (바이올린, 첼로)을/를 켜다\nMeaning: play (the violin)\nExample: 저는 지금 바이올린을 켜요.\nTranslation: I am playing the violin now.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "expressions",
+      "concept": "(바이올린, 첼로)을/를 켜다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0304",
+    "page_content": "Grammar: -을 때\nMeaning: It indicates the time or the duration of an action or situation.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -을 때\nExample: 시간이 있을 때 뭐해요?\nTranslation: What do you do when you have time?\nForm 2:\nForm: Verb, Adjective + (받침 X) + -ㄹ 때\nExample: 저는 쇼핑을 할 때 기분이 좋아요.\nTranslation: I feel good when I shop.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "grammar",
+      "concept": "-을 때",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0305",
+    "page_content": "Grammar: -게 되다\nMeaning: It is used when you end up in a specific situation due to outward influences. It is used when the situation ends up against your will.\nForm 1:\nForm: Verb + -게 되다\nExample: 한국 대학교에 입학해서 가게 됐어요.\nTranslation: I ended up going because I was admitted to a Korean university.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "grammar",
+      "concept": "-게 되다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0306",
+    "page_content": "Grammar: 에게로\nMeaning: Used to ask/grant permission for an act or a state.\nForm 1:\nForm: Noun + 에게로\nExample: 강아지가 지훈 씨에게로 갔어요.\nTranslation: The puppy went toward Jihun.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "grammar",
+      "concept": "에게로",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0307",
+    "page_content": "Sentence: 여러분은 시간이 있을 때 무엇을 해요?\nMeaning: What do you usually do during your free time?",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "sentence",
+      "concept": "여러분은 시간이 있을 때 무엇을 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0308",
+    "page_content": "Sentence: 여러분의 취미는 뭐예요?\nMeaning: What are your hobbies?",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "sentence",
+      "concept": "여러분의 취미는 뭐예요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0309",
+    "page_content": "Sentence: K-pop 대잔치\n다시 보고 싶은 공연 1위! 안 본 사람은 있지만, 한 번 본 사람은 없는 공연! 세계가 사랑하는 인기 가수들이 다시 한 자리에서 만납니다. 여름밤을 신나게 즐길 수 있는 공연! 자, 함께 노래할 준비가 되었습니까? 공연장에서 만납시다.\n장소: 한국체육관\n일시: 8월 4일(금) ~ 6일(일) 저녁 7시\n가격: 30,000원\n할인 정보: 학생 30% (학생증을 가져와야 함)\n기타 정보: 초등학생부터 입장할 수 있습니다. 공연 시작 1시간 전부터 입장할 수 있습니다. 공연장에 음식물을 가지고 들어올 수 없습니다.\n주차 안내: 주차장이 복잡합니다. 대중교통을 이용해 주세요.\nMeaning: K-pop Festival\nThe number-one show people want to see again! Some people haven't seen it yet, but nobody sees it just once. Popular singers loved around the world are coming together again for an exciting summer night. Ready to sing along? See you at the venue!\nVenue: Hanguk Gymnasium. Dates: Friday, August 4 through Sunday, August 6 at 7 p.m. Price: 30,000 won. Students get 30% off with a student ID. Admission is open to elementary school students and older. Doors open one hour before the show. No food or drinks may be brought into the venue. Parking will be crowded. Please use public transportation.",
+    "metadata": {
+      "level": "2",
+      "unit": 17,
+      "type": "sentence",
+      "concept": "K-pop 대잔치\n다시 보고 싶은 공연 1위! 안 본 사람은 있지만, 한 번 본 사람은 없는 공연! 세계가 사랑하는 인기 가수들이 다시 한 자리에서 만납니다. 여름밤을 신나게 즐길 수 있는 공연! 자, 함께 노래할 준비가 되었습니까? 공연장에서 만납시다.\n장소: 한국체육관\n일시: 8월 4일(금) ~ 6일(일) 저녁 7시\n가격: 30,000원\n할인 정보: 학생 30% (학생증을 가져와야 함)\n기타 정보: 초등학생부터 입장할 수 있습니다. 공연 시작 1시간 전부터 입장할 수 있습니다. 공연장에 음식물을 가지고 들어올 수 없습니다.\n주차 안내: 주차장이 복잡합니다. 대중교통을 이용해 주세요.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0310",
+    "page_content": "Vocabulary: 생일\nMeaning: birthday\nExample: 오늘은 제 생일이에요.\nTranslation: Today is my birthday.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "생일",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0311",
+    "page_content": "Vocabulary: 파티\nMeaning: party\nExample: 친구들과 생일 파티를 했어요.\nTranslation: I had a birthday party with my friends.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "파티",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0312",
+    "page_content": "Vocabulary: 가족 모임\nMeaning: family gathering\nExample: 오늘 어머니 생신이라서 가족 모임이 있어요.\nTranslation: Today is my mother’s birthday, so I have a family gathering.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "가족 모임",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0313",
+    "page_content": "Vocabulary: 집들이\nMeaning: housewarming\nExample: 새 집에 친구들을 초대해서 집들이를 했어요.\nTranslation: I invited my friends to my new house for a housewarming party.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "집들이",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0314",
+    "page_content": "Vocabulary: 모이다\nMeaning: gather\nExample: 오늘은 집들이를 하는 날이라서 친구들이 모두 모였어요.\nTranslation: It's a housewarming day today, so all of my friends have gathered.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "모이다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0315",
+    "page_content": "Vocabulary: 초대하다\nMeaning: invite\nExample: 생일 파티에 친구들을 초대했어요.\nTranslation: I invited my friends to my birthday party.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "초대하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0316",
+    "page_content": "Vocabulary: 기쁘다\nMeaning: glad\nExample: 제 동생이 태어나서 아주 기뻐요.\nTranslation: I'm so glad my younger brother was born.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "기쁘다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0317",
+    "page_content": "Vocabulary: 행복하다\nMeaning: happy\nExample: 친구들과 모여서 정말 행복한 시간을 보냈어요.\nTranslation: I had a very happy time with my friends.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "행복하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0318",
+    "page_content": "Vocabulary: 슬프다\nMeaning: sad\nExample: 친구가 아파서 슬퍼요.\nTranslation: I'm very sad because my friend is sick.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "슬프다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0319",
+    "page_content": "Vocabulary: 외롭다\nMeaning: lonely\nExample: 오늘은 집에 혼자 있어서 너무 외로워요.\nTranslation: I feel so lonely because I’m home alone today.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "외롭다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0320",
+    "page_content": "Vocabulary: 섭섭하다\nMeaning: disappointed\nExample: 친구가 고향에 돌아가야 돼서 섭섭해요.\nTranslation: I'm disappointed that my friend has to go back to his hometown.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "vocab",
+      "concept": "섭섭하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0321",
+    "page_content": "Expression: 초대장을 쓰다\nMeaning: write an invitation\nExample: 생일 파티 초대장을 썼어요.\nTranslation: I wrote a birthday party invitation.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "expressions",
+      "concept": "초대장을 쓰다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0322",
+    "page_content": "Expression: 초대를 받다\nMeaning: be invited\nExample: 친구 결혼식에 초대를 받았어요.\nTranslation: I was invited to my friend's wedding.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "expressions",
+      "concept": "초대를 받다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0323",
+    "page_content": "Grammar: -은 지\nMeaning: It indicates that a certain amount of time has passed since an action.\nForm 1:\nForm: Verb + (받침 O) + -은 지\nExample: 밥을 먹은지 6시간이 지났어요.\nTranslation: It's been six hours since I ate.\nForm 2:\nForm: Verb + (받침 X) + -ㄴ 지\nExample: 한국에 온 지 6개월이 됐어요.\nTranslation: It's been six months since I came to Korea.\nForm 3:\nForm: Verb + (ㄹ 받침) + -ㄴ 지\nExample: 한국에 산 지 1년이 됐어요.\nTranslation: It's been a year since I started living in Korea.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "grammar",
+      "concept": "-은 지",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0324",
+    "page_content": "Grammar: -어 있다\nMeaning: It indicates the state after an action is continuing.\nForm 1:\nForm: Verb + (ㅏ, ㅗ X) + -어 있다\nExample: 저기에 다 준비되어 있어요.\nTranslation: They are all prepared over there.\nForm 2:\nForm: Verb + (ㅏ, ㅗ O) + -아 있다\nExample: 먼저 가 있어요.\nTranslation: Go there first.\nForm 3:\nForm: Verb + -하다 → 해 있다\nExample: 친구가 병원에 입원해 있다.\nTranslation: My friend is hospitalized.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "grammar",
+      "concept": "-어 있다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0325",
+    "page_content": "Grammar: -는군\nMeaning: It expresses awe to a pre-existing or newly discovered fact.\nForm 1:\nForm: Verb + -는군\nExample: 아이가 벌써 말을 하는군요.\nTranslation: Oh, the child can already talk!\nForm 2:\nForm: Adjective + -군\nExample: 아이가 벌써 많이 컸군요.\nTranslation: Oh, the child has grown up so much!",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "grammar",
+      "concept": "-는군",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0326",
+    "page_content": "Sentence: 여러분은 돌잔치에 가 봤어요?\nMeaning: Have you ever been to a first birthday party?",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "sentence",
+      "concept": "여러분은 돌잔치에 가 봤어요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0327",
+    "page_content": "Sentence: 돌잔치에 가면 무슨 선물을 해요?\nMeaning: What kind of present do you give there?",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "sentence",
+      "concept": "돌잔치에 가면 무슨 선물을 해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0328",
+    "page_content": "Sentence: 초대장\n수아의 첫 번째 생일 파티에 초대합니다. 우리 수아가 태어난 지 벌써 1년이 되었습니다. 그동안 많은 사랑을 받아, 수아가 이렇게 건강하게 자랐습니다. 수아에게 관심을 가져 주신 여러분들께 감사합니다. 감사하는 마음으로, 수아의 돌잔치를 준비했습니다. 수아의 돌잔치에 꼭 오셔서 많이 축하해 주세요.\n수아 아빠, 김대한 드림\n일시: 20XX년 12월 10일 토요일 18시\n장소: 행복한 카페 2층\n이 초대장에는 축하 카드가 같이 들어 있습니다. 수아에게 하고 싶은 말을 축하 카드에 써 주세요. 수아에게 큰 선물이 될 것입니다.\nMeaning: Invitation\nYou are invited to Sua's first birthday party. It's already been a year since she was born. Thanks to all the love she's received, Sua has grown up healthy. Thank you all for caring about her. To express our gratitude, we've planned a celebration for her first birthday. Please come and help us celebrate.\nSincerely, Kim Daehan, Sua's father\nSaturday, December 10, 20XX at 6 p.m., on the second floor of Happy Café.\nA greeting card is enclosed with this invitation. Please write a message for Sua. It will be a wonderful gift for her.",
+    "metadata": {
+      "level": "2",
+      "unit": 18,
+      "type": "sentence",
+      "concept": "초대장\n수아의 첫 번째 생일 파티에 초대합니다. 우리 수아가 태어난 지 벌써 1년이 되었습니다. 그동안 많은 사랑을 받아, 수아가 이렇게 건강하게 자랐습니다. 수아에게 관심을 가져 주신 여러분들께 감사합니다. 감사하는 마음으로, 수아의 돌잔치를 준비했습니다. 수아의 돌잔치에 꼭 오셔서 많이 축하해 주세요.\n수아 아빠, 김대한 드림\n일시: 20XX년 12월 10일 토요일 18시\n장소: 행복한 카페 2층\n이 초대장에는 축하 카드가 같이 들어 있습니다. 수아에게 하고 싶은 말을 축하 카드에 써 주세요. 수아에게 큰 선물이 될 것입니다.",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0329",
+    "page_content": "Vocabulary: 아파트\nMeaning: apartments\nExample: 고향에서는 가족들과 아파트에 살았어요.\nTranslation: I lived in an apartment with my family at my hometown.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "아파트",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0330",
+    "page_content": "Vocabulary: 원룸\nMeaning: studio apartment\nExample: 한국에서 유학을 하는 동안 원룸에 살 거예요.\nTranslation: I'm going to live in a studio while studying abroad in Korea.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "원룸",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0331",
+    "page_content": "Vocabulary: 하숙집\nMeaning: boarding house\nExample: 매일 아침 하숙집 아줌마가 한국 음식을 만들어 줘요.\nTranslation: Every morning, the landlady of the boarding house cooks Korean food for me.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "하숙집",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0332",
+    "page_content": "Vocabulary: 방\nMeaning: room\nExample: 제 방은 깨끗해요.\nTranslation: My room is clean.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "방",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0333",
+    "page_content": "Vocabulary: 화장실\nMeaning: bathroom\nExample: 화장실이 방 옆에 있어요.\nTranslation: The bathroom is next to the room.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "화장실",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0334",
+    "page_content": "Vocabulary: 거실\nMeaning: living room\nExample: 거실에는 텔레비전과 소파가 있어요.\nTranslation: There are a television and a sofa in the living room.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "거실",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0335",
+    "page_content": "Vocabulary: 부엌\nMeaning: kitchen\nExample: 이 집은 부엌이 넓어서 좋아요.\nTranslation: I like this house because it has a large kitchen.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "vocab",
+      "concept": "부엌",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0336",
+    "page_content": "Expression: 방이 넓다/좁다\nMeaning: the room is big/small\nExample: 제 방은 넓고 깨끗해요.\nTranslation: My room is big and clean.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "expressions",
+      "concept": "방이 넓다/좁다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0337",
+    "page_content": "Expression: 거리가 가깝다/멀다\nMeaning: be near/far\nExample: 학교에서 집까지 거리가 멀어요.\nTranslation: It's far from school to home.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "expressions",
+      "concept": "거리가 가깝다/멀다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0338",
+    "page_content": "Expression: 살기 편하다/불편하다\nMeaning: convenient/inconvenient to live\nExample: 우리 동네는 살기 편해요.\nTranslation: My town is convenient to live in.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "expressions",
+      "concept": "살기 편하다/불편하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0339",
+    "page_content": "Grammar: -거나/이나\nMeaning: -거나: It indicates to choose one from two or more states or facts. 이나: It indicates to choose one from two or more items.\nForm 1:\nForm: Verb, Adjective, 이다/아니다 + -거나\nExample: 그러면 제주도로 가거나 경주로 가세요.\nTranslation: Then go to Jeju Island or Gyeongju.\nForm 2:\nForm: Noun + (받침 O) + -이나\nExample: 밥이나 면을 좋아해요.\nTranslation: I like rice or noodles.\nForm 3:\nForm: Noun + (받침 X) + -나\nExample: 버스나 지하철을 타요.\nTranslation: I take the bus or the subway.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "grammar",
+      "concept": "-거나/이나",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0340",
+    "page_content": "Grammar: -을까 보다\nMeaning: It indicates that someone is willing to do an action though it is not determined.\nForm 1:\nForm: Verb + (받침 O) + -을까 보다\nExample: 저는 오늘 카페에 가서 디저트를 먹을까 봐요.\nTranslation: I'm thinking of going to a café to eat dessert today.\nForm 2:\nForm: Verb + (받침 X) + -ㄹ까 보다\nExample: 저는 오늘 카페에 가서 공부를 할까 봐요.\nTranslation: I'm thinking of going to a café to study today.",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "grammar",
+      "concept": "-을까 보다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0341",
+    "page_content": "Sentence: 여러분은 어디에 살아요?\nMeaning: Where do you live?",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "sentence",
+      "concept": "여러분은 어디에 살아요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0342",
+    "page_content": "Sentence: 여러분이 사는 곳은 어때요?\nMeaning: How is a place you live in?",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "sentence",
+      "concept": "여러분이 사는 곳은 어때요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0343",
+    "page_content": "Sentence: 한옥에서 보내는 특별한 하루\n여행지에서 한국 사람처럼 살아 보세요. 조용한 한옥에서 하루를 보내세요. 한복을 입고 사진도 한 장! 아주 특별한 추억을 만들어 드리겠습니다.\n• 지하철역에서 5분 거리(100m)에 있습니다.\n• 박물관이 걸어서 10분 안(500m)에 있습니다.\n• 가족 여행에 잘 맞습니다.\n• 침대 2개(4명), 욕실 1개\n• 따뜻한 아침 식사를 드립니다.\n• 수건, 비누, 화장지, 커피와 차가 준비되어 있습니다.\n• 남녀 한복을 입고 사진을 찍을 수 있습니다.\n• 문의처: 010-111-2222\nMeaning: A special day in a hanok\nLive like a local on your trip. Spend a day in a quiet traditional Korean house and take a photo in hanbok. We'll help you make a special memory.\n• Five minutes (100 m) from the subway station.\n• A museum within a ten-minute walk (500 m).\n• Suitable for family trips.\n• Two beds for four people and one bathroom.\n• A hot breakfast is provided.\n• Towels, soap, toilet paper, coffee, and tea are provided.\n• Men's and women's hanbok are available for photos.\n• Inquiries: 010-111-2222",
+    "metadata": {
+      "level": "2",
+      "unit": 19,
+      "type": "sentence",
+      "concept": "한옥에서 보내는 특별한 하루\n여행지에서 한국 사람처럼 살아 보세요. 조용한 한옥에서 하루를 보내세요. 한복을 입고 사진도 한 장! 아주 특별한 추억을 만들어 드리겠습니다.\n• 지하철역에서 5분 거리(100m)에 있습니다.\n• 박물관이 걸어서 10분 안(500m)에 있습니다.\n• 가족 여행에 잘 맞습니다.\n• 침대 2개(4명), 욕실 1개\n• 따뜻한 아침 식사를 드립니다.\n• 수건, 비누, 화장지, 커피와 차가 준비되어 있습니다.\n• 남녀 한복을 입고 사진을 찍을 수 있습니다.\n• 문의처: 010-111-2222",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0344",
+    "page_content": "Vocabulary: 계획\nMeaning: plan\nExample: 이번 방학에 특별한 계획이 있어요.\nTranslation: I have a special plan this vacation.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "계획",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0345",
+    "page_content": "Vocabulary: 초대권\nMeaning: invitation ticket\nExample: 친구에게 받은 초대권으로 공연을 봤어요.\nTranslation: I watched the performance with the invitation I received from my friend.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "초대권",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0346",
+    "page_content": "Vocabulary: 연극 공연\nMeaning: play (dramatic performance)\nExample: 이번 주말에는 친구와 연극 공연을 볼 거예요.\nTranslation: I'm going to watch a play with my friend this weekend.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "연극 공연",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0347",
+    "page_content": "Vocabulary: 거절하다\nMeaning: decline\nExample: 친구가 저의 부탁을 거절해서 섭섭했어요.\nTranslation: I was disappointed because my friend declined my request.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "거절하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0348",
+    "page_content": "Vocabulary: 구경하다\nMeaning: sightseeing\nExample: 우리 오늘 같이 꽃을 구경하러 갈래요?\nTranslation: Shall we go to see the flowers together today?",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "구경하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0349",
+    "page_content": "Vocabulary: 부탁하다\nMeaning: request\nExample: 친구에게 부탁했어요.\nTranslation: I made a request to my friend.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "vocab",
+      "concept": "부탁하다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0350",
+    "page_content": "Expression: 시간이 있다/없다\nMeaning: have time/don’t have time\nExample: 내일은 시간이 없지만 오늘은 시간이 있어요.\nTranslation: I don't have time tomorrow, but I have time today.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "expressions",
+      "concept": "시간이 있다/없다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0351",
+    "page_content": "Expression: 시험이 있다\nMeaning: have a test\nExample: 수요일에 시험이 있는데 우리 주말에 놀까요?\nTranslation: I have a test on Wednesday. Shall we hang out this weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "expressions",
+      "concept": "시험이 있다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0352",
+    "page_content": "Expression: 일이 생기다\nMeaning: something come up\nExample: 일이 생겨서 약속 시간을 바꾸었어요.\nTranslation: I changed my appointment time because something came up.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "expressions",
+      "concept": "일이 생기다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0353",
+    "page_content": "Expression: (약속, 계획)이 있다/없다\nMeaning: have/don’t have (an appointment, a plan)\nExample: 토요일에 친구와 약속이 있어요.\nTranslation: I have an appointment with my friend on Saturday.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "expressions",
+      "concept": "(약속, 계획)이 있다/없다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0354",
+    "page_content": "Grammar: -을\nMeaning: Used to indicate upcoming situation, speculation, schedule, etc.\nForm 1:\nForm: Verb + (받침 O) + -을\nExample: 이번 주말에 먹을 음식을 골랐나요?\nTranslation: Did you choose the restaurant for this weekend?\nForm 2:\nForm: Verb + (받침 X) + -ㄹ\nExample: 이번 주말에 볼 영화를 예매했어요?\nTranslation: Did you book tickets for the movie you're going to see this weekend?",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "grammar",
+      "concept": "-을",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0355",
+    "page_content": "Grammar: -을 것 같다\nMeaning: Used to guess about an act.\nForm 1:\nForm: Verb, Adjective + (받침 O) + -을 것 같다\nExample: 제 생각에는 음식이 많아서 남을 것 같아요.\nTranslation: I think there's so much food that we'll have leftovers.\nForm 2:\nForm: Verb, Adjective + (받침 X) + -ㄹ 것 같다\nExample: 내일 집에 갈 것 같아요.\nTranslation: I think I'll go back home tomorrow.",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "grammar",
+      "concept": "-을 것 같다",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0356",
+    "page_content": "Sentence: 친구의 요청을 거절할 때 어떻게 말해요?\nMeaning: What do you say when you decline a friend's request?",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "sentence",
+      "concept": "친구의 요청을 거절할 때 어떻게 말해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0357",
+    "page_content": "Sentence: 여러분의 요청을 친구가 거절했어요. 그 때 여러분은 어떻게 말해요?\nMeaning: What do you say when a friend declines your request?",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "sentence",
+      "concept": "여러분의 요청을 친구가 거절했어요. 그 때 여러분은 어떻게 말해요?",
+      "source": "세종2_개념_수정완료.json"
+    }
+  },
+  {
+    "id": "concept_2_0358",
+    "page_content": "Sentence: 받는 사람: 후안\n보내는 사람: 나타샤\n제목: 방송국에 다음 달에 가도 될까요?\n후안 씨, 안녕하세요? 나타샤입니다. 이번 주에 우리 두 사람이 같이 방송국에 구경을 가기로 했지요? 그런데 후안 씨가 괜찮으시다면 다음 달에 가도 될까요? 이번 주에 갑자기 일이 생겼어요. 제 부모님이 한국에 오셔서 공항에 마중 나가야 해요. 그래서 이번 주는 갈 수 없겠어요. 후안 씨, 혹시 다음 달에 시간이 있어요? 그 시간을 알려주세요. 그때는 제가 맛있는 점심을 사겠습니다. 그리고 쯔엉 씨도 방송국에 관심이 많으니까 우리 세 명이 같이 가면 좋겠습니다. 그럼 답장을 기다리겠습니다.\n나타샤가\nMeaning: To: Juan\nFrom: Natasha\nSubject: Could we visit the broadcasting station next month?\nHi Juan, it's Natasha. We agreed to visit the broadcasting station together this week, right? If it's okay with you, could we go next month instead? Something unexpected came up this week. My parents are coming to Korea and I have to meet them at the airport, so I won't be able to go this week. Are you free sometime next month? Please let me know when. I'll treat you to a nice lunch then. Truong is also interested in broadcasting stations, so it would be nice if all three of us went together. I look forward to your reply.\nNatasha",
+    "metadata": {
+      "level": "2",
+      "unit": 20,
+      "type": "sentence",
+      "concept": "받는 사람: 후안\n보내는 사람: 나타샤\n제목: 방송국에 다음 달에 가도 될까요?\n후안 씨, 안녕하세요? 나타샤입니다. 이번 주에 우리 두 사람이 같이 방송국에 구경을 가기로 했지요? 그런데 후안 씨가 괜찮으시다면 다음 달에 가도 될까요? 이번 주에 갑자기 일이 생겼어요. 제 부모님이 한국에 오셔서 공항에 마중 나가야 해요. 그래서 이번 주는 갈 수 없겠어요. 후안 씨, 혹시 다음 달에 시간이 있어요? 그 시간을 알려주세요. 그때는 제가 맛있는 점심을 사겠습니다. 그리고 쯔엉 씨도 방송국에 관심이 많으니까 우리 세 명이 같이 가면 좋겠습니다. 그럼 답장을 기다리겠습니다.\n나타샤가",
+      "source": "세종2_개념_수정완료.json"
+    }
+  }
+]

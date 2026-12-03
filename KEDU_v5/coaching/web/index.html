@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>K-EDU · 쓰기 코칭</title><link rel="stylesheet" href="./assets/style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="./"><span class="brand-icon">K</span><span>K-EDU<small>한국어 쓰기 코칭</small></span></a><nav aria-label="주 메뉴"><a id="textbook-link" href="#">교재 학습</a><a class="active" href="./" aria-current="page">쓰기 코칭</a><a href="./teacher">교사 검토</a></nav></div></header>
+<main class="page">
+  <div class="page-heading"><div><p class="eyebrow">WRITE · REFLECT · REWRITE</p><h1>내 글을 한 걸음 더</h1><p class="lead">잘한 점을 확인하고, 힌트를 따라 다시 써 보세요.</p></div><span class="tag subtle">학습을 위한 피드백</span></div>
+  <section class="card composer" id="compose"><div class="section-title"><h2>오늘의 쓰기</h2><button class="button secondary small" id="demo-load">시연용 글 불러오기</button></div>
+    <label for="task-select">쓰기 과제</label><select id="task-select"></select>
+    <p id="task-instruction" class="task-instruction"></p><div id="target-chips" class="chips"></div>
+    <label for="original-input">나의 글</label><textarea id="original-input" rows="8" maxlength="12000" placeholder="여기에 한국어로 글을 써 주세요."></textarea>
+    <div class="compose-options"><label for="analysis-mode">확인 방법<select id="analysis-mode"><option value="checklist">글 저장 · 검토 대기</option><option value="demo">고정 예시 시연</option><option value="ai">AI 분석</option></select></label><label id="access-wrap" hidden>수업 참여 코드<input type="password" id="app-code" autocomplete="off"></label><button class="button primary" id="assess-button">글 확인하기</button></div>
+    <p id="mode-help" class="muted small-text"></p>
+    <details class="import-box"><summary>기존 결과 JSON 불러오기</summary><p class="muted">기존 결과는 읽기 전용으로 표시합니다. 원문과 기존 점수는 내려받는 JSON에 보존됩니다.</p><input type="file" id="legacy-input" accept=".json,application/json"></details>
+  </section>
+  <div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
+  <div id="result-area" hidden>
+    <div class="learning-preferences"><label><input type="checkbox" id="english-toggle" checked> 영어 도움말 함께 보기</label><span class="muted">한국어만 보려면 끌 수 있어요.</span></div><div class="report-toolbar"><p id="report-state" class="muted"></p><div><button class="text-button" id="refresh-review">교사 검토 확인</button><button class="text-button" id="export-json">결과 JSON 저장</button><button class="text-button" id="new-writing">새 글 쓰기</button></div></div>
+    <section class="card summary-card" id="today"><div class="section-title"><div><p class="eyebrow">MY WRITING</p><h2>오늘의 쓰기 결과</h2></div><span id="attempt-badge" class="tag subtle">첫 글</span></div><div id="summary-lines" class="summary-lines"></div><div id="summary-metrics" class="metrics"></div></section>
+    <section class="card focus-card"><h2>이번에 집중할 부분</h2><p class="muted">먼저 살펴볼 항목을 최대 세 개 골랐어요. 나머지 피드백도 아래에서 확인할 수 있어요.</p><div id="focus-list"></div></section>
+    <section class="card original-card"><details id="original-details"><summary>원문과 과제 조건 보기</summary><p id="source-location-note" class="muted" role="status"></p><p id="preserved-original" class="preserved-text"></p></details></section>
+    <nav class="section-nav" aria-label="결과 영역"><a href="#vocabulary">어휘</a><a href="#grammar">문법·표기</a><a href="#writing">쓰기</a><a href="#rewrite">다시 쓰기</a></nav>
+    <section class="card domain-card" id="vocabulary"><div class="section-title"><h2>어휘</h2><span id="vocabulary-count" class="muted"></span></div><div id="vocabulary-checks"></div><div id="vocabulary-corrections"></div><div class="review-heading"><h3>어휘 복습</h3><p class="muted">단어를 누르면 뜻과 활용, 예문을 볼 수 있어요.</p></div><div id="concept-list"></div></section>
+    <section class="card domain-card" id="grammar"><div class="section-title"><h2>문법·표기</h2><span id="grammar-count" class="muted"></span></div><div id="grammar-checks"></div><p class="muted">수정 힌트를 먼저 읽고 생각해 보세요. 필요할 때 수정 예시를 펼칠 수 있어요.</p><div id="grammar-corrections"></div></section>
+    <section class="card domain-card" id="writing"><div class="section-title"><h2>쓰기</h2><span id="writing-count" class="muted"></span></div><div id="writing-checks"></div><div id="writing-notes"></div><p class="length-note" id="length-note"></p></section>
+    <section class="card" id="comparison-card" hidden><h2>처음 글과 비교했어요</h2><div id="comparison-content"></div></section>
+    <section class="card" id="teacher-feedback" hidden><h2>교사의 검토</h2><div id="teacher-feedback-content"></div></section>
+    <section class="card rewrite-card" id="rewrite"><div class="section-title"><h2>다시 쓰기</h2><span class="tag subtle">원문은 그대로 보존돼요</span></div><label for="rewrite-input">힌트를 참고해 글을 다시 써 보세요.</label><textarea id="rewrite-input" rows="9" maxlength="12000"></textarea><div class="rewrite-actions"><button class="button secondary" id="demo-revision" hidden>시연용 수정본 불러오기</button><button class="button primary" id="rewrite-button">다시 확인하기</button></div><p class="muted small-text" id="rewrite-help">처음 글과 재작성본을 각각 기록하고, 같은 과제에서 달라진 항목을 보여드려요.</p></section>
+    <section class="card" id="practice-card"><h2>새 문장으로 연습하기</h2><p class="muted">선택 연습입니다. 이번 과제의 평가 조건이나 점수에는 추가되지 않아요.</p><div id="practice-content"></div></section>
+    <details class="card"><summary>나의 학습 활동 기록</summary><div id="activity-summary"></div></details>
+  </div>
+  <footer class="footer"><span>K-EDU · 쓰고, 확인하고, 다시 쓰기</span><details><summary>자료와 검토 범위</summary><div id="data-status"></div><p>AI 피드백은 교사 검토 전 초안입니다. 교재 학습 단계와 공식 한국어 능력 급수는 구분합니다.</p></details></footer>
+</main><script src="./assets/learning.js" defer></script><script src="./assets/app.js" defer></script></body></html>

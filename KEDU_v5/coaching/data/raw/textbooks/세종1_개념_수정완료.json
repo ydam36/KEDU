@@ -1,0 +1,3437 @@
+[
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "한국",
+    "meaning": "Korea",
+    "example": "선생님은 한국 사람이에요.",
+    "interpretation": "My teacher is from Korea."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "러시아",
+    "meaning": "Russia",
+    "example": "저는 러시아 사람이에요.",
+    "interpretation": "I'm from Russia."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "미국",
+    "meaning": "United States",
+    "example": "저는 미국 사람이에요.",
+    "interpretation": "I'm from the United States."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "베트남",
+    "meaning": "Vietnam",
+    "example": "저는 베트남 사람이에요.",
+    "interpretation": "I'm from Vietnam."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "멕시코",
+    "meaning": "Mexico",
+    "example": "저는 멕시코 사람이에요.",
+    "interpretation": "I'm from Mexico."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "중국",
+    "meaning": "China",
+    "example": "저는 중국 사람이에요.",
+    "interpretation": "I'm from China."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "선생님",
+    "meaning": "teacher",
+    "example": "저는 선생님이에요.",
+    "interpretation": "I'm a teacher."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "학생",
+    "meaning": "student",
+    "example": "여러분은 학생이에요.",
+    "interpretation": "You're students."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "어느",
+    "meaning": "which",
+    "example": "어느 나라 사람이에요?",
+    "interpretation": "Which country are you from?"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "나라",
+    "meaning": "country",
+    "example": "한국, 러시아, 베트남, 멕시코, 모두 나라예요.",
+    "interpretation": "Korea, Russia, Vietnam, and Mexico are all countries."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "vocab": "사람",
+    "meaning": "person",
+    "example": "저는 한국 사람이에요.",
+    "interpretation": "I am a person from Korea. (I am Korean.)"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "expressions": "안녕?",
+    "meaning": "Hello?",
+    "formality": "informal"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "expressions": "안녕하세요?",
+    "meaning": "Hello?",
+    "formality": "little bit formal"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "expressions": "안녕하십니까?",
+    "meaning": "Hello?",
+    "formality": "formal"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "grammar": "이다",
+    "meaning": "It is attached after a noun to describe it.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -이에요",
+        "example": "저는 사람이에요.",
+        "interpretation": "I am a human."
+      },
+      {
+        "form": "Noun + (받침X) -예요",
+        "example": "저는 리사예요.",
+        "interpretation": "I am Lisa."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "grammar": "은",
+    "meaning": "It indicates the subject in a sentence.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -은",
+        "example": "선생님은 사람이에요.",
+        "interpretation": "The teacher is a person."
+      },
+      {
+        "form": "Noun + (받침X) -는",
+        "example": "저는 리사예요.",
+        "interpretation": "I am Lisa."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "sentence": "여러분은 어느 나라 사람이에요?",
+    "meaning": "Which country are you from?"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "sentence": "친구는 어느 나라 사람이에요?",
+    "meaning": "Which country is your friend from?"
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "sentence": "안녕하세요? 저는 이지훈이에요. 한국 사람이에요. 저는 학생이에요.",
+    "meaning": "Hello? I am Jihun Lee. I'm from Korea. I am a student."
+  },
+  {
+    "level": 1,
+    "unit": 1,
+    "sentence": "리사 씨예요. 친구예요. 미국 사람이에요. 리사 씨는 영어 선생님이에요.",
+    "meaning": "She is Lisa. She is my friend. She is from U.S. Lisa is an English teacher."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "아버지",
+    "meaning": "father",
+    "example": "아버지예요.",
+    "interpretation": "This is my father."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "어머니",
+    "meaning": "mother",
+    "example": "어머니예요.",
+    "interpretation": "This is my mother."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "동생",
+    "meaning": "younger brother/sister",
+    "example": "동생이에요.",
+    "interpretation": "This is my younger brother/sister."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "언니",
+    "meaning": "older sister",
+    "example": "언니예요. (나는 여자예요.)",
+    "interpretation": "This is my older sister. (I am a woman.)"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "누나",
+    "meaning": "older sister",
+    "example": "누나예요. (나는 남자예요.)",
+    "interpretation": "This is my older sister. (I am a man.)"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "오빠",
+    "meaning": "older brother",
+    "example": "오빠예요. (나는 여자예요.)",
+    "interpretation": "This is my brother. (I am a woman.)"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "형",
+    "meaning": "older brother",
+    "example": "형이에요. (나는 남자예요.)",
+    "interpretation": "This is my brother. (I am a man.)"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "가수",
+    "meaning": "singer",
+    "example": "언니가 가수예요.",
+    "interpretation": "My older sister is a singer."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "배우",
+    "meaning": "actor",
+    "example": "형이 배우예요.",
+    "interpretation": "My older brother is an actor."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "회사원",
+    "meaning": "office worker",
+    "example": "어머니가 회사원이에요.",
+    "interpretation": "My mother is an office worker."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "vocab": "의사",
+    "meaning": "doctor",
+    "example": "아버지가 의사예요.",
+    "interpretation": "My father is a doctor."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "expressions": "우리 가족이에요.",
+    "meaning": "This is my family."
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "expressions": "이름이 뭐예요?",
+    "meaning": "What's your name?"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "expressions": "직업이 뭐예요?",
+    "meaning": "What's your job?"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "grammar": "이",
+    "meaning": "It indicates the subject in a sentence.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -이",
+        "example": "동생이 학생이에요.",
+        "interpretation": "My younger sister/brother is a student."
+      },
+      {
+        "form": "Noun + (받침X) -가",
+        "example": "누나가 배우예요.",
+        "interpretation": "My older sister is an actor."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "grammar": "이 아니다",
+    "meaning": "It denies a statement.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -이 아니다.",
+        "example": "토끼는 사람이 아니에요.",
+        "interpretation": "The rabbit is not a person."
+      },
+      {
+        "form": "Noun + (받침X) -가 아니다.",
+        "example": "저 사람은 누나가 아니에요.",
+        "interpretation": "That person is not my older sister."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "sentence": "여러분을 소개할 수 있어요?",
+    "meaning": "Can you introduce yourself?"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "sentence": "여러분 가족을 소개할 수 있어요?",
+    "meaning": "Can you introduce your family?"
+  },
+  {
+    "level": 1,
+    "unit": 2,
+    "sentence": "제 가족 사진이에요. 우리 가족은 아버지, 어머니, 저예요. 이 사람이 제 아버지예요. 아버지는 회사원이에요. 그리고 이 사람은 어머니예요. 어머니는 배우예요. 가수가 아니에요. 저는 대학생이에요. 회사원이 아니에요.",
+    "meaning": "This is my family photo. There are three people in my family: my father, my mother, and me. This is my father. He is an office worker. And this is my mother. She is an actor, not a singer. I'm a university student, not an office worker."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "노래",
+    "meaning": "song",
+    "example": "케이팝(K-pop)은 노래입니다.",
+    "interpretation": "K-pop is a song."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "드라마",
+    "meaning": "drama",
+    "example": "한국 드라마를 좋아합니다.",
+    "interpretation": "I like Korean dramas."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "음식",
+    "meaning": "food",
+    "example": "김치, 비빔밥은 한국 음식입니다.",
+    "interpretation": "Kimchi and Bibimbap are Korean foods."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "전화",
+    "meaning": "call",
+    "example": "전화를 합니다.",
+    "interpretation": "I'm making a call."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "하다",
+    "meaning": "do",
+    "example": "노래를 합니다.",
+    "interpretation": "I sing a song."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "좋아하다",
+    "meaning": "like",
+    "example": "한국 드라마를 좋아합니다.",
+    "interpretation": "I like Korean dramas."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "가다",
+    "meaning": "go",
+    "example": "여행을 갑니다.",
+    "interpretation": "I go on a trip."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "먹다",
+    "meaning": "eat",
+    "example": "한국 음식을 먹습니다.",
+    "interpretation": "I eat Korean foods."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "듣다",
+    "meaning": "listen",
+    "example": "한국 노래를 듣습니다.",
+    "interpretation": "I listen to Korean songs."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "크다",
+    "meaning": "big",
+    "example": "개가 큽니다.",
+    "interpretation": "The dog is big."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "작다",
+    "meaning": "small",
+    "example": "개가 작습니다.",
+    "interpretation": "The dog is small."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "예쁘다",
+    "meaning": "pretty",
+    "example": "꽃이 예쁩니다.",
+    "interpretation": "The flowers are pretty."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "vocab": "좋다",
+    "meaning": "good",
+    "example": "한국 음식이 좋습니다.",
+    "interpretation": "Korean foods are good."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "expressions": "(명사)를 좋아하다./(명사)가 좋다.",
+    "meaning": "like (noun)",
+    "example": "저는 한국을 좋아합니다.",
+    "interpretation": "I like Korea."
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "expressions": "무슨+(명사)",
+    "meaning": "what+(noun)",
+    "example": "무슨 노래를 듣습니까?",
+    "interpretation": "What song do you listen to?"
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "grammar": "-습니다./-습니까?",
+    "meaning": "Use '-습니다.' to describe a verb, an adjective, '이다,' or '아니다.'. Use '-습니까?' to ask questions. It is used in situations that shows formality.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + (받침O) + -습니다./-습니까?",
+        "example": "저는 노래가 좋습니다.",
+        "interpretation": "I like a song."
+      },
+      {
+        "form": "Verb/Adjective + (받침X) -ㅂ니다./-ㅂ니까?",
+        "example": "김치를 압니까?",
+        "interpretation": "Do you know Kimchi?"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "grammar": "을",
+    "meaning": "It is used before a verb to indicate the object in a sentence.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -을",
+        "example": "가족과 밥을 먹습니다.",
+        "interpretation": "I have a meal with my family."
+      },
+      {
+        "form": "Noun + (받침X) -를",
+        "example": "드라마를 봅니다.",
+        "interpretation": "I watch Korean drama."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "grammar": "도",
+    "meaning": "It indicates that something is similar to the other. There is something similar other than the noun in context.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -도",
+        "example": "동생도 한국 드라마를 좋아합니다.",
+        "interpretation": "My younger sister/brother also likes Korean drama."
+      },
+      {
+        "form": "Noun + (받침X) -도",
+        "example": "리사는 과자도 먹습니다.",
+        "interpretation": "Lisa eats snacks too."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "sentence": "여러분은 한국 음식을 좋아합니까?",
+    "meaning": "Do you like Korean food?"
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "sentence": "한국 드라마를 좋아합니까?",
+    "meaning": "Do you like Korean dramas?"
+  },
+  {
+    "level": 1,
+    "unit": 3,
+    "sentence": "여러분은 한국 음식을 좋아합니까? 저는 한국 음식을 아주 좋아합니다. 비빔밥을 제일 좋아합니다. 비빔밥은 야채가 많습니다. 그리고 색이 예쁩니다. 그래서 저는 비빔밥을 자주 먹습니다.",
+    "meaning": "Do you like Korean food? I mostly like Korean food. My favorite food is bibimbap. There are many vegetables in bibimbap. And the colors are pretty. So I often eat bibimbap."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "공부하다",
+    "meaning": "study",
+    "example": "한국어를 공부합니다.",
+    "interpretation": "I study Korean."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "만나다",
+    "meaning": "meet",
+    "example": "리사 씨를 만납니다.",
+    "interpretation": "I'm meeting Lisa."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "학교",
+    "meaning": "school",
+    "example": "학교입니다.",
+    "interpretation": "This is a school."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "교실",
+    "meaning": "classroom",
+    "example": "교실입니다.",
+    "interpretation": "This is a classroom."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "도서관",
+    "meaning": "library",
+    "example": "도서관입니다.",
+    "interpretation": "This is a library."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "건물",
+    "meaning": "building",
+    "example": "학교, 식당, 도서관은 건물입니다.",
+    "interpretation": "Schools, restaurants, and libraries are buildings."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "식당",
+    "meaning": "restaurant",
+    "example": "식당입니다.",
+    "interpretation": "This is a restaurant."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "있다",
+    "meaning": "there is/are",
+    "example": "학생이 있습니다.",
+    "interpretation": "There is a student."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "없다",
+    "meaning": "there is/are no",
+    "example": "학생이 없습니다.",
+    "interpretation": "There are no students."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "많다",
+    "meaning": "a lot of",
+    "example": "학생이 많습니다.",
+    "interpretation": "There is a lot of students."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "vocab": "넓다",
+    "meaning": "wide(big)",
+    "example": "학교가 넓습니다.",
+    "interpretation": "The school is wide(big)."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "expressions": "따라 하세요.",
+    "meaning": "Repeat after me.",
+    "example": "여러분, 따라 하세요.",
+    "interpretation": "Everyone, repeat after me."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "expressions": "질문이 있어요.",
+    "meaning": "I have a question.",
+    "example": "선생님, 질문이 있어요.",
+    "interpretation": "Teacher, I have a question."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "expressions": "잘 모르겠어요.",
+    "meaning": "I don't know.",
+    "example": "선생님, 잘 모르겠어요.",
+    "interpretation": "Teacher, I don't know."
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "grammar": "-와/과/하고",
+    "meaning": "It indicates multiple objects or people.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -과",
+        "example": "지훈 씨는 형과 누나가 있습니다.",
+        "interpretation": "Jihun has an older brother and an older sister."
+      },
+      {
+        "form": "Noun + (받침X) -와",
+        "example": "지훈 씨는 한국어와 영어를 공부합니다.",
+        "interpretation": "Jihun studies Korean and English."
+      },
+      {
+        "form": "Noun + 하고",
+        "example": "도서관에는 책과 의자가 있습니다.",
+        "interpretation": "There are books and chairs in the library."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "grammar": "의",
+    "meaning": "The first noun is a possessor and the second noun is a possessed noun. It shows that the second noun belongs to the first noun.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) -의",
+        "example": "선생님의 개가 귀엽습니다.",
+        "interpretation": "Teacher's dog is very cute."
+      },
+      {
+        "form": "Noun + (받침X) -의",
+        "example": "엄마의 가방이 더럽습니다.",
+        "interpretation": "Mother's bag is dirty."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "sentence": "여러분은 학생입니까?",
+    "meaning": "Are you a student?"
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "sentence": "여러분의 학교는 어때요?",
+    "meaning": "How is your school?"
+  },
+  {
+    "level": 1,
+    "unit": 4,
+    "sentence": "우리 교실입니다. 교실이 넓습니다. 책상하고 의자가 많습니다. 칠판이 있습니다. 그리고 시계하고 지도도 있습니다. 하지만 컴퓨터는 없습니다. 이것은 제 책상입니다. 저것은 리사씨의 책상입니다. 저와 리사 씨는 한국어를 공부합니다.",
+    "meaning": "Here is our classroom. Our classroom is wide. There are a lot of desks and chairs. There is a blackboard. And there are clocks and maps too. But there is no computer. This is my desk. That is Lisa's desk. I and Lisa study Korean."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "날씨",
+    "meaning": "weather",
+    "example": "오늘 날씨가 좋습니다.",
+    "interpretation": "Today's weather is good."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "맑다",
+    "meaning": "clear",
+    "example": "하늘이 맑습니다.",
+    "interpretation": "The sky is clear."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "흐리다",
+    "meaning": "cloudy",
+    "example": "하늘이 흐립니다.",
+    "interpretation": "The sky is cloudy."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "비",
+    "meaning": "rain",
+    "example": "비가 옵니다.",
+    "interpretation": "It's raining."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "눈",
+    "meaning": "snow",
+    "example": "눈이 옵니다.",
+    "interpretation": "It's snowing."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "오다",
+    "meaning": "fall",
+    "example": "눈이 옵니다.",
+    "interpretation": "Snow is falling."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "덥다",
+    "meaning": "hot",
+    "example": "날씨가 덥습니다.",
+    "interpretation": "The weather is hot."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "춥다",
+    "meaning": "cold",
+    "example": "날씨가 춥습니다.",
+    "interpretation": "The weather is cold."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "따뜻하다",
+    "meaning": "warm",
+    "example": "날씨가 따뜻합니다.",
+    "interpretation": "The weather is warm."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "시원하다",
+    "meaning": "cool",
+    "example": "날씨가 시원합니다.",
+    "interpretation": "The weather is cool."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "봄",
+    "meaning": "spring",
+    "example": "봄입니다. 날씨가 따뜻합니다.",
+    "interpretation": "It's spring. The weather is warm."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "여름",
+    "meaning": "summer",
+    "example": "여름입니다. 날씨가 덥습니다.",
+    "interpretation": "It's summer. The weather is hot."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "가을",
+    "meaning": "autumn",
+    "example": "가을입니다. 날씨가 시원합니다.",
+    "interpretation": "It's autumn. The weather is cool."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "vocab": "겨울",
+    "meaning": "winter",
+    "example": "겨울입니다. 날씨가 춥습니다.",
+    "interpretation": "It's winter. The weather is cold."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "expressions": "(명사)가 어떻다",
+    "meaning": "how is the (noun)",
+    "example": "날씨가 어떻습니까?",
+    "interpretation": "How is the weather?"
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "expressions": "눈이 내리다",
+    "meaning": "snow",
+    "example": "눈이 내립니까?",
+    "interpretation": "Is it snowing?"
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "expressions": "비가 내리다",
+    "meaning": "rain",
+    "example": "비가 내립니다.",
+    "interpretation": "It's raining."
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "grammar": "-어요/아요",
+    "meaning": "It is used with a verb or an adjective in a sentence. It is relatively informal compared to '-습니다.' It is used in both questions and answers.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + (ㅏ,ㅗ X) -어요",
+        "example": "지훈 씨는 형과 누나가 있어요.",
+        "interpretation": "Jihun has an older brother and an older sister."
+      },
+      {
+        "form": "Verb/Adjective + (ㅏ,ㅗ O) -아요",
+        "example": "날씨가 맑아요.",
+        "interpretation": "The weather is clear."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "grammar": "-지 않다",
+    "meaning": "Negates a verb or adjective.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + -지 않다",
+        "example": "날씨가 좋지 않아요.",
+        "interpretation": "The weather isn't good."
+      },
+      {
+        "form": "안 + Verb/Adjective",
+        "example": "날씨가 안 좋아요.",
+        "interpretation": "The weather isn't good."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "sentence": "여러분 나라는 따뜻합니까? 춥습니까?",
+    "meaning": "Is your country warm or cold?"
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "sentence": "여러분은 무슨 계절을 좋아합니까?",
+    "meaning": "Which season do you like?"
+  },
+  {
+    "level": 1,
+    "unit": 5,
+    "sentence": "한국은 봄, 여름, 가을, 겨울이 있어요. 봄은 바람이 많이 불어요. 하지만 따뜻해요. 여름은 아주 더워요. 자주 비가 와요. 가을은 날씨가 맑아요. 춥지 않아요. 그리고 덥지 않아요. 겨울은 추워요. 눈도 내려요.",
+    "meaning": "Korea has spring, summer, autumn, and winter. It's often windy in spring, but it's warm. Summer is very hot, and it rains often. The weather is clear in autumn. It isn't cold, and it isn't hot either. Winter is cold, and it snows too."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "선물",
+    "meaning": "present",
+    "example": "생일 선물이에요.",
+    "interpretation": "It's a birthday present."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "카드",
+    "meaning": "card",
+    "example": "카드를 줘요.",
+    "interpretation": "I give a card."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "편지",
+    "meaning": "letter",
+    "example": "편지를 보내요.",
+    "interpretation": "I send a letter."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "주다",
+    "meaning": "to give",
+    "example": "선물을 줘요.",
+    "interpretation": "I give a present."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "보내다",
+    "meaning": "to send",
+    "example": "카드를 보내요.",
+    "interpretation": "I send a card."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "쓰다",
+    "meaning": "to write",
+    "example": "편지를 써요.",
+    "interpretation": "I write a letter."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "반갑다",
+    "meaning": "to be glad to meet someone",
+    "example": "만나서 반갑습니다.",
+    "interpretation": "Nice to meet you."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "실례하다",
+    "meaning": "to excuse oneself",
+    "example": "실례합니다. 세종학교가 어디에 있어요?",
+    "interpretation": "Excuse me. Where is Sejong School?"
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "고맙다",
+    "meaning": "to be grateful",
+    "example": "쯔엉 씨, 고마워요.",
+    "interpretation": "Thank you, Truong."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "감사하다",
+    "meaning": "to thank",
+    "example": "선생님, 감사합니다.",
+    "interpretation": "Thank you, teacher."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "미안하다",
+    "meaning": "to be sorry",
+    "example": "지훈 씨, 미안해요.",
+    "interpretation": "I'm sorry, Jihun."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "vocab": "죄송하다",
+    "meaning": "to be sorry (deferential)",
+    "example": "선생님, 죄송합니다.",
+    "interpretation": "I'm sorry, teacher."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "expressions": "괜찮다",
+    "meaning": "It's okay.",
+    "example": "아니에요. 괜찮아요.",
+    "interpretation": "No, it's okay."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "expressions": "안녕히 가세요.",
+    "meaning": "Goodbye (said to someone leaving).",
+    "example": "안녕히 가세요. / 또 봐요.",
+    "interpretation": "Goodbye. / See you again."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "expressions": "안녕히 계세요.",
+    "meaning": "Goodbye (said to someone staying).",
+    "example": "안녕히 계세요. / 안녕히 가세요.",
+    "interpretation": "Goodbye (to someone staying). / Goodbye (to someone leaving)."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "expressions": "아니에요 / 천만에요 / 별말씀을요",
+    "meaning": "You're welcome. / Don't mention it.",
+    "example": "쯔엉 씨, 고마워요. / 아니에요. / 천만에요. / 별말씀을요.",
+    "interpretation": "Thank you, Truong. / Not at all. / You're welcome. / Don't mention it."
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "grammar": "에게, 한테",
+    "meaning": "It is attached after a noun to indicate the action's target.",
+    "forms": [
+      {
+        "form": "Noun + 에게",
+        "example": "동생에게(-한테) 책을 줘요.",
+        "interpretation": "I give my younger sister/brother a book."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "grammar": "만",
+    "meaning": "It is attached after a noun to exclude everything else.",
+    "forms": [
+      {
+        "form": "Noun + 만",
+        "example": "드라마만 좋아해요.",
+        "interpretation": "I like only a drama."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "sentence": "여러분은 친구에게 어떻게 인사합니까?",
+    "meaning": "How do you greet your friends?"
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "sentence": "여러분은 친구 생일에 무엇을 줍니까?",
+    "meaning": "What do you give your friend on his/her birthday?"
+  },
+  {
+    "level": 1,
+    "unit": 6,
+    "sentence": "에바 씨에게. 에바 씨, 생일을 정말 축하해요. 요즘 잘 지내요? 건강도 괜찮아요? 저도 한국 생활이 재미있어요. 친구들이 저를 많이 도와줘요. 그래서 별로 힘들지 않아요. 제가 에바 씨한테 선물을 보내요. 한국 사진이에요. 이번에는 서울 사진만 있어요. 어때요? 서울이 정말 예뻐요. 그럼 우리 또 연락해요. 안녕히 계세요. 리사 드림",
+    "meaning": "Dear Eva, happy birthday! How have you been? Are you healthy? I'm enjoying life in Korea, too. My friends help me a lot, so things aren't too hard. I'm sending you a gift: photos of Korea. This time they're all of Seoul. What do you think? Seoul is really beautiful. Let's keep in touch. Take care, Lisa."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "어디",
+    "meaning": "where",
+    "example": "쯔엉 씨는 어디에 살아요?",
+    "interpretation": "Where does Truong live?"
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "기숙사",
+    "meaning": "dormitory",
+    "example": "기숙사가 어디입니까?",
+    "interpretation": "Where is the dormitory?"
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "서점",
+    "meaning": "bookstore",
+    "example": "서점에 책이 많아요.",
+    "interpretation": "There are many books in the bookstore."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "책",
+    "meaning": "book",
+    "example": "나타샤 씨가 책을 읽어요.",
+    "interpretation": "Natasha is reading a book."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "공책",
+    "meaning": "notebook",
+    "example": "쯔엉 씨에게 공책이 있습니다.",
+    "interpretation": "Truong has a notebook."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "연필",
+    "meaning": "pencil",
+    "example": "저한테 연필이 없어요.",
+    "interpretation": "I don't have a pencil."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "책상",
+    "meaning": "desk",
+    "example": "교실에 책상이 많아요.",
+    "interpretation": "There are many desks in the classroom."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "의자",
+    "meaning": "chair",
+    "example": "책상하고 의자가 있습니다.",
+    "interpretation": "There is are desks and chairs."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "앞",
+    "meaning": "front",
+    "example": "나타샤 씨가 나무 앞에 있어요.",
+    "interpretation": "Natasha is in front of the tree."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "뒤",
+    "meaning": "behind",
+    "example": "나타샤 씨가 나무 뒤에 있어요.",
+    "interpretation": "Natasha is behind the tree."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "옆",
+    "meaning": "next to",
+    "example": "나타샤 씨가 나무 옆에 있어요.",
+    "interpretation": "Natasha is next to the tree."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "위",
+    "meaning": "on",
+    "example": "책이 책상 위에 있어요.",
+    "interpretation": "The book is on the desk."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "vocab": "아래",
+    "meaning": "under",
+    "example": "책이 책상 아래에 있어요.",
+    "interpretation": "The book is under the desk."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "expressions": "(명사)와 (명사) 사이에",
+    "meaning": "between (noun) and (noun)",
+    "example": "책과 공책 사이에 연필이 있습니다.",
+    "interpretation": "There is a pencil between the book and the notebook."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "expressions": "가운데 있다",
+    "meaning": "in the middle of",
+    "example": "운동장 가운데 나타샤 씨가 있습니다.",
+    "interpretation": "Natasha is in the middle of the playground."
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "grammar": "(장소)에",
+    "meaning": "It is attached after a location noun to indicate the person or the object's existence and location.",
+    "forms": [
+      {
+        "form": "Noun + -에",
+        "example": "휴대 전화가 책상 위에 있어요.",
+        "interpretation": "The phone is on the desk."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "grammar": "에서",
+    "meaning": "It is attached after a location noun to indicate where the action is happening. It can be used with various action verbs.",
+    "forms": [
+      {
+        "form": "Noun + -에서",
+        "example": "방에서 쉬어요.",
+        "interpretation": "I rest in my room."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "sentence": "여러분은 어디에 있어요?",
+    "meaning": "Where are you?"
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "sentence": "여러분은 어디에서 공부해요?",
+    "meaning": "Where do you study?"
+  },
+  {
+    "level": 1,
+    "unit": 7,
+    "sentence": "여기는 쯔엉 씨 방입니다. 방에 책상이 있습니다. 쯔엉 씨는 여기에서 공부를 합니다. 책상 위에 컴퓨터, 공책, 연필, 컵이 있습니다. 컴퓨터 앞에 공책과 연필이 있습니다. 공책은 연필과 컵 사이에 있습니다. 책상 왼쪽에 가방이 있습니다.",
+    "meaning": "This is Truong's room. There's a desk in the room. Truong studies here. On the desk are a computer, a notebook, a pencil, and a cup. The notebook and pencil are in front of the computer. The notebook is between the pencil and the cup. There's a bag to the left of the desk."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "일(1)",
+    "meaning": "one"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "이(2)",
+    "meaning": "two"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "삼(3)",
+    "meaning": "three"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "사(4)",
+    "meaning": "four"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "오(5)",
+    "meaning": "five"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "육(6)",
+    "meaning": "six"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "칠(7)",
+    "meaning": "seven"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "팔(8)",
+    "meaning": "eight"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "구(9)",
+    "meaning": "nine"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "십(10)",
+    "meaning": "ten"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "십일(11)",
+    "meaning": "eleven"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "십이(12)",
+    "meaning": "twelve"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "이십칠(27)",
+    "meaning": "twenty-seven"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "언제",
+    "meaning": "when",
+    "example": "생일이 언제예요?",
+    "interpretation": "When is your birthday?"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "월",
+    "meaning": "month",
+    "example": "1월",
+    "interpretation": "January"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "일",
+    "meaning": "day",
+    "example": "27일",
+    "interpretation": "27th"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "주말",
+    "meaning": "weekend",
+    "example": "주말은 학교에 안 가요.",
+    "interpretation": "I don't go to school on weekends."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "오전",
+    "meaning": "a.m.",
+    "example": "오전 11시예요.",
+    "interpretation": "It's 11 a.m."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "vocab": "오후",
+    "meaning": "p.m.",
+    "example": "오후 5시예요.",
+    "interpretation": "It's 5 p.m."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "expressions": "며칠이에요?",
+    "meaning": "What date is it?",
+    "example": "오늘이 며칠이에요? / 25일이에요.",
+    "interpretation": "What date is it today? / It's the 25th."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "expressions": "무슨 요일이에요?",
+    "meaning": "What day is it?",
+    "example": "오늘이 무슨 요일이에요? / 토요일이에요.",
+    "interpretation": "What day is it today? / It's Saturday."
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "grammar": "-었-",
+    "meaning": "It is attached after a verb, an adjective, '이다', or '아니다' to indicate that the situation or the action has taken place in the past.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + (ㅏ/ㅗ O) + -았-",
+        "example": "날씨가 좋았어요.",
+        "interpretation": "The weather was nice."
+      },
+      {
+        "form": "Verb/Adjective + (ㅏ/ㅗ X) + -었-",
+        "example": "밥을 먹었어요.",
+        "interpretation": "I ate a meal."
+      },
+      {
+        "form": "하다 → 했다",
+        "example": "공부했어요.",
+        "interpretation": "I studied."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "grammar": "(시간)에",
+    "meaning": "It is attached after a noun to indicate when the action or the state has taken/will take place.",
+    "forms": [
+      {
+        "form": "(Time)Noun + -에",
+        "example": "토요일에 친구를 만났어요.",
+        "interpretation": "I met a friend on Saturday."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "sentence": "여러분 생일은 언제예요?",
+    "meaning": "When is your birthday?"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "sentence": "여러분은 주말에 무엇을 했어요?",
+    "meaning": "What did you do on the weekend?"
+  },
+  {
+    "level": 1,
+    "unit": 8,
+    "sentence": "저는 지난주에 정말 많이 바빴습니다. 5월 12일 월요일에 수업이 많았습니다. 화요일에 한국 가수의 콘서트에 갔습니다. 수요일에는 반 친구들과 식당에서 한국 음식을 먹었습니다. 그리고 금요일에 한국어 시험이 있었습니다. 그래서 목요일에 도서관에서 공부했습니다. 토요일 오전에는 집에서 청소했습니다. 오후에 고향 집에 전화했습니다. 일요일에 너무 피곤했습니다. 그래서 늦게 일어났습니다.",
+    "meaning": "I was very busy last week. I had a lot of classes on Monday, May 12. On Tuesday I went to a Korean singer's concert. On Wednesday I ate Korean food at a restaurant with my classmates. I had a Korean exam on Friday, so I studied at the library on Thursday. I cleaned at home on Saturday morning and called my family back home that afternoon. I was so tired on Sunday that I got up late."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "운동",
+    "meaning": "exercise",
+    "example": "저는 운동을 좋아해요.",
+    "interpretation": "I like to exercise."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "수영",
+    "meaning": "swimming",
+    "example": "나타샤 씨가 수영을 해요.",
+    "interpretation": "Natasha is swimming."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "축구",
+    "meaning": "soccer",
+    "example": "쯔엉 씨가 축구를 해요.",
+    "interpretation": "Truong is playing soccer."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "농구",
+    "meaning": "basketball",
+    "example": "리사 씨가 농구를 해요.",
+    "interpretation": "Lisa is playing basketball."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "야구",
+    "meaning": "baseball",
+    "example": "지훈 씨가 야구를 해요.",
+    "interpretation": "Jihun is playing baseball."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "잘하다",
+    "meaning": "be good at",
+    "example": "나타샤 씨는 수영을 잘해요.",
+    "interpretation": "Natasha is good at swimming."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "연습",
+    "meaning": "practice",
+    "example": "쯔엉 씨가 축구 연습을 해요.",
+    "interpretation": "Truong is practicing soccer."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "시작하다",
+    "meaning": "start",
+    "example": "저도 운동을 시작했어요.",
+    "interpretation": "I've started to exercise, too."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "자주",
+    "meaning": "often",
+    "example": "운동을 자주 해요?",
+    "interpretation": "Do you work out often?"
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "매일",
+    "meaning": "every day",
+    "example": "매일 농구를 해요.",
+    "interpretation": "I play basketball every day."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "다시",
+    "meaning": "again",
+    "example": "다시 야구를 시작했어요.",
+    "interpretation": "I started playing baseball again."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "vocab": "하지만",
+    "meaning": "but",
+    "example": "수영을 좋아해요. 하지만 잘하지 못해요.",
+    "interpretation": "I like swimming, but I'm not good at it."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "expressions": "(운동)을 하다 = (운동)하다",
+    "meaning": "exercise",
+    "example": "저는 축구를 해요. = 저는 축구해요.",
+    "interpretation": "I play soccer."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "expressions": "(연습)을 하다 = (연습)하다",
+    "meaning": "practice",
+    "example": "저는 수영 연습을 해요. = 저는 수영을 연습해요.",
+    "interpretation": "I practice swimming."
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "grammar": "부터",
+    "meaning": "It is attached after a noun to indicate when the action or the state has started/will start.",
+    "forms": [
+      {
+        "form": "Noun + -부터",
+        "example": "오늘부터 운동을 해요.",
+        "interpretation": "I’m starting to exercise today."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "grammar": "-지 못하다",
+    "meaning": "It is attached after a verb to deny the situation or show inability for the action.",
+    "forms": [
+      {
+        "form": "Verb + -지 못하다",
+        "example": "수영을 하지 못해요.",
+        "interpretation": "I can't swim."
+      },
+      {
+        "form": "못 + verb",
+        "example": "저는 수영을 못해요.",
+        "interpretation": "I can't swim."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "sentence": "여러분은 산을 좋아해요?",
+    "meaning": "Do you like mountains?"
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "sentence": "여러분은 무슨 운동을 좋아해요?",
+    "meaning": "What exercise do you like?"
+  },
+  {
+    "level": 1,
+    "unit": 9,
+    "sentence": "제 친구 나타샤 씨는 러시아에서 왔습니다. 나타샤 씨는 농구를 좋아합니다. 저도 농구를 좋아합니다. 그래서 우리는 자주 학교 운동장에서 농구를 합니다. 나타샤 씨는 고향에서 농구 선수였습니다. 농구를 아주 잘합니다. 하지만 저는 잘 못합니다. 저는 나타샤 씨한테 농구를 많이 배웠습니다. 하지만 요즘 나타샤 씨하고 농구를 못합니다. 지난주부터 제 다리가 조금 아팠습니다. 그런데 지금은 다리가 괜찮습니다. 다음 주부터 나타샤 씨하고 농구를 합니다. 그래서 기분이 좋습니다.",
+    "meaning": "My friend Natasha is from Russia. She likes basketball, and so do I. We often play on the school playground. Natasha was a basketball player back home. She's very good, but I'm not. I've learned a lot from her. I haven't been able to play with her lately. My leg started hurting a little last week, but it's fine now. I'll be playing basketball with Natasha again starting next week. I'm happy about that."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "하나",
+    "meaning": "one"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "둘",
+    "meaning": "two"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "셋",
+    "meaning": "three"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "넷",
+    "meaning": "four"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "다섯",
+    "meaning": "five"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "여섯",
+    "meaning": "six"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "일곱",
+    "meaning": "seven"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "여덟",
+    "meaning": "eight"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "아홉",
+    "meaning": "nine"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "열",
+    "meaning": "ten"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "시",
+    "meaning": "hours",
+    "example": "다섯 시",
+    "interpretation": "five o'clock"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "분",
+    "meaning": "minutes",
+    "example": "다섯 시 삼십 분",
+    "interpretation": "five thirty"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "몇",
+    "meaning": "what time",
+    "example": "지금 몇 시예요?",
+    "interpretation": "What time is it?"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "아침",
+    "meaning": "morning",
+    "example": "아침에 학교에 가요.",
+    "interpretation": "I go to school in the morning."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "점심",
+    "meaning": "lunch",
+    "example": "점심에 식당에서 밥을 먹어요.",
+    "interpretation": "I eat lunch at a restaurant."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "vocab": "저녁",
+    "meaning": "evening",
+    "example": "저녁에 집에서 쉬어요.",
+    "interpretation": "I rest at home in the evening."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "expressions": "시간이 있다",
+    "meaning": "have time",
+    "example": "이번 주말에 시간이 있어요? / 네. 이번 주말에 한가해요.",
+    "interpretation": "Do you have time this weekend? / Yes. I'm free this weekend."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "expressions": "시간이 없다",
+    "meaning": "have no time",
+    "example": "오늘 오후에 만나요. / 미안해요. 오후에 시간이 없어요.",
+    "interpretation": "See you this afternoon. / I'm sorry. I have no time this afternoon."
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "grammar": "-을까",
+    "meaning": "It is attached after a verb to ask for others' opinion on doing the action.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -을까요?",
+        "example": "한국 음식을 먹을까요?",
+        "interpretation": "Shall we have Korean food?"
+      },
+      {
+        "form": "Verb + (받침X) + -ㄹ까요?",
+        "example": "같이 갈까요?",
+        "interpretation": "Shall we go together?"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "grammar": "-읍시다",
+    "meaning": "It is attached after a verb to suggest others to do the action together. It is used in formal situations, but not used towards the elderly or superiors. Can be used as an answer to '-을까요?'",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -읍시다",
+        "example": "같이 점심을 먹읍시다.",
+        "interpretation": "Let's have lunch together."
+      },
+      {
+        "form": "Verb + (받침X) + -ㅂ시다",
+        "example": "같이 갑시다.",
+        "interpretation": "Let's go together."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "grammar": "-고",
+    "meaning": "It is attached after a verb or an adjective to list actions or states.",
+    "forms": [
+      {
+        "form": "Verb/Adjective stem + -고",
+        "example": "저는 밥을 먹고 동생은 우유를 마셔요.",
+        "interpretation": "I eat a meal and my younger sister/brother drinks milk."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "sentence": "여러분은 보통 언제 친구들을 만납니까?",
+    "meaning": "When do you usually meet your friends?"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "sentence": "여러분은 친구들과 만나면 무엇을 합니까?",
+    "meaning": "What do you do when you meet your friends?"
+  },
+  {
+    "level": 1,
+    "unit": 10,
+    "sentence": "지훈 씨, 안녕하세요? 저 나타샤예요.\n나타샤 씨, 반가워요. 방학 잘 보냈어요?\n저는 고향에 잘 다녀왔어요. 가족을 만나고 친구들하고 여행도 갔어요. 러시아에서 지훈 씨 선물을 샀어요. 우리 주말에 만날까요?\n그런데 내일은 아르바이트도 있고 오후에 친구도 만나요. 그래서 못 만나요. 우리 모레 만날까요? 일요일에 러시아 여행 이야기도 많이 합시다.",
+    "meaning": "Hi, Jihun. It's Natasha.\nHi, Natasha! Did you have a good vacation?\nI had a nice visit back home. I saw my family and traveled with friends. I bought you a gift in Russia. Shall we meet this weekend?\nI have work tomorrow and I'm meeting a friend in the afternoon, so I can't make it. Shall we meet the day after tomorrow? Let's talk about your trip to Russia on Sunday."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "떡볶이",
+    "meaning": "tteokbokki",
+    "example": "점심 메뉴는 떡볶이가 어때요?",
+    "interpretation": "How about tteokbokki for lunch?"
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "김밥",
+    "meaning": "gimbap",
+    "example": "저는 김밥을 좋아해요.",
+    "interpretation": "I like gimbap."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "음료수",
+    "meaning": "drink",
+    "example": "음료수를 마실까요?",
+    "interpretation": "Would you like a drink?"
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "메뉴",
+    "meaning": "menu",
+    "example": "학교 식당의 메뉴가 다양해요.",
+    "interpretation": "The school cafeteria offers a varied menu."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "인분",
+    "meaning": "serving",
+    "example": "비빔밥을 이 인분 시킵시다.",
+    "interpretation": "Let's order two servings of bibimbap."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "주세요",
+    "meaning": "I'll order",
+    "example": "불고기 일 인분 주세요.",
+    "interpretation": "I'll order one serving of bulgogi."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "맛있다",
+    "meaning": "tasty",
+    "example": "음식이 맛있어요.",
+    "interpretation": "The food is tasty."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "맛없다",
+    "meaning": "bad",
+    "example": "음식이 맛없어요.",
+    "interpretation": "The food tastes bad."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "맵다",
+    "meaning": "spicy",
+    "example": "떡볶이가 매워요.",
+    "interpretation": "Tteokbokki is spicy."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "달다",
+    "meaning": "sweet",
+    "example": "초콜릿이 달아요.",
+    "interpretation": "The chocolate is sweet."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "싱겁다",
+    "meaning": "bland",
+    "example": "국이 싱거워요.",
+    "interpretation": "The soup is bland."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "짜다",
+    "meaning": "salty",
+    "example": "국이 짜요.",
+    "interpretation": "The soup is salty."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "vocab": "쓰다",
+    "meaning": "bitter",
+    "example": "약이 써요.",
+    "interpretation": "The medicine is bitter."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "expressions": "(명사)는 어때요?",
+    "meaning": "How about?",
+    "example": "김밥은 어때요?",
+    "interpretation": "How about gimbap?"
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "expressions": "(명사)가 좋다",
+    "meaning": "like/ good",
+    "example": "저는 김밥이 좋아요. / (저는) 불고기가 좋아요. / 기숙사가 좋아요. 넓고 깨끗해요.",
+    "interpretation": "I like gimbap. / I like Bulgogi. / The dormitory is good. It's wide and clean."
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "grammar": "-어서",
+    "meaning": "It is attached after a verb or an adjective ot indicate that the context before it is the reason or the cause of the context after it.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + (ㅏ,ㅗ O) -아서",
+        "example": "배가 고파서 식당에 가요.",
+        "interpretation": "I'm going to a restaurant because I'm hungry."
+      },
+      {
+        "form": "Verb/Adjective + (ㅏ,ㅗ X) -어서",
+        "example": "밥을 먹어서 배불러요.",
+        "interpretation": "I'm full because I just ate."
+      },
+      {
+        "form": "Verb/Adjective + -하다 → -해서",
+        "example": "숙제를 다 해서 시간이 있어요.",
+        "interpretation": "I have time because I have finished my homework."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "grammar": "-고 싶다",
+    "meaning": "It is attached after a verb to show desire for the action of the speaker.",
+    "forms": [
+      {
+        "form": "Verb + -고 싶다",
+        "example": "한정식 집에 가고 싶어요.",
+        "interpretation": "I'd like to go to a traditional Korean restaurant."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "sentence": "여러분은 어떤 한국 음식을 좋아해요?",
+    "meaning": "What kind of Korean food do you like?"
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "sentence": "여러분이 좋아하는 한국 음식은 무슨 맛이에요?",
+    "meaning": "What does your favorite Korean food taste like?"
+  },
+  {
+    "level": 1,
+    "unit": 11,
+    "sentence": "저는 한국 음식 중에서 김치를 제일 좋아합니다. 처음에는 너무 짜고 매워서 잘 못 먹었습니다. 그런데 어느 날 김치를 라면과 같이 먹었습니다. 조금 매웠습니다. 그렇지만 맛이 괜찮았습니다. 그때부터 한국 음식과 같이 김치를 자주 먹습니다. 지금은 방학 때 고향에서도 김치가 생각납니다. 다음에 고향 집에 김치를 사 가고 싶습니다.",
+    "meaning": "Of all Korean foods, I like kimchi best. At first it was too salty and spicy for me. Then one day I tried it with Ramen. It was a little spicy, but it was okay. Since then I've often eaten kimchi with Korean food. Now I even think of kimchi when I'm back hometown on vacation. Next time I'd like to buy some to take hometown."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "선물",
+    "meaning": "present, gift",
+    "example": "친구에게 선물을 받았어요.",
+    "interpretation": "I got a gift from a friend."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "가방",
+    "meaning": "bag",
+    "example": "가방 안에 책이 있어요.",
+    "interpretation": "There is a book in the bag."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "모자",
+    "meaning": "hat",
+    "example": "실내에서는 모자를 쓰지 않아요.",
+    "interpretation": "We don't wear a hat indoors."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "신발",
+    "meaning": "shoes",
+    "example": "신발을 벗고 들어가세요.",
+    "interpretation": "Please take off your shoes before you enter."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "옷",
+    "meaning": "clothes",
+    "example": "새 옷을 입었어요.",
+    "interpretation": "I wore new clothes."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "화장품",
+    "meaning": "cosmetics",
+    "example": "화장품 가게에서 여자 친구의 선물을 샀어요.",
+    "interpretation": "I bought a gift for my girlfriend at a cosmetics store."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "가게",
+    "meaning": "store",
+    "example": "옷 가게에 손님이 많아요.",
+    "interpretation": "The clothing store has many customers."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "원",
+    "meaning": "won (Korean currency)",
+    "example": "이 신발은 오만 원이에요.",
+    "interpretation": "This pair of shoes costs 50,000 won."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "점원",
+    "meaning": "clerk",
+    "example": "이 가게는 점원이 아주 친절해요.",
+    "interpretation": "The clerk at this store is very friendly."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "가격",
+    "meaning": "price",
+    "example": "가방 가격이 많이 비쌌어요.",
+    "interpretation": "The bag was very pricey."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "vocab": "쇼핑",
+    "meaning": "shopping",
+    "example": "어제는 명동에서 쇼핑을 했어요.",
+    "interpretation": "I went shopping in Myeong-dong yesterday."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "expressions": "얼마예요?",
+    "meaning": "How much is it?",
+    "example": "이 옷은 얼마예요? / 할인해서 사만 원입니다.",
+    "interpretation": "How much is this dress? / It's on sale for 40,000 won."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "expressions": "(물건)을 고르다",
+    "meaning": "choose (something)",
+    "example": "오렌지 주스를 골랐어요.",
+    "interpretation": "I chose orange juice."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "expressions": "(값)이 비싸다/싸다",
+    "meaning": "expensive/cheap",
+    "example": "원피스가 비싸요.",
+    "interpretation": "The dress is expensive."
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "grammar": "-지만",
+    "meaning": "It is conjunctive ending used to admit what comes before while adding an ojection or a different fact right after.",
+    "forms": [
+      {
+        "form": "Verb/adjective + -지만",
+        "example": "작지만 물건이 많이 들어가서 좋아요.",
+        "interpretation": "It's small, but I like it because it holds a lot."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "grammar": "보다",
+    "meaning": "It is a particle to indicate the comparison target when comparing different items.",
+    "forms": [
+      {
+        "form": "Noun + 보다",
+        "example": "주스가 커피보다 비싸요.",
+        "interpretation": "Juice is more expensive than coffee."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "sentence": "여러분은 쇼핑을 좋아해요?",
+    "meaning": "Do you like shopping?"
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "sentence": "여러분은 어디에서 쇼핑해요?",
+    "meaning": "Where do you go shopping?"
+  },
+  {
+    "level": 1,
+    "unit": 12,
+    "sentence": "어제 신발 가게에 갔습니다. 그 가게는 여러 가지 신발이 있고 점원도 친절합니다. 저는 그 가게에서 구두를 샀습니다. 그 구두는 다른 구두보다 가격이 조금 비쌌지만 디자인이 예쁘고 편했습니다. 내일 새 구두를 신고 회사에 갈 것입니다.",
+    "meaning": "Yesterday I went to a shoe store. It has a variety of shoes, and the staff are friendly. I bought a pair of dress shoes there. They cost a little more than the others, but I liked the design and they were comfortable. I'll wear my new shoes to work tomorrow."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "케이 팝(K-pop) 댄스",
+    "meaning": "K-pop dance",
+    "example": "저는 케이 팝 댄스를 좋아해요.",
+    "interpretation": "I like K-pop dance."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "악기",
+    "meaning": "instrument",
+    "example": "이 악기 이름이 뭐예요?",
+    "interpretation": "What is the name of this instrument?"
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "그림",
+    "meaning": "painting",
+    "example": "지난주부터 그림 공부를 시작했어요.",
+    "interpretation": "I started studying painting last week."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "사진",
+    "meaning": "picture",
+    "example": "우리 가족사진이에요.",
+    "interpretation": "This is a picture of my family."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "요리",
+    "meaning": "food",
+    "example": "오늘 점심에 한국 요리를 먹을까요?",
+    "interpretation": "Shall we have Korean dishes for lunch today?"
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "추다",
+    "meaning": "dance",
+    "example": "저는 케이 팝 댄스를 춰요.",
+    "interpretation": "I can dance to K-pop."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "연주하다",
+    "meaning": "play (an instrument)",
+    "example": "피아노를 연주해요.",
+    "interpretation": "I play the piano."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "그리다",
+    "meaning": "draw",
+    "example": "그림을 그려요.",
+    "interpretation": "I draw a painting."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "찍다",
+    "meaning": "take a picture",
+    "example": "사진을 찍어요.",
+    "interpretation": "I take a picture."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "만들다",
+    "meaning": "make",
+    "example": "한국 음식을 만들어요.",
+    "interpretation": "I make Korean food."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "vocab": "배우다",
+    "meaning": "learn",
+    "example": "저는 학교에서 외국어를 배워요.",
+    "interpretation": "I learn a foreign language at school."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "expressions": "취미가 뭐예요?",
+    "meaning": "What are your hobbies?",
+    "example": "취미가 뭐예요?",
+    "interpretation": "What are your hobbies?"
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "expressions": "취미는 (명사)이다",
+    "meaning": "My hobby is (noun).",
+    "example": "제 취미는 여행이에요.",
+    "interpretation": "My hobby is traveling."
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "grammar": "-을 수 있다",
+    "meaning": "It is attached after a verb to show one's ability of doing the action.",
+    "forms": [
+      {
+        "form": "Verb + (받침O)+ -을 수 있다",
+        "example": "책을 읽을 수 있어요.",
+        "interpretation": "I can read a book."
+      },
+      {
+        "form": "Verb + (받침X) + -ㄹ 수 있다",
+        "example": "저는 집에 갈 수 있어요",
+        "interpretation": "I can go home."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "grammar": "-고 있다",
+    "meaning": "It is attached after a verb to indicate that the action is continuing.",
+    "forms": [
+      {
+        "form": "Verb + -고 있다",
+        "example": "저는 지금 영화를 보고 있어요.",
+        "interpretation": "I'm watching a movie now."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "sentence": "시간이 있을 때, 여러분은 무엇을 해요?",
+    "meaning": "What do you do when you have time?"
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "sentence": "여러분은 무엇을 좋아해요?",
+    "meaning": "What do you like?"
+  },
+  {
+    "level": 1,
+    "unit": 13,
+    "sentence": "저는 요즘 주말에 아주 바쁩니다. 주중에는 회사 일이 많아서 취미 생활을 할 수 없습니다. 그래서 주말에 취미 생활을 합니다. 토요일에는 한국 요리를 만듭니다. 세종학당 사이트에서 요리법을 보고 친구들과 같이 만듭니다. 음식 맛은 다 다르지만 모두 맛있습니다. 일요일에는 케이 팝 노래를 배우고 있습니다. 한국어도 공부할 수 있습니다. 처음보다 한국어도 많이 늘었습니다. 그래서 주말에 바쁘지만 즐겁습니다.",
+    "meaning": "My weekends are very busy these days. I have too much work on weekdays for hobbies, so I spend time on them on weekends. On Saturdays I cook Korean dishes with my friends using recipes from the King Sejong Institute website. The dishes all taste different, but they're all delicious. On Sundays I'm learning K-pop songs. That lets me study Korean, too, and my Korean has improved a lot since I started. My weekends are busy, but it's enjoyable."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "여행",
+    "meaning": "trip",
+    "example": "주말에 부산에 여행을 갈 거예요.",
+    "interpretation": "I'm going on a trip to Busan this weekend."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "산",
+    "meaning": "mountain",
+    "example": "주말에 산에 올라갔어요.",
+    "interpretation": "I climbed up a mountain on the weekend."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "바다",
+    "meaning": "sea",
+    "example": "바다에서 수영을 했어요.",
+    "interpretation": "I swam in the sea."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "서울",
+    "meaning": "Seoul",
+    "example": "경복궁은 서울에 있어요.",
+    "interpretation": "Gyeongbokgung Palace is in Seoul."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "부산",
+    "meaning": "Busan",
+    "example": "부산은 바다가 유명해요.",
+    "interpretation": "Busan is famous for its seaside."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "인천",
+    "meaning": "Incheon",
+    "example": "인천에서 공항버스를 타고 서울에 왔어요.",
+    "interpretation": "I came from Incheon to Seoul by airport bus."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "제주도",
+    "meaning": "Jeju Island",
+    "example": "제주도에서 귤을 많이 먹었어요.",
+    "interpretation": "I ate a lot of tangerines in Jeju Island."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "외국",
+    "meaning": "foreign country",
+    "example": "저는 스무 살에 처음 외국에 갔어요.",
+    "interpretation": "I went to an foreign country for the first time when I was twenty."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "여권",
+    "meaning": "passport",
+    "example": "여권을 잃어버려서 비행기를 못 탔어요.",
+    "interpretation": "I lost my passport, so I couldn't get on the plane."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "여행사",
+    "meaning": "travel agency",
+    "example": "여행사에 전화해서 비행기 표를 예매했어요.",
+    "interpretation": "I called the travel agency and booked a flight ticket."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "호텔",
+    "meaning": "hotel",
+    "example": "명동 근처에 호텔이 많아요.",
+    "interpretation": "There are many hotels near Myeong-dong."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "vocab": "신혼여행",
+    "meaning": "honey moon",
+    "example": "친구가 결혼식이 끝나고 신혼여행을 갔어요.",
+    "interpretation": "My friend went on his/her honeymoon after the wedding."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "expressions": "(숙소)를 예약하다",
+    "meaning": "make a reservation",
+    "example": "숙소를 예약했어요.",
+    "interpretation": "I made a reservation for accomodation."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "expressions": "(비행기 표)를 예매하다",
+    "meaning": "book (a plane ticket)e",
+    "example": "비행기 표를 예매할 거예요.",
+    "interpretation": "I'm going to book a plane ticket."
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "grammar": "-기 전에",
+    "meaning": "It indicates that the action that comes after is prior to the action before it.",
+    "forms": [
+      {
+        "form": "Verb + -기 전에",
+        "example": "자기 전에 무엇을 해요?",
+        "interpretation": "What do you do before going to bed?"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "grammar": "-으려고",
+    "meaning": "It indicates one's purpose or desire to do an action.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -으려고",
+        "example": "점심에 먹으려고 빵을 샀어요.",
+        "interpretation": "I bought bread to eat for lunch."
+      },
+      {
+        "form": "Verb + (받침X) + -려고",
+        "example": "여행을 가려고 표를 샀어요.",
+        "interpretation": "I bought a ticket to go on a trip."
+      },
+      {
+        "form": "Verb + (ㄹ받침) + -려고",
+        "example": "여행을 가려고 표를 샀어요.",
+        "interpretation": "I bought a ticket to go on a trip."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "sentence": "여러분은 한국의 어디에 가고 싶어요?",
+    "meaning": "Where do you want to go?"
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "sentence": "한국에서 무엇을 하고 싶어요?",
+    "meaning": "What do you want to do in Korea?"
+  },
+  {
+    "level": 1,
+    "unit": 14,
+    "sentence": "저는 지난 주말에 한옥 마을을 구경하려고 전주에 갔습니다. 한옥 마을에서 한복을 입고 사진을 많이 찍었습니다. 그리고 비빔밥도 먹었습니다. 비빔밥이 정말 맛있었습니다. 전주를 떠나기 전에 친구들 선물을 샀습니다. 정말 즐거웠습니다. 다음에 또 가고 싶습니다.",
+    "meaning": "Last weekend I went to Jeonju to visit the hanok village. I wore hanbok there and took lots of pictures. I also had bibimbap. It was very delicious. Before leaving Jeonju, I bought gifts for my friends. I had a great time and would like to go back."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "머리",
+    "meaning": "head",
+    "example": "머리가 아파요.",
+    "interpretation": "I have a headache."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "목",
+    "meaning": "throat",
+    "example": "목이 아파요.",
+    "interpretation": "I have a sore throat."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "배",
+    "meaning": "stomach",
+    "example": "배가 아파요.",
+    "interpretation": "I have a stomachache."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "팔",
+    "meaning": "arm",
+    "example": "팔이 아파요.",
+    "interpretation": "My arms hurts."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "손",
+    "meaning": "hand",
+    "example": "손이 아파요.",
+    "interpretation": "My hands hurt."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "다리",
+    "meaning": "leg",
+    "example": "다리가 아파요.",
+    "interpretation": "My legs hurt."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "발",
+    "meaning": "feet",
+    "example": "발이 아파요.",
+    "interpretation": "My feet hurt."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "병원",
+    "meaning": "hospital",
+    "example": "아파요. 병원에 가요.",
+    "interpretation": "It hurts. I'm going to see a doctor."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "약국",
+    "meaning": "pharmacy",
+    "example": "약국에서 약을 사요.",
+    "interpretation": "I buy medicine at the pharmacy."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "약",
+    "meaning": "medicine",
+    "example": "배가 아파서 약을 먹었어요.",
+    "interpretation": "I took medicine because I had a stomachache."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "아프다",
+    "meaning": "sick",
+    "example": "어제 몸이 아파서 수업에 못 갔어요.",
+    "interpretation": "I couldn't go to the class yesterday because I was sick."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "피곤하다",
+    "meaning": "tired",
+    "example": "너무 피곤해서 집에 가서 자고 싶어요.",
+    "interpretation": "I'm so tired that I want to go home and sleep."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "스트레스를 받다",
+    "meaning": "get stressed",
+    "example": "언제 스트레스를 받아요?",
+    "interpretation": "When do you feel stressed?"
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "스트레스를 풀다",
+    "meaning": "relieve stress",
+    "example": "어떻게 스트레스를 풀어요?",
+    "interpretation": "How do you relieve stress?"
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "vocab": "감기에 걸리다",
+    "meaning": "catch a cold",
+    "example": "감기에 걸려서 병원에 갔어요.",
+    "interpretation": "I caught a cold, so I went to see a doctor."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "expressions": "어디가 아프세요?",
+    "meaning": "Where does it hurt?",
+    "example": "어디가 아프세요?",
+    "interpretation": "Where does it sick?"
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "expressions": "푹 쉬다",
+    "meaning": "get p some good rest",
+    "example": "약을 먹고 푹 쉬세요.",
+    "interpretation": "Take the medicine and get some good rest."
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "grammar": "-은 후에",
+    "meaning": "It is attached after a verb to indicate that the action after it chronologically follows the action before it.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -은 후에",
+        "example": "집에 가서 약을 먹은 후에 푹 쉬세요.",
+        "interpretation": "Go home, take your medicine, and then get plenty of rest."
+      },
+      {
+        "form": "Verb + (받침X) + -ㄴ 후에",
+        "example": "배운 후에 시험을 봐요.",
+        "interpretation": "We will take a test after studying."
+      },
+      {
+        "form": "Verb + (ㄹ받침) + -ㄴ 후에 (drop ㄹ)",
+        "example": "케이크를 만든 후에 선물해요.",
+        "interpretation": "I will give a present after I make this cake."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "grammar": "-으세요",
+    "meaning": "Makes a polite request or gives an instruction.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -으세요",
+        "example": "약을 먹으세요.",
+        "interpretation": "Please take your medicine."
+      },
+      {
+        "form": "Verb + (받침X) + -세요",
+        "example": "푹 쉬세요.",
+        "interpretation": "Please get plenty of rest."
+      },
+      {
+        "form": "Verb + (ㄹ받침) + -세요 (drop ㄹ)",
+        "example": "케이크를 만드세요.",
+        "interpretation": "Make a cake."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "sentence": "여러분은 언제 아팠어요? 어디가 아팠어요?",
+    "meaning": "When did you get sick? Where did it hurt?"
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "sentence": "그래서 어떻게 했어요?",
+    "meaning": "So what did you do?"
+  },
+  {
+    "level": 1,
+    "unit": 15,
+    "sentence": "여러분은 밤에 잠이 잘 옵니까? 자주 깨지 않습니까? 저는 스트레스를 많이 받아서 잠을 잘 못 잤습니다. 그래서 너무 피곤했습니다. 그렇지만 지금은 잘 잡니다. 여러분 잠을 푹 자고 싶습니까? 스트레스를 바로 푸세요. 그리고 자기 전에 커피를 마시지 마세요. 자기 3시간 전에 식사하고 목욕한 후에 주무세요. 잠을 잘 수가 있을 겁니다. 여러분에게도 이 방법이 도움이 되기를 바랍니다.",
+    "meaning": "Do you fall asleep easily at night? Do you often wake up? I used to be so stressed that I couldn't sleep well, and I was exhausted. Now I sleep well. Would you like to get a good night's sleep? Deal with stress right away and avoid coffee before bed. Eat three hours before bedtime and take a bath before you go to sleep. You should be able to sleep. I hope these ways helps you too."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "버스",
+    "meaning": "bus",
+    "example": "버스를 타고 학교에 가요.",
+    "interpretation": "I go to school by bus."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "지하철",
+    "meaning": "subway",
+    "example": "지하철을 타고 서울역에 갔어요.",
+    "interpretation": "I went to Seoul Station by subway."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "기차",
+    "meaning": "train",
+    "example": "기차를 타고 부산에 가요.",
+    "interpretation": "I go to Busan by train."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "비행기",
+    "meaning": "airplane",
+    "example": "비행기를 타고 제주도에 가요.",
+    "interpretation": "I go to Jeju Island by plane."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "배",
+    "meaning": "ship",
+    "example": "한강에서 배를 탈 수 있어요.",
+    "interpretation": "You can take a ship on Han River."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "역",
+    "meaning": "station",
+    "example": "역에서 기차표를 샀어요.",
+    "interpretation": "I bought a train ticket at the station."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "정류장",
+    "meaning": "bus stop",
+    "example": "학교 앞 버스 정류장에서 버스를 타세요.",
+    "interpretation": "Take the bus at the bus stop in front of the school."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "터미널",
+    "meaning": "terminal",
+    "example": "터미널에서 버스를 타요.",
+    "interpretation": "I take a bus at the terminal."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "타다",
+    "meaning": "ride",
+    "example": "공원에서 자전거를 타요.",
+    "interpretation": "I ride my bike in the park."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "걸어가다",
+    "meaning": "walk",
+    "example": "학교에 걸어가요.",
+    "interpretation": "I walk to school."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "갈아타다",
+    "meaning": "transfer",
+    "example": "시청역에서 한 번 갈아타요.",
+    "interpretation": "Let's transfer at City Hall station."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "거리",
+    "meaning": "distance",
+    "example": "집에서 학교까지 거리가 얼마나 돼요?",
+    "interpretation": "What's the distance between your home and the school?"
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "멀다",
+    "meaning": "far",
+    "example": "회사가 집에서 멀어요.",
+    "interpretation": "My workplace is far from my home."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "가깝다",
+    "meaning": "close",
+    "example": "학교가 집에서 가까워요.",
+    "interpretation": "The school is close to my home."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "vocab": "얼마나",
+    "meaning": "how long",
+    "example": "서울역에서 공항까지 얼마나 걸려요?",
+    "interpretation": "How long does it take from Seoul Station to the airport?"
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "expressions": "길이 막히다",
+    "meaning": "a lot of traffic",
+    "example": "퇴근길은 길이 많이 막혀요.",
+    "interpretation": "There's a lot of traffic on my way home from work."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "expressions": "(시간)이 걸리다",
+    "meaning": "take (time)",
+    "example": "집에서 회사까지 한 시간(이) 걸려요.",
+    "interpretation": "It takes an hour to get from home to work."
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "grammar": "-에서 / -까지",
+    "meaning": "It indicates the start of a range. / It indicates the end of a range",
+    "forms": [
+      {
+        "form": "Noun + 에서 … Noun + 까지",
+        "example": "집에서 학교까지 시간이 얼마나 걸려요?",
+        "interpretation": "How long does it take to get from home to school?"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "grammar": "-으십시오",
+    "meaning": "It shows formality while ordering/suggesting something to the listeners.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -으십시오",
+        "example": "여기에 앉으십시오.",
+        "interpretation": "Please sit here."
+      },
+      {
+        "form": "Verb + (받침X) + -십시오",
+        "example": "지하철을 타십시오.",
+        "interpretation": "Please take the subway."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "sentence": "여러분은 무엇을 자주 타요?",
+    "meaning": "What do you usually ride?"
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "sentence": "여러분은 학교에 어떻게 가요? 회사에 어떻게 가요?",
+    "meaning": "How do you get to school? How do you get to work?"
+  },
+  {
+    "level": 1,
+    "unit": 16,
+    "sentence": "지난 주말에 부산에 다녀왔습니다. 서울역에서 기차를 탔습니다. 부산역까지 세 시간이 걸렸습니다. 부산역에서 해운대까지 버스를 타고 갔습니다. 해운대 바다가 정말 예뻤습니다. 해운대에서 저녁을 먹고 서울에 돌아가려고 부산역에 갔습니다. 해운대에서 부산역까지는 지하철을 탔습니다. 서면역에서 한 번 갈아탔습니다. 그리고 서울에 무사히 돌아왔습니다.",
+    "meaning": "Last weekend I visited Busan. I took a train from Seoul Station. It took three hours to reach Busan Station. From there I took a bus to Haeundae. The sea was beautiful. After dinner in Haeundae I headed to Busan Station to return to Seoul. I took the subway to the station, transferring once at Seomyeon. I went back to Seoul safely."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "집들이",
+    "meaning": "housewarming (party)",
+    "example": "이사를 해서 집들이를 할 거예요.",
+    "interpretation": "I moved to a new house, so I'll throw a party at my new place."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "초대장",
+    "meaning": "invitation",
+    "example": "친구를 초대하려고 초대장을 만들어요.",
+    "interpretation": "I'm making invitations to invite my friends over."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "휴지",
+    "meaning": "tissue",
+    "example": "휴지는 쓰레기통에 버리세요.",
+    "interpretation": "Throw your used tissue into the trash can."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "세제",
+    "meaning": "detergent",
+    "example": "세탁기에 세제를 조금 넣은 후에 빨래하세요.",
+    "interpretation": "Put some detergent in the washing machine before doing the laundry."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "이사하다",
+    "meaning": "move",
+    "example": "새집으로 이사해서 기분이 좋아요.",
+    "interpretation": "I feel great since I moved to a new house."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "도와주다",
+    "meaning": "help",
+    "example": "저를 좀 도와줄 수 있어요?",
+    "interpretation": "Can you help me?"
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "초대하다",
+    "meaning": "invite",
+    "example": "생일 파티에 누구를 초대하고 싶어요?",
+    "interpretation": "Who do you to invite to your birthday party?"
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "vocab": "준비하다",
+    "meaning": "prepare",
+    "example": "한국 음식을 준비할 거예요.",
+    "interpretation": "I'll prepare Korean food."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "expressions": "저 좀 도와줄 수 있어요?",
+    "meaning": "Can you help me?",
+    "example": "저 좀 도와줄 수 있어요?",
+    "interpretation": "Could you help me?"
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "expressions": "제가 도와 드릴게요.",
+    "meaning": "Let me help you.",
+    "example": "제가 도와 드릴게요.",
+    "interpretation": "Let me help you."
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "grammar": "-어야 되다",
+    "meaning": "It shows obligation or necessity of an action or a situation.",
+    "forms": [
+      {
+        "form": "Verb + (ㅏ,ㅗ X) -어야 되다.",
+        "example": "음식을 먹어야 해요.",
+        "interpretation": "I have to eat dishes."
+      },
+      {
+        "form": "Verb + (ㅏ,ㅗ ㅒ) -ㅏ야 되다.",
+        "example": "아침에 일어나야 해요.",
+        "interpretation": "I have to wake up in the morning."
+      },
+      {
+        "form": "하다 → 해야 되다.",
+        "example": "설거지를 해야 해요.",
+        "interpretation": "I have to wash the dishes."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "grammar": "-고요",
+    "meaning": "It is used for continuing or adding to what the speaker or the other has said.",
+    "forms": [
+      {
+        "form": "Verb + -고요",
+        "example": "먹고 집을 구경해요.",
+        "interpretation": "We have a meal and look around the house."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "sentence": "여러분 고향에서는 집들이를 해요?",
+    "meaning": "Do you have housewarming party in your hometown?"
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "sentence": "집들이에 무엇을 준비해요?",
+    "meaning": "What do you prepare for a housewarming party?"
+  },
+  {
+    "level": 1,
+    "unit": 17,
+    "sentence": "지연 씨에게\n지연 씨, 오랜만이에요. 잘 지냈어요? 저는 잘 지내고 있어요. 뭐 좀 물어보고 싶어서 메일 보내요. 제가 이사를 해서 다음 주에 집들이를 하려고 해요. 집들이에서 뭘 해야 해요? 집들이에 어떤 음식을 준비해야 돼요? 한국에서 집들이가 처음이라서 걱정이 많아요. 메일 주세요. 메시지도 되고요. 그럼 부탁해요. 안녕히 계세요.\n샤오위가",
+    "meaning": "Dear Jiyeon, it's been a while. How have you been? I'm doing well. I'm writing you an e-mail to ask you something. I've moved and I'm planning a housewarming party next week. What should I do at the party? What food should I prepare? I'm worried because this is my first housewarming party in Korea. Please email me, or send me a message. I'd appreciate your help. Take care, Xiaowei."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "텔레비전",
+    "meaning": "television",
+    "example": "평일에는 바빠서 텔레비전을 못 봅니다.",
+    "interpretation": "I'm too busy to watch television on weekdays."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "프로그램",
+    "meaning": "TV program",
+    "example": "저는 이 여행 프로그램을 좋아해서 매일 봐요.",
+    "interpretation": "I like this travel show and watch it every day."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "낮잠",
+    "meaning": "nap",
+    "example": "점심을 먹고 낮잠을 잤어요.",
+    "interpretation": "I took a nap after lunch."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "미용실",
+    "meaning": "hair salon",
+    "example": "미용실에서 머리를 잘랐어요.",
+    "interpretation": "I got my hair cut at a salon."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "산책",
+    "meaning": "walk",
+    "example": "한강 공원에서 산책을 해요.",
+    "interpretation": "I take a walk in Hangang Park."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "외국어",
+    "meaning": "foreign language",
+    "example": "회사에 출근하기 전에 외국어 학원에서 영어를 공부해요.",
+    "interpretation": "Before work, I study English at a language school."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "공연",
+    "meaning": "performance",
+    "example": "예술회관에서 여러 가지 공연을 해요.",
+    "interpretation": "There are various performances at the arts center."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "연극",
+    "meaning": "play",
+    "example": "이번 연극은 배우들의 연기가 매우 좋았어요.",
+    "interpretation": "The acting in this play was very good."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "콘서트",
+    "meaning": "concert",
+    "example": "저 가수의 콘서트는 여러 번 봤어요.",
+    "interpretation": "I've seen that singer in concert several times."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "표",
+    "meaning": "ticket",
+    "example": "저 영화는 인기가 많아서 표가 없습니다.",
+    "interpretation": "That movie is so popular that there are no tickets left."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "극장/영화관",
+    "meaning": "theater/movie theater",
+    "example": "극장/영화관에서 영화를 봐요.",
+    "interpretation": "I watch movies at the theater."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "미술관",
+    "meaning": "art gallery",
+    "example": "미술관에 그림이 많아요.",
+    "interpretation": "There are many paintings in the gallery."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "vocab": "박물관",
+    "meaning": "museum",
+    "example": "박물관에서 한국의 옛날 집과 옷을 봤어요.",
+    "interpretation": "I saw traditional Korean houses and clothes at the museum."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "expressions": "연기가 좋다",
+    "meaning": "for the acting to be good",
+    "example": "영화에서 배우들의 연기가 좋았어요.",
+    "interpretation": "The actors gave good performances in the movie."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "expressions": "인기가 많다",
+    "meaning": "to be popular",
+    "example": "이 옷이 제일 인기가 많아요.",
+    "interpretation": "This is the most popular item of clothing."
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "grammar": "으로",
+    "meaning": "It indicates that the noun is a mean or a tool of doing something. It indicates the direction of a movement.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) + -으로",
+        "example": "영화관으로 갑니다.",
+        "interpretation": "I'm going toward the movie theater."
+      },
+      {
+        "form": "Noun + (받침X) + -로",
+        "example": "택시로 가요.",
+        "interpretation": "I go by taxi."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "grammar": "-으니까",
+    "meaning": "It is a connection suffix that emphasizes that the foregoing context acts as the cause, basis, or premise of the following context.",
+    "forms": [
+      {
+        "form": "Verb/Adjective + (받침O) + -으니까",
+        "example": "책이 한 권 더 있으니까 이 책을 보세요.",
+        "interpretation": "I have one more book, so please use this one."
+      },
+      {
+        "form": "Verb/Adjective + (받침X) + -니까",
+        "example": "아기가 자니까 조용히 들어오세요.",
+        "interpretation": "Please come in quietly because the baby is sleeping."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "sentence": "여러분은 휴일에 무엇을 해요?",
+    "meaning": "What do you do on your days off?"
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "sentence": "여러분은 시간이 있을 때 무엇을 해요?",
+    "meaning": "What do you do in your free time?"
+  },
+  {
+    "level": 1,
+    "unit": 18,
+    "sentence": "저는 한국 노래를 좋아합니다. 그래서 동영상 애플리케이션으로 한국 가수들의 동영상을 봅니다. 평소에는 일이 바빠서 자주 보지 못합니다. 보통 자기 전에 잠깐 봅니다. 그리고 주말에 많이 봅니다.",
+    "meaning": "I like Korean songs, so I use a video app to watch videos of Korean singers. I'm usually busy with work and can't watch very often. I usually watch for a little while before bed, and I watch a lot on weekends."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "빵집",
+    "meaning": "bakery",
+    "example": "빵집에서 빵을 사고 있어요.",
+    "interpretation": "I'm buying bread at the bakery."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "은행",
+    "meaning": "bank",
+    "example": "여기에서 은행까지 얼마나 걸려요?",
+    "interpretation": "How long does it take to get from here to the bank?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "지하철역",
+    "meaning": "subway station",
+    "example": "지하철역은 어디에 있어요?",
+    "interpretation": "Where is the subway station?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "출구",
+    "meaning": "exit",
+    "example": "1번 출구가 어디예요?",
+    "interpretation": "Where is exit 1?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "횡단보도",
+    "meaning": "crosswalk",
+    "example": "횡단보도 앞에서 만납시다!",
+    "interpretation": "Let's meet in front of the crosswalk!"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "오른쪽",
+    "meaning": "right",
+    "example": "빵집은 학교 오른쪽에 있어요.",
+    "interpretation": "The bakery is to the right of the school."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "왼쪽",
+    "meaning": "left",
+    "example": "은행은 학교 왼쪽에 있어요.",
+    "interpretation": "The bank is to the left of the school."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "건너편",
+    "meaning": "opposite side",
+    "example": "횡단보도 건너편에 버스 정류장이 있어요.",
+    "interpretation": "There's a bus stop on the other side of the crosswalk."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "똑바로",
+    "meaning": "straight ahead",
+    "example": "똑바로 가세요. 그럼 학교가 있어요.",
+    "interpretation": "Go straight ahead and you'll see the school."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "근처",
+    "meaning": "vicinity; nearby",
+    "example": "학교 근처에 가게가 있어요?",
+    "interpretation": "Is there a store near the school?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "내리다",
+    "meaning": "to get off",
+    "example": "여기에서 내리세요.",
+    "interpretation": "Get off here."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "나오다",
+    "meaning": "to come out",
+    "example": "1번 출구로 나오세요.",
+    "interpretation": "Come out through exit 1."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "vocab": "건너다",
+    "meaning": "to cross",
+    "example": "길을 건넙시다.",
+    "interpretation": "Let's cross the street."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "expressions": "근처에 (장소)가 있다",
+    "meaning": "There is (a place) nearby.",
+    "example": "근처에 빵집이 있어요?",
+    "interpretation": "Is there a bakery nearby?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "expressions": "(명사)는 (위치)에 있다",
+    "meaning": "(Something) is in a particular location.",
+    "example": "빵집은 학교 오른쪽에 있어요.",
+    "interpretation": "The bakery is to the right of the school."
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "grammar": "-으러",
+    "meaning": "It is attached after a verb to show a purpose of moving to do the action.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -으러",
+        "example": "밥을 먹으러 가요.",
+        "interpretation": "I'm going to eat."
+      },
+      {
+        "form": "Verb + (받침X) + -러",
+        "example": "친구를 만나러 가요.",
+        "interpretation": "I'm going to meet a friend."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "grammar": "이랑",
+    "meaning": "It is attached after a noun to indicate that the action is done along with someone or something else.",
+    "forms": [
+      {
+        "form": "Noun + (받침O) + -이랑",
+        "example": "동생이랑 가요.",
+        "interpretation": "I'm going with my younger sibling."
+      },
+      {
+        "form": "Noun + (받침O) -랑",
+        "example": "저랑 같이 사러 가요.",
+        "interpretation": "Come buy it with me."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "sentence": "여러분은 어디에 자주 가요?",
+    "meaning": "Where do you often go?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "sentence": "거기까지 어떻게 가요?",
+    "meaning": "How do you get there?"
+  },
+  {
+    "level": 1,
+    "unit": 19,
+    "sentence": "여러분, 오늘 식사 장소는 한식당 ‘아리랑’입니다. ‘아리랑’은 지하철에서 가깝습니다. 지하철 명동역에서 내리세요. 1번 출구로 나오세요. 똑바로 오세요. 영화관이 있습니다. 영화관 앞에 횡단보도가 있어요. 길을 건너세요. 오른쪽에 ‘아리랑’이 있습니다. 식사 후에 선배들이랑 같이 노래방에 노래를 부르러 갈 거예요. 그럼 식당에서 만나요!",
+    "meaning": "Everyone, our meal today is at Arirang, a Korean restaurant near the subway. Get off at Myeongdong Station and take exit 1. Walk straight ahead. You'll see a movie theater with a crosswalk in front. Cross the street. Arirang is on your right. After the meal we'll go sing karaoke with our senior classmates. See you at the restaurant!"
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "있다",
+    "meaning": "to be; to be present",
+    "example": "동생이 거실에 있어요.",
+    "interpretation": "My younger sibling is in the living room."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "먹다, 마시다",
+    "meaning": "to eat, to drink",
+    "example": "동생이 점심을 먹고 있어요.",
+    "interpretation": "My younger sibling is eating lunch."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "자다",
+    "meaning": "to sleep",
+    "example": "아이가 잠을 자요.",
+    "interpretation": "The child is sleeping."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "말하다",
+    "meaning": "to speak",
+    "example": "동생이 말했어요.",
+    "interpretation": "My younger sibling spoke."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "집",
+    "meaning": "house; home",
+    "example": "친구 집에 갔어요.",
+    "interpretation": "I went to my friend's house."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "계시다",
+    "meaning": "to be; to be present (honorific)",
+    "example": "할아버지께서 거실에 계세요.",
+    "interpretation": "My grandfather is in the living room."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "드시다",
+    "meaning": "to eat or drink (honorific)",
+    "example": "할아버지께서 점심을 드시고 있어요.",
+    "interpretation": "My grandfather is having lunch."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "주무시다",
+    "meaning": "to sleep (honorific)",
+    "example": "할머니께서 주무시고 있어요.",
+    "interpretation": "My grandmother is sleeping."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "말씀하시다",
+    "meaning": "to speak (honorific)",
+    "example": "선생님께서 말씀하셨어요.",
+    "interpretation": "The teacher spoke."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "vocab": "댁",
+    "meaning": "home (honorific)",
+    "example": "선생님 댁에 갔어요.",
+    "interpretation": "I went to my teacher's home."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "expressions": "처음 뵙겠습니다.",
+    "meaning": "It's a pleasure to meet you.",
+    "example": "안녕하세요. 처음 뵙겠습니다.",
+    "interpretation": "Hello. It's a pleasure to meet you."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "expressions": "성함이 어떻게 되세요?",
+    "meaning": "May I ask your name?",
+    "example": "선생님 성함이 어떻게 되세요?",
+    "interpretation": "What is your teacher's name?"
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "expressions": "무슨 일을 하세요?",
+    "meaning": "What do you do for work?",
+    "example": "아버지께서 무슨 일을 하세요? / 고등학교 선생님이세요. 수학을 가르치세요.",
+    "interpretation": "What does your father do? / He's a high school teacher. He teaches math."
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "grammar": "께서",
+    "meaning": "It shows respect to the subject of an action. It is Honorific of '이/가.'",
+    "forms": [
+      {
+        "form": "Noun + 께서",
+        "example": "사장님께서 지금 어디에 계세요?",
+        "interpretation": "Where is the company president now?"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "grammar": "-으시-",
+    "meaning": "It shows respect to the subjectof an action or a state.",
+    "forms": [
+      {
+        "form": "Verb + (받침O) + -으시-",
+        "example": "선생님께서 책을 읽으세요.",
+        "interpretation": "The teacher is reading a book."
+      },
+      {
+        "form": "Verb + (받침X) + -시-",
+        "example": "어머니께서 꽃을 좋아하세요.",
+        "interpretation": "My mother likes flowers."
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "sentence": "여러분은 한국 사람의 집에 갔어요?",
+    "meaning": "Have you been to a Korean person's home?"
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "sentence": "여러분은 한국 사람의 집에서 뭐 했어요? 어땠어요?",
+    "meaning": "What did you do there? What was it like?"
+  },
+  {
+    "level": 1,
+    "unit": 20,
+    "sentence": "한국 친구 집에 갔습니다. 집에 친구의 어머니와 아버지께서 계셨고 남동생도 있었습니다. 저는 선물로 꽃다발과 케이크를 사 갔습니다. 친구의 부모님께서는 제 선물을 받고 기뻐하셨습니다. 친구의 가족들과 식사도 했습니다. 친구의 어머니께서는 요리를 정말 잘하십니다. 음식이 모두 맛있었습니다. 정말 감사했습니다.",
+    "meaning": "I visited a Korean friend's home. My friend's mother, father, and younger brother were there. I brought a bouquet and a cake as gifts. My friend's parents were delighted with the gifts. I also had a meal with the family. My friend's mother is a wonderful cook. Everything was delicious, and I was very grateful."
+  }
+]

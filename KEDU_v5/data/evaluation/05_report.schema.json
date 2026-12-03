@@ -1,0 +1,347 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "session_id",
+    "learner_id",
+    "level",
+    "rubric_source",
+    "feedback",
+    "units",
+    "objectives",
+    "task",
+    "answer",
+    "metrics",
+    "criteria",
+    "errors",
+    "error_frequency",
+    "formative",
+    "comparability_verified"
+  ],
+  "properties": {
+    "session_id": {
+      "type": "string"
+    },
+    "learner_id": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "rubric_source": {
+      "type": "string"
+    },
+    "feedback": {
+      "type": "string"
+    },
+    "units": {
+      "type": "array"
+    },
+    "objectives": {
+      "type": "array"
+    },
+    "task": {
+      "type": "object"
+    },
+    "answer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "criteria",
+        "domains",
+        "total"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "object",
+          "required": [
+            "vocabulary",
+            "grammar",
+            "content",
+            "organization",
+            "mechanics"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "vocabulary": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "grammar": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "content": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "organization": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "mechanics": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            }
+          }
+        },
+        "domains": {
+          "type": "object",
+          "required": [
+            "vocabulary",
+            "grammar",
+            "writing"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "vocabulary": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "grammar": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            "writing": {
+              "type": "object",
+              "required": [
+                "earned",
+                "max",
+                "normalized"
+              ],
+              "properties": {
+                "earned": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "normalized": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            }
+          }
+        },
+        "total": {
+          "type": "object",
+          "required": [
+            "earned",
+            "max",
+            "normalized"
+          ],
+          "properties": {
+            "earned": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "normalized": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        }
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "errors": {
+      "type": "array"
+    },
+    "error_frequency": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "formative": {
+      "type": "array"
+    },
+    "comparability_verified": {
+      "const": false
+    },
+    "writing_proficiency": {
+      "type": "object",
+      "required": [
+        "source",
+        "status",
+        "notice"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending_teacher_review",
+            "not_assessable",
+            "review_required"
+          ]
+        },
+        "provisional_grade": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "final_grade": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  }
+}

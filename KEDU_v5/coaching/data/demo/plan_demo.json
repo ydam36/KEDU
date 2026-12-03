@@ -1,0 +1,578 @@
+{
+  "task_id": "PLAN_MIN5_V2",
+  "is_synthetic": true,
+  "sources": [
+    {
+      "id": "concept_3A_0054",
+      "kind": "textbook",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "url": null,
+      "locator": "3단원 · 규칙적 · 교재 쪽수 미제공",
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "사용자가 제공한 개념 DB의 내용입니다. 인쇄 교재 원문과 쪽수는 대조하지 않았습니다. 연결된 예문과 AI의 설명은 구분해서 확인하세요.",
+      "excerpt": "Vocabulary: 규칙적\nMeaning: regular\nExample: 앞으로는 좀 더 규칙적으로 생활을 하려고 합니다.\nTranslation: From now on I plan to follow a more regular routine."
+    },
+    {
+      "id": "concept_3A_0055",
+      "kind": "textbook",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "url": null,
+      "locator": "3단원 · 미루다 · 교재 쪽수 미제공",
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "사용자가 제공한 개념 DB의 내용입니다. 인쇄 교재 원문과 쪽수는 대조하지 않았습니다. 연결된 예문과 AI의 설명은 구분해서 확인하세요.",
+      "excerpt": "Vocabulary: 미루다\nMeaning: to put off\nExample: 일을 나중으로 미루는 버릇은 고치는 것이 좋습니다.\nTranslation: It's a good idea to break the habit of putting things off."
+    },
+    {
+      "id": "concept_3A_0056",
+      "kind": "textbook",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "url": null,
+      "locator": "3단원 · 세우다 · 교재 쪽수 미제공",
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "사용자가 제공한 개념 DB의 내용입니다. 인쇄 교재 원문과 쪽수는 대조하지 않았습니다. 연결된 예문과 AI의 설명은 구분해서 확인하세요.",
+      "excerpt": "Vocabulary: 세우다\nMeaning: to make a plan\nExample: 후안 씨는 자신이 세운 계획을 잘 지켜요.\nTranslation: Juan is good at sticking to the plans he makes."
+    },
+    {
+      "id": "concept_3A_0057",
+      "kind": "textbook",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "url": null,
+      "locator": "3단원 · 예정 · 교재 쪽수 미제공",
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "사용자가 제공한 개념 DB의 내용입니다. 인쇄 교재 원문과 쪽수는 대조하지 않았습니다. 연결된 예문과 AI의 설명은 구분해서 확인하세요.",
+      "excerpt": "Vocabulary: 예정\nMeaning: plan; schedule\nExample: 다음 달에 휴가를 떠날 예정이에요.\nTranslation: I'm planning to go on vacation next month."
+    },
+    {
+      "id": "concept_3A_0058",
+      "kind": "textbook",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "url": null,
+      "locator": "3단원 · 짜다 · 교재 쪽수 미제공",
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "사용자가 제공한 개념 DB의 내용입니다. 인쇄 교재 원문과 쪽수는 대조하지 않았습니다. 연결된 예문과 AI의 설명은 구분해서 확인하세요.",
+      "excerpt": "Vocabulary: 짜다\nMeaning: to draw up a plan\nExample: 휴가 계획은 다 짰어요?\nTranslation: Have you finished planning your vacation?"
+    },
+    {
+      "id": "demo.language-notes",
+      "kind": "demo",
+      "title": "K-EDU 시연용 설명과 예문",
+      "url": null,
+      "locator": null,
+      "content_verified": false,
+      "teacher_reviewed": false,
+      "verification_note": "가상의 학습자 글과 수작업으로 구성한 피드백입니다. 실제 모델 실행이나 교사 채점 결과가 아닙니다.",
+      "excerpt": ""
+    }
+  ],
+  "initial": {
+    "text": "저는 한국 드라마를 좋아해서 한국어를 배우기 시작했어요. 하지만 피곤하면 공부를 자주 미뤘어요. 그래서 앞으로 규칙적인 생활을 하려고 새로운 계획을 세웠어요.\n\n매일 저녁에 한국어 단어를 열 개씩 외울거예요. 월요일과 수요일에는 도서관에 한국어 책을 읽을 거예요. 토요일에는 한국 친구를 만나서 한국어로 이야기할 예정이예요. 친구와 같이 공부 시간표도 짰어요.\n\n다음 달에는 한국어 시험을 볼 거예요. 시험을 잘 보고 싶어서 숙제를 미루지 않을 거예요. 공부가 어려워도 매일 조금씩 연습하고 싶어요.",
+    "analysis": {
+      "summary_lines": [
+        "목표 어휘 5개를 모두 문맥에 맞게 사용했어요.",
+        "계획의 이유·실천 방법·일정을 구체적으로 설명했어요.",
+        "조사와 표기에서 세 곳을 확인하고 다시 써 보세요."
+      ],
+      "checks": [
+        {
+          "goal_id": "vocab.regular",
+          "result": "O",
+          "evidence": [
+            "규칙적인 생활"
+          ],
+          "feedback": "생활 습관을 일정하게 유지하려는 뜻으로 사용했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.postpone",
+          "result": "O",
+          "evidence": [
+            "공부를 자주 미뤘어요."
+          ],
+          "feedback": "공부를 나중으로 늦췄다는 뜻을 전달했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.plan",
+          "result": "O",
+          "evidence": [
+            "새로운 계획을 세웠어요."
+          ],
+          "feedback": "앞으로 할 일을 계획했다는 뜻을 전달했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.scheduled",
+          "result": "O",
+          "evidence": [
+            "한국어로 이야기할 예정이예요."
+          ],
+          "feedback": "앞으로 하려는 일을 나타냈어요. ‘예정이예요’의 표기는 문법·표기에서 확인해요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.timetable",
+          "result": "O",
+          "evidence": [
+            "공부 시간표도 짰어요."
+          ],
+          "feedback": "공부 시간을 정했다는 뜻으로 사용했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "grammar.particle",
+          "result": "X",
+          "evidence": [
+            "도서관에 한국어 책을 읽을 거예요."
+          ],
+          "feedback": "책을 읽는 장소를 나타내는 조사를 확인해 보세요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "grammar.spelling",
+          "result": "X",
+          "evidence": [
+            "외울거예요"
+          ],
+          "feedback": "띄어쓰기와 명사 뒤에 붙는 어미를 확인해 보세요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.reason",
+          "result": "O",
+          "evidence": [
+            "시험을 잘 보고 싶어서"
+          ],
+          "feedback": "시험을 잘 보고 싶다는 이유를 설명했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.method",
+          "result": "O",
+          "evidence": [
+            "한국어 단어를 열 개씩"
+          ],
+          "feedback": "단어를 열 개씩 외우는 구체적인 방법이 있어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.schedule",
+          "result": "O",
+          "evidence": [
+            "다음 달에는 한국어 시험을 볼 거예요."
+          ],
+          "feedback": "다음 달 시험 일정을 설명했어요.",
+          "source_ids": []
+        }
+      ],
+      "corrections": [
+        {
+          "id": "demo.place",
+          "domain": "grammar",
+          "error_code": "PARTICLE",
+          "original": "도서관에 한국어 책을 읽을 거예요.",
+          "hint": "책을 읽는 장소에는 어떤 조사를 사용할까요?",
+          "example": "도서관에서 한국어 책을 읽을 거예요.",
+          "explanation": "‘에서’는 행동이 일어나는 장소를 나타내요. ‘도서관에 가다’처럼 이동 목적지에는 ‘에’를 쓸 수 있어요.",
+          "kind": "error",
+          "source_ids": [
+            "demo.language-notes"
+          ]
+        },
+        {
+          "id": "demo.space",
+          "domain": "grammar",
+          "error_code": "SPACING",
+          "original": "외울거예요",
+          "hint": "‘거’는 앞말과 띄어 써요.",
+          "example": "외울 거예요",
+          "explanation": "‘거’는 의존 명사이므로 앞의 ‘외울’과 띄어 써요.",
+          "kind": "error",
+          "source_ids": [
+            "demo.language-notes"
+          ]
+        },
+        {
+          "id": "demo.copula",
+          "domain": "grammar",
+          "error_code": "SPELLING",
+          "original": "예정이예요",
+          "hint": "받침이 있는 ‘예정’ 뒤에는 ‘이에요’를 붙여요.",
+          "example": "예정이에요",
+          "explanation": "‘예정’에 ‘이에요’를 붙여 ‘예정이에요’로 써요.",
+          "kind": "error",
+          "source_ids": [
+            "demo.language-notes"
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "term": "규칙적",
+          "meaning": "일정한 방식이나 간격을 유지하는 것",
+          "my_expression": "규칙적인 생활",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "규칙적인 생활 — a regular routine",
+            "규칙적으로 — regularly"
+          ],
+          "examples": [
+            {
+              "sentence": "매일 규칙적으로 운동해요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I exercise regularly every day."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0054",
+            "demo.language-notes"
+          ],
+          "gloss_en": "regular",
+          "meaning_en": "Happening at set times or in a consistent pattern."
+        },
+        {
+          "term": "미루다",
+          "meaning": "해야 할 일을 나중으로 늦추다",
+          "my_expression": "공부를 자주 미뤘어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "미루다 — to put off",
+            "미뤘어요 — put off (past)",
+            "미루지 않을 거예요 — will not put off"
+          ],
+          "examples": [
+            {
+              "sentence": "숙제를 내일로 미루지 않을 거예요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I won't put off my homework until tomorrow."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0055",
+            "demo.language-notes"
+          ],
+          "gloss_en": "put off; postpone",
+          "meaning_en": "To do something later than planned."
+        },
+        {
+          "term": "세우다",
+          "meaning": "앞으로 할 일의 계획을 만들다",
+          "my_expression": "새로운 계획을 세웠어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "계획을 세우다 — to make a plan",
+            "계획을 세웠어요 — made a plan"
+          ],
+          "examples": [
+            {
+              "sentence": "다음 주 공부 계획을 세웠어요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I made a study plan for next week."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0056",
+            "demo.language-notes"
+          ],
+          "gloss_en": "make a plan",
+          "meaning_en": "To decide what you will do and how you will do it."
+        },
+        {
+          "term": "예정",
+          "meaning": "앞으로 하기로 정한 일",
+          "my_expression": "한국어로 이야기할 예정이예요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "공부할 예정이에요 — plan to study",
+            "만날 예정이에요 — plan to meet"
+          ],
+          "examples": [
+            {
+              "sentence": "주말에는 친구를 만날 예정이에요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I plan to meet a friend this weekend."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0057",
+            "demo.language-notes"
+          ],
+          "gloss_en": "plan; schedule",
+          "meaning_en": "Something that is planned to happen in the future."
+        },
+        {
+          "term": "짜다",
+          "meaning": "일정이나 순서를 정해 계획을 만들다",
+          "my_expression": "공부 시간표도 짰어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "시간표를 짜다 — to make a timetable",
+            "시간표를 짰어요 — made a timetable"
+          ],
+          "examples": [
+            {
+              "sentence": "친구와 여행 일정을 짰어요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I planned a travel itinerary with a friend."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0058",
+            "demo.language-notes"
+          ],
+          "gloss_en": "make a schedule",
+          "meaning_en": "To organize activities and decide when to do them."
+        }
+      ],
+      "strengths": [
+        "과거의 경험을 앞으로의 계획과 연결했어요."
+      ],
+      "next_actions": [
+        "수정 힌트를 읽고 조사와 표기 세 곳을 고쳐 보세요."
+      ],
+      "rubric_scores": []
+    }
+  },
+  "revision": {
+    "text": "저는 한국 드라마를 좋아해서 한국어를 배우기 시작했어요. 하지만 피곤하면 공부를 자주 미뤘어요. 그래서 앞으로 규칙적인 생활을 하려고 새로운 계획을 세웠어요.\n\n매일 저녁에 한국어 단어를 열 개씩 외울 거예요. 월요일과 수요일에는 도서관에서 한국어 책을 읽을 거예요. 토요일에는 한국 친구를 만나서 한국어로 이야기할 예정이에요. 친구와 같이 공부 시간표도 짰어요.\n\n다음 달에는 한국어 시험을 볼 거예요. 시험을 잘 보고 싶어서 숙제를 미루지 않을 거예요. 공부가 어려워도 매일 조금씩 연습하고 싶어요.",
+    "analysis": {
+      "summary_lines": [
+        "목표 어휘 5개를 유지하며 글을 다시 썼어요.",
+        "조사와 표기의 수정 대상 세 곳을 고쳤어요.",
+        "다음에는 새로운 내용의 글에서도 표현을 활용해 보세요."
+      ],
+      "checks": [
+        {
+          "goal_id": "vocab.regular",
+          "result": "O",
+          "evidence": [
+            "규칙적인 생활"
+          ],
+          "feedback": "생활 습관을 일정하게 유지하려는 뜻으로 사용했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.postpone",
+          "result": "O",
+          "evidence": [
+            "공부를 자주 미뤘어요."
+          ],
+          "feedback": "공부를 나중으로 늦췄다는 뜻을 전달했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.plan",
+          "result": "O",
+          "evidence": [
+            "새로운 계획을 세웠어요."
+          ],
+          "feedback": "앞으로 할 일을 계획했다는 뜻을 전달했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.scheduled",
+          "result": "O",
+          "evidence": [
+            "한국어로 이야기할 예정이에요."
+          ],
+          "feedback": "앞으로 하려는 일을 나타내는 표현을 알맞게 썼어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "vocab.timetable",
+          "result": "O",
+          "evidence": [
+            "공부 시간표도 짰어요."
+          ],
+          "feedback": "공부 시간을 정했다는 뜻으로 사용했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "grammar.particle",
+          "result": "O",
+          "evidence": [
+            "도서관에서 한국어 책을 읽을 거예요."
+          ],
+          "feedback": "앞서 확인한 조사·표기 표현을 수정했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "grammar.spelling",
+          "result": "O",
+          "evidence": [
+            "외울 거예요"
+          ],
+          "feedback": "앞서 확인한 조사·표기 표현을 수정했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.reason",
+          "result": "O",
+          "evidence": [
+            "시험을 잘 보고 싶어서"
+          ],
+          "feedback": "시험을 잘 보고 싶다는 이유를 설명했어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.method",
+          "result": "O",
+          "evidence": [
+            "한국어 단어를 열 개씩"
+          ],
+          "feedback": "단어를 열 개씩 외우는 구체적인 방법이 있어요.",
+          "source_ids": []
+        },
+        {
+          "goal_id": "writing.schedule",
+          "result": "O",
+          "evidence": [
+            "다음 달에는 한국어 시험을 볼 거예요."
+          ],
+          "feedback": "다음 달 시험 일정을 설명했어요.",
+          "source_ids": []
+        }
+      ],
+      "corrections": [],
+      "concepts": [
+        {
+          "term": "규칙적",
+          "meaning": "일정한 방식이나 간격을 유지하는 것",
+          "my_expression": "규칙적인 생활",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "규칙적인 생활 — a regular routine",
+            "규칙적으로 — regularly"
+          ],
+          "examples": [
+            {
+              "sentence": "매일 규칙적으로 운동해요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I exercise regularly every day."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0054",
+            "demo.language-notes"
+          ],
+          "gloss_en": "regular",
+          "meaning_en": "Happening at set times or in a consistent pattern."
+        },
+        {
+          "term": "미루다",
+          "meaning": "해야 할 일을 나중으로 늦추다",
+          "my_expression": "공부를 자주 미뤘어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "미루다 — to put off",
+            "미뤘어요 — put off (past)",
+            "미루지 않을 거예요 — will not put off"
+          ],
+          "examples": [
+            {
+              "sentence": "숙제를 내일로 미루지 않을 거예요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I won't put off my homework until tomorrow."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0055",
+            "demo.language-notes"
+          ],
+          "gloss_en": "put off; postpone",
+          "meaning_en": "To do something later than planned."
+        },
+        {
+          "term": "세우다",
+          "meaning": "앞으로 할 일의 계획을 만들다",
+          "my_expression": "새로운 계획을 세웠어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "계획을 세우다 — to make a plan",
+            "계획을 세웠어요 — made a plan"
+          ],
+          "examples": [
+            {
+              "sentence": "다음 주 공부 계획을 세웠어요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I made a study plan for next week."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0056",
+            "demo.language-notes"
+          ],
+          "gloss_en": "make a plan",
+          "meaning_en": "To decide what you will do and how you will do it."
+        },
+        {
+          "term": "예정",
+          "meaning": "앞으로 하기로 정한 일",
+          "my_expression": "한국어로 이야기할 예정이에요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "공부할 예정이에요 — plan to study",
+            "만날 예정이에요 — plan to meet"
+          ],
+          "examples": [
+            {
+              "sentence": "주말에는 친구를 만날 예정이에요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I plan to meet a friend this weekend."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0057",
+            "demo.language-notes"
+          ],
+          "gloss_en": "plan; schedule",
+          "meaning_en": "Something that is planned to happen in the future."
+        },
+        {
+          "term": "짜다",
+          "meaning": "일정이나 순서를 정해 계획을 만들다",
+          "my_expression": "공부 시간표도 짰어요.",
+          "usage": "생활 습관과 학습 계획을 설명할 때 사용해요.",
+          "forms": [
+            "시간표를 짜다 — to make a timetable",
+            "시간표를 짰어요 — made a timetable"
+          ],
+          "examples": [
+            {
+              "sentence": "친구와 여행 일정을 짰어요.",
+              "explanation": "이 화면을 위한 새 예문입니다.",
+              "translation_en": "I planned a travel itinerary with a friend."
+            }
+          ],
+          "cautions": [],
+          "source_ids": [
+            "concept_3A_0058",
+            "demo.language-notes"
+          ],
+          "gloss_en": "make a schedule",
+          "meaning_en": "To organize activities and decide when to do them."
+        }
+      ],
+      "strengths": [
+        "과거의 경험을 앞으로의 계획과 연결했어요."
+      ],
+      "next_actions": [
+        "새로운 주제로 다시 써 보며 같은 표현을 활용하세요."
+      ],
+      "rubric_scores": []
+    }
+  }
+}

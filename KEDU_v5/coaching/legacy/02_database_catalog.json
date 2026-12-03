@@ -1,0 +1,63 @@
+{
+  "catalog_version": "1.0.0",
+  "books": [
+    {
+      "book_id": "KSIF_1",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 1",
+      "uploaded_filename": "세종학당 한국어1_한국어.pdf",
+      "library_file_id": "libfile_fe04a1c41c188191bb96855874059a6d",
+      "file_sha256": "1a4f636d32a9309ba9bdb23b8c5c4a5f7f016214a54275b53ce67a24b7f649de",
+      "pdf_pages": 280,
+      "cover_level_label": "초급",
+      "curriculum_stage": "1",
+      "official_topik_equivalence": null,
+      "indexing_status": "metadata_only",
+      "verification_note": "표지 및 교재 구성 화면 확인. 전권 OCR·DB화 완료를 뜻하지 않음."
+    },
+    {
+      "book_id": "KSIF_2",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 2",
+      "uploaded_filename": "세종학당 한국어2_한국어.pdf",
+      "library_file_id": "libfile_3e98728eec408191a422abd788ccd3b6",
+      "file_sha256": "c5bbba3dd10c67e238b3579dd1bc9e26746561e1d44646ed71336bb6c3ad83b8",
+      "pdf_pages": 280,
+      "cover_level_label": "초급",
+      "curriculum_stage": "2",
+      "official_topik_equivalence": null,
+      "indexing_status": "metadata_only",
+      "verification_note": "표지 및 교재 구성 화면 확인. 전권 OCR·DB화 완료를 뜻하지 않음."
+    },
+    {
+      "book_id": "KSIF_3A",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3A",
+      "uploaded_filename": "세종학당 한국어3A_한국어(1).pdf",
+      "library_file_id": "libfile_ab71dea2d3c48191ad7a111393742da0",
+      "file_sha256": "c9dba1918e63a001fe281912a88127c3f951287dbf1600f13a1496f5cea904b4",
+      "pdf_pages": 240,
+      "cover_level_label": "중급",
+      "curriculum_stage": "3A",
+      "official_topik_equivalence": null,
+      "indexing_status": "selected_unit_demo_only",
+      "verification_note": "표지 및 교재 구성 화면 확인. 전권 OCR·DB화 완료를 뜻하지 않음."
+    },
+    {
+      "book_id": "KSIF_3B",
+      "title": "바로 배워 바로 쓰는 세종학당 한국어 3B",
+      "uploaded_filename": "세종학당 한국어3B_한국어(1).pdf",
+      "library_file_id": "libfile_259529a16fd4819186f76b7284ad94fb",
+      "file_sha256": "4a5ad15911ef698d074fc9dded29fff2cdf0249c929db310bc6b185249e6c6f3",
+      "pdf_pages": 240,
+      "cover_level_label": "중급",
+      "curriculum_stage": "3B",
+      "official_topik_equivalence": null,
+      "indexing_status": "metadata_only",
+      "verification_note": "표지 및 교재 구성 화면 확인. 전권 OCR·DB화 완료를 뜻하지 않음."
+    }
+  ],
+  "expansion_policy": {
+    "book_id": "고유 ID를 유지하고 새 교재는 새 ID로 추가한다.",
+    "edition": "판본이 바뀌면 file_sha256과 DB 버전을 바꾸고 학습 목표 매핑을 재검토한다.",
+    "stage_mapping": "교재 번호는 교육과정 위치이며 학습자의 능력 등급이 아니다.",
+    "source_location": "PDF 쪽과 인쇄 쪽은 서로 다른 필드로 관리한다. 알 수 없으면 null을 사용한다."
+  }
+}

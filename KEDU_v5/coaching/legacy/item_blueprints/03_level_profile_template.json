@@ -1,0 +1,20 @@
+{
+  "profile_id": "TO_BE_DEFINED",
+  "status": "requires_curriculum_mapping",
+  "curriculum_id": null,
+  "level_label": null,
+  "unit_id": null,
+  "source_textbook_stage": "세종학당 한국어 3A·3B 자료를 참고함. 이것이 TOPIK 급수나 CEFR 등급을 뜻하지 않는다.",
+  "introduced_grammar_ids": [],
+  "allowed_vocabulary_lemmas": [],
+  "glossable_new_vocabulary_limit": null,
+  "sentence_max_eojeol": null,
+  "writing_length": {
+    "unit": "eojeol",
+    "min": null,
+    "max": null
+  },
+  "register": null,
+  "teacher_approved": false,
+  "policy": "공식 교육과정 또는 프로젝트 교육과정에 연결하고 교사가 검토한 뒤 사용한다. 목록이 비어 있으면 레벨 적합성을 검증한 것으로 처리하지 않는다."
+}

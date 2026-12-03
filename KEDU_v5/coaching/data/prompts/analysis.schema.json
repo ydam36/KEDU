@@ -1,0 +1,322 @@
+{
+  "$defs": {
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "goal_id": {
+          "title": "Goal Id",
+          "type": "string"
+        },
+        "result": {
+          "enum": [
+            "O",
+            "X",
+            "확인 필요"
+          ],
+          "title": "Result",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "feedback": {
+          "maxLength": 1200,
+          "title": "Feedback",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "goal_id",
+        "result",
+        "feedback"
+      ],
+      "title": "Check",
+      "type": "object"
+    },
+    "Concept": {
+      "additionalProperties": false,
+      "properties": {
+        "term": {
+          "title": "Term",
+          "type": "string"
+        },
+        "meaning": {
+          "title": "Meaning",
+          "type": "string"
+        },
+        "gloss_en": {
+          "default": "",
+          "maxLength": 160,
+          "title": "Gloss En",
+          "type": "string"
+        },
+        "meaning_en": {
+          "default": "",
+          "maxLength": 600,
+          "title": "Meaning En",
+          "type": "string"
+        },
+        "my_expression": {
+          "default": "",
+          "title": "My Expression",
+          "type": "string"
+        },
+        "usage": {
+          "default": "",
+          "title": "Usage",
+          "type": "string"
+        },
+        "forms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 8,
+          "title": "Forms",
+          "type": "array"
+        },
+        "examples": {
+          "items": {
+            "$ref": "#/$defs/Example"
+          },
+          "maxItems": 5,
+          "title": "Examples",
+          "type": "array"
+        },
+        "cautions": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Cautions",
+          "type": "array"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "term",
+        "meaning"
+      ],
+      "title": "Concept",
+      "type": "object"
+    },
+    "Correction": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "domain": {
+          "enum": [
+            "vocabulary",
+            "grammar"
+          ],
+          "title": "Domain",
+          "type": "string"
+        },
+        "error_code": {
+          "title": "Error Code",
+          "type": "string"
+        },
+        "original": {
+          "maxLength": 1500,
+          "minLength": 1,
+          "title": "Original",
+          "type": "string"
+        },
+        "hint": {
+          "maxLength": 1200,
+          "minLength": 1,
+          "title": "Hint",
+          "type": "string"
+        },
+        "example": {
+          "maxLength": 1500,
+          "minLength": 1,
+          "title": "Example",
+          "type": "string"
+        },
+        "explanation": {
+          "maxLength": 2000,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "kind": {
+          "default": "error",
+          "enum": [
+            "error",
+            "style",
+            "uncertain"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "domain",
+        "error_code",
+        "original",
+        "hint",
+        "example",
+        "explanation"
+      ],
+      "title": "Correction",
+      "type": "object"
+    },
+    "Example": {
+      "additionalProperties": false,
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "translation_en": {
+          "default": "",
+          "maxLength": 1000,
+          "title": "Translation En",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence"
+      ],
+      "title": "Example",
+      "type": "object"
+    },
+    "RubricScore": {
+      "additionalProperties": false,
+      "properties": {
+        "criterion_id": {
+          "title": "Criterion Id",
+          "type": "string"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Score"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "criterion_id",
+        "reason"
+      ],
+      "title": "RubricScore",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "summary_lines": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "Summary Lines",
+      "type": "array"
+    },
+    "checks": {
+      "items": {
+        "$ref": "#/$defs/Check"
+      },
+      "maxItems": 50,
+      "title": "Checks",
+      "type": "array"
+    },
+    "corrections": {
+      "items": {
+        "$ref": "#/$defs/Correction"
+      },
+      "maxItems": 30,
+      "title": "Corrections",
+      "type": "array"
+    },
+    "concepts": {
+      "items": {
+        "$ref": "#/$defs/Concept"
+      },
+      "maxItems": 20,
+      "title": "Concepts",
+      "type": "array"
+    },
+    "strengths": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 6,
+      "title": "Strengths",
+      "type": "array"
+    },
+    "next_actions": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 6,
+      "title": "Next Actions",
+      "type": "array"
+    },
+    "rubric_scores": {
+      "items": {
+        "$ref": "#/$defs/RubricScore"
+      },
+      "maxItems": 20,
+      "title": "Rubric Scores",
+      "type": "array"
+    }
+  },
+  "required": [
+    "summary_lines"
+  ],
+  "title": "Analysis",
+  "type": "object"
+}

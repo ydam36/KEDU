@@ -1,0 +1,32 @@
+{
+  "properties": {
+    "strengths": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Strengths",
+      "type": "array"
+    },
+    "improvements": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Improvements",
+      "type": "array"
+    },
+    "next_steps": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Next Steps",
+      "type": "array"
+    }
+  },
+  "required": [
+    "strengths",
+    "improvements",
+    "next_steps"
+  ],
+  "title": "Narrative",
+  "type": "object"
+}

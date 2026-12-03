@@ -1,0 +1,34 @@
+{
+  "id": "FREE_V1",
+  "version": "1",
+  "title": "자유 쓰기 코칭",
+  "genre": "free",
+  "instruction": "도움을 받고 싶은 한국어 글을 자유롭게 쓰세요. 어휘, 문법·표기, 문장 사이의 연결을 살펴봅니다. 별도의 과제 주제나 분량 조건이 없으므로 과제 충족 여부나 글의 길이는 채점하지 않습니다.",
+  "targets": [],
+  "goals": [
+    {
+      "id": "free.vocabulary",
+      "domain": "vocabulary",
+      "label": "어휘 사용",
+      "description": "의도와 문맥에 맞는 어휘 사용을 살펴본다."
+    },
+    {
+      "id": "free.grammar",
+      "domain": "grammar",
+      "label": "문법과 표기",
+      "description": "문법 및 표기 오류를 살펴본다. 의도가 불명확하면 확인 필요로 남긴다."
+    },
+    {
+      "id": "free.connection",
+      "domain": "writing",
+      "label": "문장 연결",
+      "description": "주어진 글에서 문장의 연결을 살펴본다. 한 문장 등 근거가 부족하면 확인 필요로 남긴다."
+    }
+  ],
+  "min_sentences": null,
+  "max_sentences": null,
+  "length_policy": "unspecified",
+  "length_declared_in_instruction": false,
+  "source_ids": [],
+  "rubric_id": null
+}

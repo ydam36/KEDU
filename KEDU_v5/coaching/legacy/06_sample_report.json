@@ -1,0 +1,1600 @@
+{
+  "report_version": "1.1.0",
+  "is_demo": true,
+  "report_status": "illustrative_not_validated",
+  "learner": {
+    "learner_id": "DEMO-001",
+    "display_name": "가상 학습자 A"
+  },
+  "session": {
+    "session_id": "DEMO-20261123",
+    "date": "2026-11-23",
+    "status": "submitted",
+    "assessment_form_id": "MEETING_C",
+    "curriculum_stage": "3A",
+    "scope_label": "세종학당 한국어 3A 1과: 모임 안내",
+    "purpose": "단원 학습 진단",
+    "rubric_id": "MEETING_NOTICE_V1",
+    "source_catalog_version": "1.0.0"
+  },
+  "summary": {
+    "title": "한국어 어휘·문법·쓰기 학습 진단",
+    "scope": "세종학당 한국어 3A 1과: 모임 안내",
+    "overall_score": null,
+    "official_level": null,
+    "metrics": {
+      "vocabulary": {
+        "points": 6,
+        "max_points": 8,
+        "percent": 75.0,
+        "item_count": 8,
+        "scored_item_count": 8,
+        "pending_item_count": 0,
+        "unanswered_item_count": 0,
+        "metric_label": "이번 문항 정답률",
+        "status": "demo_key_scored"
+      },
+      "grammar": {
+        "points": 5,
+        "max_points": 8,
+        "percent": 62.5,
+        "item_count": 8,
+        "scored_item_count": 8,
+        "pending_item_count": 0,
+        "unanswered_item_count": 0,
+        "metric_label": "이번 문항 정답률",
+        "status": "demo_key_scored"
+      },
+      "writing": {
+        "points": 11,
+        "max_points": 16,
+        "percent": 68.75,
+        "item_count": 1,
+        "scored_item_count": 1,
+        "pending_item_count": 0,
+        "unanswered_item_count": 0,
+        "metric_label": "과제 루브릭 점수 비율",
+        "status": "illustrative_rubric_score"
+      }
+    },
+    "message": "이번 단원의 수행 결과입니다. 영역별 수치는 서로 다른 척도이며 전체 한국어 능력이나 TOPIK 급수를 뜻하지 않습니다.",
+    "evidence_note": "현재 어휘 8문항, 문법 8문항, 쓰기 1과제. 쓰기 평정과 문항 정답키는 검증 전 예시입니다."
+  },
+  "details": [
+    {
+      "attempt_id": "V01-A1",
+      "item_id": "V01",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "회비",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "회비",
+      "prompt": "회원들이 모임 운영을 위해 함께 내는 돈은 ___입니다. 보기: 회비 / 신청서 / 명단 / 송별회 / 게시판 / 동아리",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "회비"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V02-A1",
+      "item_id": "V02",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "신청서",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "신청서",
+      "prompt": "동아리에 들어가려고 이름과 연락처를 적어 내는 서류는 ___입니다. 보기: 회비 / 신청서 / 명단 / 송별회 / 게시판 / 동아리",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "신청서"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V03-A1",
+      "item_id": "V03",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "신청서",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "명단",
+      "prompt": "참가가 확정된 사람들의 이름을 모아 적은 표는 ___입니다. 보기: 회비 / 신청서 / 명단 / 송별회 / 게시판 / 동아리",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 0,
+      "status": "incorrect",
+      "error_code": "LEXICAL_DISTINCTION",
+      "error_codes": [
+        "LEXICAL_DISTINCTION"
+      ],
+      "dimension_results": {
+        "meaning": false
+      },
+      "target_usage": [],
+      "feedback": "참가를 신청하는 서류와 참가자 이름을 모은 표를 구별해 보세요.",
+      "accepted_answers": [
+        "명단"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V04-A1",
+      "item_id": "V04",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "송별회",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "송별회",
+      "prompt": "고향으로 돌아가는 회원과 작별 인사를 하려고 ___를 열어요. 보기: 회비 / 신청서 / 명단 / 송별회 / 게시판 / 동아리",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "송별회"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V05-A1",
+      "item_id": "V05",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "게시판",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "게시판",
+      "prompt": "회원들에게 알릴 공지문을 학교 ___에 붙였어요. 보기: 회비 / 신청서 / 명단 / 송별회 / 게시판 / 동아리",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "게시판"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V06-A1",
+      "item_id": "V06",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "가입했어요",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "가입하다",
+      "prompt": "저는 새 회원이 되었어요. 동아리에 ___. 보기: 가입했어요 / 모집했어요 / 모였어요",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "가입했어요"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V07-A1",
+      "item_id": "V07",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "가입해요",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "모집하다",
+      "prompt": "우리는 새 회원 열 명을 ___. 보기: 모집해요 / 가입해요 / 모여요",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 0,
+      "status": "incorrect",
+      "error_code": "LEXICAL_DISTINCTION",
+      "error_codes": [
+        "LEXICAL_DISTINCTION"
+      ],
+      "dimension_results": {
+        "meaning": false
+      },
+      "target_usage": [],
+      "feedback": "회원을 받는 쪽은 모집하고, 새 회원이 되는 쪽은 가입합니다.",
+      "accepted_answers": [
+        "모집해요"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "V08-A1",
+      "item_id": "V08",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "동아리",
+      "domain": "vocabulary",
+      "type_codes": [
+        "V2"
+      ],
+      "target": "동아리",
+      "prompt": "학교에서 사진 찍기를 좋아하는 학생들이 사진 ___를 만들었어요. 보기: 동아리 / 회비 / 명단",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "scoring_mode": "exact",
+      "assessed_dimensions": [
+        "meaning"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "mixed"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "동아리"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G01-A1",
+      "item_id": "G01",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "가입하려면",
+      "domain": "grammar",
+      "type_codes": [
+        "G3"
+      ],
+      "target": "-(으)려면",
+      "prompt": "사진 동아리에 ___ 신청서를 내세요. (가입하다 / -(으)려면)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "가입하려면"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G02-A1",
+      "item_id": "G02",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "읽으려면",
+      "domain": "grammar",
+      "type_codes": [
+        "G3"
+      ],
+      "target": "-(으)려면",
+      "prompt": "한 달에 책을 세 권 ___ 매일 조금씩 읽으세요. (읽다 / -(으)려면)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "읽으려면"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G03-A1",
+      "item_id": "G03",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "듣으려면",
+      "domain": "grammar",
+      "type_codes": [
+        "G3"
+      ],
+      "target": "-(으)려면",
+      "prompt": "한국어 뉴스를 잘 ___ 매일 듣기 연습을 하세요. (듣다 / -(으)려면)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 0,
+      "status": "incorrect",
+      "error_code": "MORPHOLOGY",
+      "error_codes": [
+        "MORPHOLOGY"
+      ],
+      "dimension_results": {
+        "form": false
+      },
+      "target_usage": [],
+      "feedback": "듣다는 -(으)려면과 만나면 들으려면으로 활용합니다. 같은 활용이 필요한 다른 문장에서도 확인해 보세요.",
+      "accepted_answers": [
+        "들으려면"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G04-A1",
+      "item_id": "G04",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "가려면",
+      "domain": "grammar",
+      "type_codes": [
+        "G3"
+      ],
+      "target": "-(으)려면",
+      "prompt": "모임 장소에 일찍 ___ 지금 출발하세요. (가다 / -(으)려면)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "가려면"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G05-A1",
+      "item_id": "G05",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "내면 돼요",
+      "domain": "grammar",
+      "type_codes": [
+        "G7",
+        "G1",
+        "G3"
+      ],
+      "target": "-(으)면 되다",
+      "prompt": "가: 모임에 참가하고 싶어요. 어떻게 신청해요? 나: 신청서를 ___. (내다 / -(으)면 되다·-(으)면 안 되다 중 알맞은 것을 골라 쓰기)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "meaning",
+        "form"
+      ],
+      "register": {
+        "modality": "spoken",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true,
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "내면 돼요",
+        "내면 됩니다"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G06-A1",
+      "item_id": "G06",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "보내면 돼요",
+      "domain": "grammar",
+      "type_codes": [
+        "G7",
+        "G1",
+        "G3"
+      ],
+      "target": "-(으)면 되다",
+      "prompt": "가: 회비는 어떻게 내요? 나: 이 계좌로 ___. (보내다 / -(으)면 되다·-(으)면 안 되다 중 알맞은 것을 골라 쓰기)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "meaning",
+        "form"
+      ],
+      "register": {
+        "modality": "spoken",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true,
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "보내면 돼요",
+        "보내면 됩니다"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G07-A1",
+      "item_id": "G07",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "이야기하면 돼요",
+      "domain": "grammar",
+      "type_codes": [
+        "G7",
+        "G1",
+        "G3"
+      ],
+      "target": "-(으)면 안 되다",
+      "prompt": "가: 도서관에서 큰 소리로 이야기해도 돼요? 나: 큰 소리로 ___. (이야기하다 / -(으)면 되다·-(으)면 안 되다 중 알맞은 것을 골라 쓰기)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "meaning",
+        "form"
+      ],
+      "register": {
+        "modality": "spoken",
+        "speech_level": "해요체"
+      },
+      "points": 0,
+      "status": "incorrect",
+      "error_code": "MEANING_FUNCTION",
+      "error_codes": [
+        "MEANING_FUNCTION"
+      ],
+      "dimension_results": {
+        "meaning": false,
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "도서관에서 큰 소리로 이야기하는 것은 금지해야 하는 상황이므로 -(으)면 안 되다를 골라야 합니다.",
+      "accepted_answers": [
+        "이야기하면 안 돼요",
+        "이야기하면 안 됩니다"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G08-A1",
+      "item_id": "G08",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "듣으면 안 돼요",
+      "domain": "grammar",
+      "type_codes": [
+        "G1",
+        "G3"
+      ],
+      "target": "-(으)면 안 되다",
+      "prompt": "수업 시간에 음악을 ___. (듣다 / -(으)면 되다·-(으)면 안 되다 중 알맞은 것을 골라 쓰기)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "meaning",
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 0,
+      "status": "incorrect",
+      "error_code": "MORPHOLOGY",
+      "error_codes": [
+        "MORPHOLOGY"
+      ],
+      "dimension_results": {
+        "meaning": true,
+        "form": false
+      },
+      "target_usage": [],
+      "feedback": "금지 표현(-(으)면 안 되다)은 알맞게 골랐습니다. 듣다는 들으면으로 활용해야 합니다.",
+      "accepted_answers": [
+        "들으면 안 돼요",
+        "들으면 안 됩니다"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "W01-A1",
+      "item_id": "W01",
+      "phase": "independent_initial",
+      "hint_count": 0,
+      "response": "사진 동아리 회원 여러분, 안녕하세요. 이번 주 토요일 오후 2시에 시청 앞에서 사진 모임을 합니다. 참가하으려면 금요일까지 신청서를 내면 돼요. 회비는 5,000원입니다. 늦으면 안 돼. 같이 사진을 찍어요.",
+      "domain": "writing",
+      "type_codes": [
+        "W4",
+        "W8"
+      ],
+      "target": "사진 동아리 모임 안내",
+      "prompt": "사진 동아리 회원에게 보낼 모임 안내 글을 5~7문장으로 쓰세요. 아래 질문에 먼저 메모한 뒤 글을 쓰세요. 활동: 사진 찍기 / 일시: 이번 주 토요일 오후 2시 / 장소: 시청 앞 / 참가 방법: 금요일까지 신청서 제출 / 회비: 5,000원 / 준비물: 카메라. -(으)려면과 -(으)면 되다를 각각 한 번 이상 사용하고 회원에게 공손하게 안내하세요.",
+      "max_points": 16,
+      "source_chunk_ids": [
+        "S3A_U01_WRITE",
+        "S3A_U01_GR_PURPOSE",
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "rubric",
+      "assessed_dimensions": [
+        "task",
+        "organization",
+        "language",
+        "audience"
+      ],
+      "register": {
+        "modality": "written",
+        "genre": "모임 안내문",
+        "speech_level": "합니다체·해요체 혼용 허용, 반말(해체) 불허"
+      },
+      "points": 11,
+      "status": "provisional_rubric_score",
+      "error_code": null,
+      "error_codes": [
+        "MORPHOLOGY",
+        "REGISTER",
+        "TASK_OMISSION"
+      ],
+      "dimension_results": {},
+      "target_usage": [
+        {
+          "target": "-(으)려면",
+          "quote": "참가하으려면",
+          "meaning": true,
+          "form": false,
+          "register": true,
+          "error_codes": [
+            "MORPHOLOGY"
+          ]
+        },
+        {
+          "target": "-(으)면 되다",
+          "quote": "내면 돼요",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        },
+        {
+          "target": "-(으)면 안 되다",
+          "quote": "늦으면 안 돼",
+          "meaning": true,
+          "form": true,
+          "register": false,
+          "error_codes": [
+            "REGISTER"
+          ]
+        },
+        {
+          "target": "모임 어휘",
+          "quote": "신청서",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        },
+        {
+          "target": "모임 어휘",
+          "quote": "회비",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        }
+      ],
+      "feedback": "이 과제의 루브릭에 따른 예시 평정입니다. 실제 교사·AI 채점 결과가 아닙니다.",
+      "accepted_answers": [],
+      "rubric_scores": [
+        {
+          "id": "task",
+          "points": 3,
+          "evidence_quotes": [
+            "이번 주 토요일 오후 2시에 시청 앞에서 사진 모임을 합니다.",
+            "금요일까지 신청서를 내면 돼요.",
+            "회비는 5,000원입니다."
+          ],
+          "missing_requirements": [
+            "준비물"
+          ],
+          "reason": "필수 정보 6개 중 준비물 안내가 빠져 5개를 전달했습니다.",
+          "error_codes": [
+            "TASK_OMISSION"
+          ],
+          "label": "내용·과제 수행",
+          "max_points": 4
+        },
+        {
+          "id": "organization",
+          "points": 3,
+          "evidence_quotes": [
+            "사진 동아리 회원 여러분, 안녕하세요.",
+            "같이 사진을 찍어요."
+          ],
+          "missing_requirements": [],
+          "reason": "인사, 모임 정보, 참가 조건, 마무리의 흐름을 따라갈 수 있습니다.",
+          "label": "구성·연결",
+          "max_points": 4
+        },
+        {
+          "id": "language",
+          "points": 2,
+          "evidence_quotes": [
+            "참가하으려면"
+          ],
+          "missing_requirements": [],
+          "reason": "‘참가하으려면’은 ‘참가하려면’으로 써야 합니다. 목표 문법의 활용 형태에 오류가 있지만 안내 내용은 이해할 수 있습니다.",
+          "error_codes": [
+            "MORPHOLOGY"
+          ],
+          "label": "어휘·문법 사용",
+          "max_points": 4
+        },
+        {
+          "id": "audience",
+          "points": 3,
+          "evidence_quotes": [
+            "늦으면 안 돼."
+          ],
+          "missing_requirements": [],
+          "reason": "회원에게 공손하게 안내하다가 ‘늦으면 안 돼.’에서 반말로 바뀝니다. ‘늦으면 안 돼요.’처럼 말투를 맞춥니다.",
+          "error_codes": [
+            "REGISTER"
+          ],
+          "label": "독자·목적에 맞는 표현",
+          "max_points": 4
+        }
+      ],
+      "review_status": "not_teacher_validated"
+    }
+  ],
+  "practice_records": [
+    {
+      "attempt_id": "G03-A2",
+      "item_id": "G03",
+      "phase": "assisted_retry",
+      "hint_count": 1,
+      "response": "들으려면",
+      "domain": "grammar",
+      "type_codes": [
+        "G3"
+      ],
+      "target": "-(으)려면",
+      "prompt": "한국어 뉴스를 잘 ___ 매일 듣기 연습을 하세요. (듣다 / -(으)려면)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "들으려면"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "G08-A2",
+      "item_id": "G08",
+      "phase": "assisted_retry",
+      "hint_count": 1,
+      "response": "들으면 안 돼요",
+      "domain": "grammar",
+      "type_codes": [
+        "G1",
+        "G3"
+      ],
+      "target": "-(으)면 안 되다",
+      "prompt": "수업 시간에 음악을 ___. (듣다 / -(으)면 되다·-(으)면 안 되다 중 알맞은 것을 골라 쓰기)",
+      "max_points": 1,
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "accept_list",
+      "assessed_dimensions": [
+        "meaning",
+        "form"
+      ],
+      "register": {
+        "modality": "written",
+        "speech_level": "해요체"
+      },
+      "points": 1,
+      "status": "correct",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {
+        "meaning": true,
+        "form": true
+      },
+      "target_usage": [],
+      "feedback": "이번 문항에서 목표 표현을 알맞게 사용했습니다.",
+      "accepted_answers": [
+        "들으면 안 돼요",
+        "들으면 안 됩니다"
+      ],
+      "rubric_scores": [],
+      "review_status": "not_teacher_validated"
+    },
+    {
+      "attempt_id": "W01-A2",
+      "item_id": "W01",
+      "phase": "revision",
+      "hint_count": 1,
+      "response": "사진 동아리 회원 여러분, 안녕하세요. 이번 주 토요일 오후 2시에 시청 앞에서 사진 모임을 합니다. 참가하려면 금요일까지 신청서를 내면 돼요. 회비는 5,000원입니다. 늦으면 안 돼요. 같이 사진을 찍어요.",
+      "domain": "writing",
+      "type_codes": [
+        "W4",
+        "W8"
+      ],
+      "target": "사진 동아리 모임 안내",
+      "prompt": "사진 동아리 회원에게 보낼 모임 안내 글을 5~7문장으로 쓰세요. 아래 질문에 먼저 메모한 뒤 글을 쓰세요. 활동: 사진 찍기 / 일시: 이번 주 토요일 오후 2시 / 장소: 시청 앞 / 참가 방법: 금요일까지 신청서 제출 / 회비: 5,000원 / 준비물: 카메라. -(으)려면과 -(으)면 되다를 각각 한 번 이상 사용하고 회원에게 공손하게 안내하세요.",
+      "max_points": 16,
+      "source_chunk_ids": [
+        "S3A_U01_WRITE",
+        "S3A_U01_GR_PURPOSE",
+        "S3A_U01_GR_CONDITION"
+      ],
+      "scoring_mode": "rubric",
+      "assessed_dimensions": [
+        "task",
+        "organization",
+        "language",
+        "audience"
+      ],
+      "register": {
+        "modality": "written",
+        "genre": "모임 안내문",
+        "speech_level": "합니다체·해요체 혼용 허용, 반말(해체) 불허"
+      },
+      "points": 14,
+      "status": "provisional_rubric_score",
+      "error_code": null,
+      "error_codes": [],
+      "dimension_results": {},
+      "target_usage": [],
+      "feedback": "이 과제의 루브릭에 따른 예시 평정입니다. 실제 교사·AI 채점 결과가 아닙니다.",
+      "accepted_answers": [],
+      "rubric_scores": [
+        {
+          "id": "task",
+          "points": 3,
+          "evidence_quotes": [
+            "회비는 5,000원입니다."
+          ],
+          "missing_requirements": [
+            "준비물"
+          ],
+          "reason": "준비물 안내는 여전히 빠져 있습니다.",
+          "label": "내용·과제 수행",
+          "max_points": 4
+        },
+        {
+          "id": "organization",
+          "points": 3,
+          "evidence_quotes": [
+            "같이 사진을 찍어요."
+          ],
+          "missing_requirements": [],
+          "reason": "초고의 정보 배열을 유지했습니다.",
+          "label": "구성·연결",
+          "max_points": 4
+        },
+        {
+          "id": "language",
+          "points": 4,
+          "evidence_quotes": [
+            "참가하려면",
+            "신청서를 내면 돼요."
+          ],
+          "missing_requirements": [],
+          "reason": "관찰한 답안에서 목표 문법 활용 오류가 수정되었습니다.",
+          "label": "어휘·문법 사용",
+          "max_points": 4
+        },
+        {
+          "id": "audience",
+          "points": 4,
+          "evidence_quotes": [
+            "늦으면 안 돼요."
+          ],
+          "missing_requirements": [],
+          "reason": "문제였던 반말 표현이 공손한 표현으로 수정되었습니다.",
+          "label": "독자·목적에 맞는 표현",
+          "max_points": 4
+        }
+      ],
+      "review_status": "not_teacher_validated"
+    }
+  ],
+  "next_steps": [
+    {
+      "title": "모임 어휘 구별",
+      "action": "신청서·명단, 가입하다·모집하다를 새 상황의 문장 빈칸에서 구별합니다.",
+      "evidence_attempt_ids": [
+        "V03-A1",
+        "V07-A1"
+      ],
+      "source_chunk_ids": [
+        "S3A_U01_VOC"
+      ],
+      "verification": "새 문항의 첫 독립 응답으로 확인",
+      "priority": 1
+    },
+    {
+      "title": "듣다 활용 확인",
+      "action": "듣다의 활용을 짧게 연습한 뒤 다른 내용의 문장을 도움 없이 완성합니다.",
+      "evidence_attempt_ids": [
+        "G03-A1",
+        "G08-A1"
+      ],
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION",
+        "S3A_U01_GR_PURPOSE"
+      ],
+      "verification": "새 문항의 첫 독립 응답으로 확인",
+      "priority": 2
+    },
+    {
+      "title": "필요 조건과 금지 구별",
+      "action": "-(으)면 되다와 -(으)면 안 되다를 서로 다른 상황에 맞게 선택합니다.",
+      "evidence_attempt_ids": [
+        "G07-A1"
+      ],
+      "source_chunk_ids": [
+        "S3A_U01_GR_CONDITION"
+      ],
+      "verification": "새 문항의 첫 독립 응답으로 확인",
+      "priority": 3
+    },
+    {
+      "title": "안내 글 다시 쓰기",
+      "action": "준비물 안내를 추가하고, 목표 문법 활용과 회원에게 쓰는 말투를 확인합니다.",
+      "evidence_attempt_ids": [
+        "W01-A1"
+      ],
+      "source_chunk_ids": [
+        "S3A_U01_WRITE",
+        "S3A_U01_GR_PURPOSE",
+        "S3A_U01_GR_CONDITION"
+      ],
+      "verification": "수정본과 새로운 모임 안내 글의 독립 수행을 별도로 기록",
+      "priority": 4
+    }
+  ],
+  "objective_matrix": [
+    {
+      "objective": "모임 어휘",
+      "domain": "vocabulary",
+      "source_chunk_id": "S3A_U01_VOC",
+      "target_count": 21,
+      "assessed_target_count": 8,
+      "item_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08"
+      ],
+      "correct": 6,
+      "item_count": 8,
+      "dimension_errors": {
+        "meaning": 2,
+        "form": null
+      },
+      "error_codes": [
+        "LEXICAL_DISTINCTION"
+      ],
+      "writing_usage": [
+        {
+          "attempt_id": "W01-A1",
+          "quote": "신청서",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        },
+        {
+          "attempt_id": "W01-A1",
+          "quote": "회비",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        }
+      ],
+      "coverage": "assessed"
+    },
+    {
+      "objective": "-(으)려면",
+      "domain": "grammar",
+      "source_chunk_id": "S3A_U01_GR_PURPOSE",
+      "target_count": 1,
+      "assessed_target_count": 1,
+      "item_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "correct": 3,
+      "item_count": 4,
+      "dimension_errors": {
+        "meaning": null,
+        "form": 1
+      },
+      "error_codes": [
+        "MORPHOLOGY"
+      ],
+      "writing_usage": [
+        {
+          "attempt_id": "W01-A1",
+          "quote": "참가하으려면",
+          "meaning": true,
+          "form": false,
+          "register": true,
+          "error_codes": [
+            "MORPHOLOGY"
+          ]
+        }
+      ],
+      "coverage": "assessed"
+    },
+    {
+      "objective": "-(으)면 되다",
+      "domain": "grammar",
+      "source_chunk_id": "S3A_U01_GR_CONDITION",
+      "target_count": 1,
+      "assessed_target_count": 1,
+      "item_ids": [
+        "G05",
+        "G06"
+      ],
+      "correct": 2,
+      "item_count": 2,
+      "dimension_errors": {
+        "meaning": 0,
+        "form": 0
+      },
+      "error_codes": [],
+      "writing_usage": [
+        {
+          "attempt_id": "W01-A1",
+          "quote": "내면 돼요",
+          "meaning": true,
+          "form": true,
+          "register": true,
+          "error_codes": []
+        }
+      ],
+      "coverage": "assessed"
+    },
+    {
+      "objective": "-(으)면 안 되다",
+      "domain": "grammar",
+      "source_chunk_id": "S3A_U01_GR_CONDITION",
+      "target_count": 1,
+      "assessed_target_count": 1,
+      "item_ids": [
+        "G07",
+        "G08"
+      ],
+      "correct": 0,
+      "item_count": 2,
+      "dimension_errors": {
+        "meaning": 1,
+        "form": 1
+      },
+      "error_codes": [
+        "MEANING_FUNCTION",
+        "MORPHOLOGY"
+      ],
+      "writing_usage": [
+        {
+          "attempt_id": "W01-A1",
+          "quote": "늦으면 안 돼",
+          "meaning": true,
+          "form": true,
+          "register": false,
+          "error_codes": [
+            "REGISTER"
+          ]
+        }
+      ],
+      "coverage": "assessed"
+    },
+    {
+      "objective": "(으)로부터",
+      "domain": "grammar",
+      "source_chunk_id": "DB3A_U01_GR03",
+      "target_count": 1,
+      "assessed_target_count": 0,
+      "item_ids": [],
+      "correct": 0,
+      "item_count": 0,
+      "dimension_errors": {
+        "meaning": null,
+        "form": null
+      },
+      "error_codes": [],
+      "writing_usage": [],
+      "coverage": "not_assessed"
+    },
+    {
+      "objective": "모임 안내 글쓰기",
+      "domain": "writing",
+      "source_chunk_id": "S3A_U01_WRITE",
+      "target_count": 1,
+      "assessed_target_count": 1,
+      "item_ids": [
+        "W01"
+      ],
+      "correct": null,
+      "item_count": 1,
+      "rubric_points": 11,
+      "rubric_max": 16,
+      "dimension_errors": {
+        "meaning": null,
+        "form": null
+      },
+      "error_codes": [
+        "MORPHOLOGY",
+        "REGISTER",
+        "TASK_OMISSION"
+      ],
+      "writing_usage": [],
+      "coverage": "assessed"
+    }
+  ],
+  "error_profile": [
+    {
+      "code": "LEXICAL_DISTINCTION",
+      "label": "어휘 의미 구별",
+      "dimension": "meaning",
+      "count": 2,
+      "evidence": [
+        "V03",
+        "V07"
+      ]
+    },
+    {
+      "code": "MEANING_FUNCTION",
+      "label": "문법 의미·기능 선택",
+      "dimension": "meaning",
+      "count": 1,
+      "evidence": [
+        "G07"
+      ]
+    },
+    {
+      "code": "MORPHOLOGY",
+      "label": "활용 형태",
+      "dimension": "form",
+      "count": 3,
+      "evidence": [
+        "G03",
+        "G08",
+        "W01·어휘·문법 사용"
+      ]
+    },
+    {
+      "code": "REGISTER",
+      "label": "말투·문체",
+      "dimension": "register",
+      "count": 1,
+      "evidence": [
+        "W01·독자·목적에 맞는 표현"
+      ]
+    },
+    {
+      "code": "TASK_OMISSION",
+      "label": "필수 내용 누락",
+      "dimension": "task",
+      "count": 1,
+      "evidence": [
+        "W01·내용·과제 수행"
+      ]
+    }
+  ],
+  "cumulative": {
+    "records": [
+      {
+        "session_id": "DEMO-20261109",
+        "date": "2026-11-09",
+        "assessment_form_id": "MEETING_A",
+        "record_origin": "synthetic_aggregate_only",
+        "source_attempts_available": false,
+        "metrics": {
+          "vocabulary": {
+            "points": 5,
+            "max_points": 8,
+            "item_count": 8,
+            "percent": 62.5
+          },
+          "grammar": {
+            "points": 4,
+            "max_points": 8,
+            "item_count": 8,
+            "percent": 50.0
+          },
+          "writing": {
+            "points": 8,
+            "max_points": 16,
+            "item_count": 1,
+            "percent": 50.0
+          }
+        },
+        "condition": "독립 응답 / 동등성 미검증",
+        "equating_evidence_id": null
+      },
+      {
+        "session_id": "DEMO-20261116",
+        "date": "2026-11-16",
+        "assessment_form_id": "MEETING_B",
+        "record_origin": "synthetic_aggregate_only",
+        "source_attempts_available": false,
+        "metrics": {
+          "vocabulary": {
+            "points": 6,
+            "max_points": 8,
+            "item_count": 8,
+            "percent": 75.0
+          },
+          "grammar": {
+            "points": 5,
+            "max_points": 8,
+            "item_count": 8,
+            "percent": 62.5
+          },
+          "writing": {
+            "points": 10,
+            "max_points": 16,
+            "item_count": 1,
+            "percent": 62.5
+          }
+        },
+        "condition": "독립 응답 / 동등성 미검증",
+        "equating_evidence_id": null
+      },
+      {
+        "session_id": "DEMO-20261123",
+        "date": "2026-11-23",
+        "assessment_form_id": "MEETING_C",
+        "record_origin": "calculated_from_demo_attempts",
+        "source_attempts_available": true,
+        "metrics": {
+          "vocabulary": {
+            "points": 6,
+            "max_points": 8,
+            "percent": 75.0,
+            "item_count": 8,
+            "scored_item_count": 8,
+            "pending_item_count": 0,
+            "unanswered_item_count": 0,
+            "metric_label": "이번 문항 정답률",
+            "status": "demo_key_scored"
+          },
+          "grammar": {
+            "points": 5,
+            "max_points": 8,
+            "percent": 62.5,
+            "item_count": 8,
+            "scored_item_count": 8,
+            "pending_item_count": 0,
+            "unanswered_item_count": 0,
+            "metric_label": "이번 문항 정답률",
+            "status": "demo_key_scored"
+          },
+          "writing": {
+            "points": 11,
+            "max_points": 16,
+            "percent": 68.75,
+            "item_count": 1,
+            "scored_item_count": 1,
+            "pending_item_count": 0,
+            "unanswered_item_count": 0,
+            "metric_label": "과제 루브릭 점수 비율",
+            "status": "illustrative_rubric_score"
+          }
+        },
+        "condition": "독립 응답 / 동등성 미검증",
+        "equating_evidence_id": null
+      }
+    ],
+    "ability_comparison_allowed": false,
+    "ability_change": null,
+    "reason": "회차별 문항 난이도 동등성이 검증되지 않았고 과거 두 회차는 가상 집계값만 있습니다. 원점수 이력만 표시합니다.",
+    "revision_note": "같은 글을 고친 결과는 수정 수행입니다. 독립 쓰기 능력의 향상으로 환산하지 않습니다."
+  },
+  "sources": [
+    {
+      "chunk_id": "S3A_U01_VOC",
+      "book_id": "KSIF_3A",
+      "unit_id": "U01",
+      "unit_title": "약속 시간에 늦으면 안 돼요",
+      "domain": "vocabulary",
+      "pdf_pages": [
+        21,
+        22,
+        23
+      ],
+      "printed_pages": [
+        20,
+        21,
+        22
+      ],
+      "content_summary": "모임과 모임 활동에 쓰이는 어휘를 다룬다.",
+      "targets": [
+        "동아리",
+        "동창",
+        "동창회",
+        "동호회",
+        "송별회",
+        "신입",
+        "환영회",
+        "회장",
+        "가입하다",
+        "각자",
+        "게시판",
+        "공지하다",
+        "그룹",
+        "명단",
+        "모이다",
+        "모집하다",
+        "목록",
+        "신청서",
+        "정기적",
+        "활동",
+        "회비"
+      ],
+      "verification_method": "PDF 원본의 해당 페이지를 시각적으로 확인한 요약",
+      "verified_on": "2026-11-23",
+      "content_kind": "curated_paraphrase",
+      "teacher_approved": false
+    },
+    {
+      "chunk_id": "S3A_U01_GR_PURPOSE",
+      "book_id": "KSIF_3A",
+      "unit_id": "U01",
+      "unit_title": "약속 시간에 늦으면 안 돼요",
+      "domain": "grammar",
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "printed_pages": [
+        24,
+        25
+      ],
+      "content_summary": "-(으)려면으로 의도한 행동을 위한 조건을 표현한다. 제시어 활용과 표 기반 문장 완성 활동이 있다.",
+      "targets": [
+        "-(으)려면"
+      ],
+      "verification_method": "PDF 원본의 해당 페이지를 시각적으로 확인한 요약",
+      "verified_on": "2026-11-23",
+      "content_kind": "curated_paraphrase",
+      "teacher_approved": false
+    },
+    {
+      "chunk_id": "S3A_U01_GR_CONDITION",
+      "book_id": "KSIF_3A",
+      "unit_id": "U01",
+      "unit_title": "약속 시간에 늦으면 안 돼요",
+      "domain": "grammar",
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "content_summary": "-(으)면 되다로 필요한 조건의 충족을, -(으)면 안 되다로 금지를 표현한다. 대화 및 그림·제시어를 이용한 문장 완성 활동이 있다.",
+      "targets": [
+        "-(으)면 되다",
+        "-(으)면 안 되다"
+      ],
+      "verification_method": "PDF 원본의 해당 페이지를 시각적으로 확인한 요약",
+      "verified_on": "2026-11-23",
+      "content_kind": "curated_paraphrase",
+      "teacher_approved": false
+    },
+    {
+      "chunk_id": "DB3A_U01_GR03",
+      "book_id": "KSIF_3A",
+      "unit_id": "U01",
+      "unit_title": "약속 시간에 늦으면 안 돼요",
+      "domain": "grammar",
+      "pdf_pages": [],
+      "printed_pages": [],
+      "content_summary": "(으)로부터: 행동이나 일이 시작되는 출발점·출처를 나타낸다. 사용자 구축 3A DB의 1과 문법 항목.",
+      "targets": [
+        "(으)로부터"
+      ],
+      "verification_method": "사용자 구축 3A JSON DB 항목. 교재 원문 쪽수와 아직 대조하지 않음",
+      "verified_on": "2026-11-23",
+      "content_kind": "user_db_entry",
+      "teacher_approved": false
+    },
+    {
+      "chunk_id": "S3A_U01_WRITE",
+      "book_id": "KSIF_3A",
+      "unit_id": "U01",
+      "unit_title": "약속 시간에 늦으면 안 돼요",
+      "domain": "writing",
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "content_summary": "모임 안내 글을 읽고, 제시 정보와 문장 틀로 글을 완성한다. 모임·일시·활동·장소·참가 조건 등에 관한 질문을 바탕으로 자신의 모임을 안내한다.",
+      "targets": [
+        "모임 안내 글쓰기"
+      ],
+      "task_type_codes": [
+        "W2",
+        "W4",
+        "W8"
+      ],
+      "verification_method": "PDF 원본의 해당 페이지를 시각적으로 확인한 요약",
+      "verified_on": "2026-11-23",
+      "content_kind": "curated_paraphrase",
+      "teacher_approved": false
+    }
+  ],
+  "audit": {
+    "api_called": false,
+    "human_teacher_review_completed": false,
+    "generated_by": "개발용 수작업 가상 문항·응답·쓰기 평정 + Python 집계",
+    "official_level_validation": false,
+    "numeric_aggregation": "score_report.py",
+    "included_phases": [
+      "independent_initial"
+    ],
+    "excluded_from_initial_score": [
+      "assisted_retry",
+      "revision"
+    ],
+    "writing_score_origin": "illustrative_author_annotation",
+    "model_id": null,
+    "prompt_version": "1.1.0"
+  }
+}

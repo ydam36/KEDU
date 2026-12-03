@@ -1,0 +1,46 @@
+{
+  "id": "ARG_COOP_V1",
+  "version": "1",
+  "title": "경쟁과 협력에 대한 나의 생각",
+  "genre": "argumentative",
+  "instruction": "경쟁과 협력 중 무엇이 더 중요하다고 생각하는지 5문장 이상으로 쓰세요. 자신의 입장, 그 이유, 구체적인 예를 포함하고 생각이 어떻게 연결되는지 설명하세요. 어휘와 문법, 띄어쓰기도 확인하세요.",
+  "targets": [],
+  "goals": [
+    {
+      "id": "argument.claim",
+      "domain": "writing",
+      "label": "분명한 입장",
+      "description": "경쟁과 협력에 대한 자신의 입장을 제시한다."
+    },
+    {
+      "id": "argument.reason",
+      "domain": "writing",
+      "label": "이유와 예시",
+      "description": "입장을 뒷받침하는 이유와 구체적인 예시를 제시한다."
+    },
+    {
+      "id": "argument.link",
+      "domain": "writing",
+      "label": "내용의 연결",
+      "description": "입장과 이유, 예시의 관계를 읽는 사람이 이해할 수 있게 연결한다."
+    },
+    {
+      "id": "argument.vocabulary",
+      "domain": "vocabulary",
+      "label": "문맥에 맞는 어휘",
+      "description": "주제와 문맥에 맞는 어휘를 사용한다."
+    },
+    {
+      "id": "argument.grammar",
+      "domain": "grammar",
+      "label": "문법과 표기",
+      "description": "문장의 의미를 전달하는 문법·표기를 사용한다."
+    }
+  ],
+  "min_sentences": 5,
+  "max_sentences": null,
+  "length_policy": "guidance",
+  "length_declared_in_instruction": true,
+  "source_ids": [],
+  "rubric_id": "KEDU_ARGUMENT_DRAFT_V1"
+}

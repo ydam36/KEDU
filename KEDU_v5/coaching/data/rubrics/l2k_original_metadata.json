@@ -1,0 +1,14 @@
+{
+  "id": "L2K_ARG_ORIGINAL",
+  "status": "source_rubric_preserved_not_used_for_new_tasks",
+  "source_file": "data/raw/l2k_rubric",
+  "dimensions": [
+    "content and task fulfillment",
+    "structure and essay development",
+    "language use"
+  ],
+  "max_per_dimension": 10,
+  "max_total": 30,
+  "criteria": [],
+  "note": "원래 내용 분량 기준은 5줄 이상/3~4줄/2줄 이하. 화면의 줄바꿈과 한국어 문장 수로 자동 변환하지 않는다. 공개 CSV의 소수 점수와 총점을 그대로 보존한다."
+}

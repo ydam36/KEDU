@@ -1,0 +1,294 @@
+{
+  "version": "0.1.0",
+  "note": "첨부 네 이미지의 여섯 과제. 문항 수는 원본의 기본값이며 예시를 제외한다. 종류별 학습자 작업이 고정 조건이고 문항 수는 요청 매개변수이다.",
+  "blueprints": [
+    {
+      "template_id": "V1-IMG-BANK",
+      "version": "0.1.0",
+      "category_codes": [
+        "V1"
+      ],
+      "name_ko": "그림을 보고 보기에서 단어 선택",
+      "fixed": {
+        "presentation": "image_panels",
+        "operations": [
+          "recognize_image",
+          "select_word"
+        ],
+        "support": [
+          "images",
+          "shared_word_bank"
+        ],
+        "response_unit": "word",
+        "blank_turn": null,
+        "worked_example": false
+      },
+      "source_target_grammar": null,
+      "default_item_count_excluding_example": 4,
+      "source_ref": {
+        "file_name": "image(20261119-013052).png",
+        "library_file_id": "libfile_68c4c5c25d148191816af607a6fff39e",
+        "question": "1번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "그림과 보기의 대응이 명확해야 한다.",
+        "정답 단어를 그림의 보조 라벨로 노출하지 않는다.",
+        "한 번씩 사용 조건을 채택하면 지시문에 명시하고 실제 배치를 검사한다."
+      ],
+      "answer_policy": "문항별 정답 단어와 허용 표기를 기록한다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    },
+    {
+      "template_id": "V2-SENT-BANK",
+      "version": "0.1.0",
+      "category_codes": [
+        "V2"
+      ],
+      "name_ko": "문장 빈칸에 보기의 어휘 넣기",
+      "fixed": {
+        "presentation": "sentences",
+        "operations": [
+          "select_word",
+          "fill_blank"
+        ],
+        "support": [
+          "shared_word_bank"
+        ],
+        "response_unit": "word",
+        "blank_turn": null,
+        "worked_example": false
+      },
+      "source_target_grammar": null,
+      "default_item_count_excluding_example": 4,
+      "source_ref": {
+        "file_name": "image(20261119-013052).png",
+        "library_file_id": "libfile_68c4c5c25d148191816af607a6fff39e",
+        "question": "2번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "각 문장에 빈칸 하나를 둔다.",
+        "활용을 요구하는 문법 문제로 바꾸지 않는다.",
+        "정답 삽입 후 조사와 띄어쓰기가 자연스러워야 한다."
+      ],
+      "answer_policy": "문항별 정답과 문맥 근거를 기록하고, 다른 보기의 가능성도 검토한다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    },
+    {
+      "template_id": "G7-DLG-A-LEMMA",
+      "version": "0.1.0",
+      "category_codes": [
+        "G7",
+        "G3"
+      ],
+      "name_ko": "기본형으로 질문 발화의 빈칸 완성",
+      "fixed": {
+        "presentation": "dialogue",
+        "operations": [
+          "inflect",
+          "fill_blank",
+          "use_dialogue_context"
+        ],
+        "support": [
+          "lemma_per_item"
+        ],
+        "response_unit": "word_or_phrase",
+        "blank_turn": "A",
+        "worked_example": true
+      },
+      "source_target_grammar": "GCOND_PURPOSE",
+      "default_item_count_excluding_example": 3,
+      "source_ref": {
+        "file_name": "image(20261119-013117).png",
+        "library_file_id": "libfile_c6dae4f041948191b7e6863d56bf4a9d",
+        "question": "1번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "A와 B의 두 발화를 유지한다.",
+        "빈칸은 A에 하나만 둔다.",
+        "B는 A의 질문에 자연스럽게 답해야 한다.",
+        "각 문항에 기본형을 제공한다."
+      ],
+      "answer_policy": "지정 문법에 맞는 정답·허용 답·완성 발화·해설을 별도로 저장한다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    },
+    {
+      "template_id": "G7-DLG-B-LEMMA",
+      "version": "0.1.0",
+      "category_codes": [
+        "G7",
+        "G3"
+      ],
+      "name_ko": "기본형으로 응답 발화의 빈칸 완성",
+      "fixed": {
+        "presentation": "dialogue",
+        "operations": [
+          "inflect",
+          "fill_blank",
+          "use_dialogue_context"
+        ],
+        "support": [
+          "lemma_per_item"
+        ],
+        "response_unit": "word_or_phrase",
+        "blank_turn": "B",
+        "worked_example": true
+      },
+      "source_target_grammar": "GCOND_SUFFICIENCY",
+      "default_item_count_excluding_example": 4,
+      "source_ref": {
+        "file_name": "image(20261119-013132).png",
+        "library_file_id": "libfile_90ae2de362908191a3d3aed3c7c3560b",
+        "question": "1번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "A와 B의 두 발화를 유지한다.",
+        "빈칸은 B에 하나만 둔다.",
+        "B는 A가 물은 방법·조건에 맞는 응답이어야 한다.",
+        "각 문항에 기본형을 제공한다."
+      ],
+      "answer_policy": "유일 답을 가정하지 않고 목표 문법과 문체 안에서 허용 답을 검토한다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    },
+    {
+      "template_id": "G9-TABLE-SENT",
+      "version": "0.1.0",
+      "category_codes": [
+        "G9"
+      ],
+      "name_ko": "정보표의 두 내용을 한 문장으로 구성",
+      "fixed": {
+        "presentation": "table",
+        "operations": [
+          "relate_information",
+          "compose_sentence"
+        ],
+        "support": [
+          "table"
+        ],
+        "response_unit": "sentence",
+        "blank_turn": null,
+        "worked_example": true
+      },
+      "source_target_grammar": "GCOND_PURPOSE",
+      "default_item_count_excluding_example": 3,
+      "source_ref": {
+        "file_name": "image(20261119-013117).png",
+        "library_file_id": "libfile_c6dae4f041948191b7e6863d56bf4a9d",
+        "question": "2번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "하고 싶은 일과 필요한 행동의 두 열을 유지한다.",
+        "이미 같은 행에 대응된 정보를 사용한다. 서로 뒤섞인 연결 문제 G5로 바꾸지 않는다.",
+        "문장 전체를 답하게 한다."
+      ],
+      "answer_policy": "정보 보존·목표 문법·문장 자연스러움을 평가한다. 대표 답만으로 다른 적절한 답을 배제하지 않는다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    },
+    {
+      "template_id": "G9-IMG-CUE-SENT",
+      "version": "0.1.0",
+      "category_codes": [
+        "G9",
+        "G3"
+      ],
+      "name_ko": "그림과 행동 표현으로 금지 문장 구성",
+      "fixed": {
+        "presentation": "image_panels",
+        "operations": [
+          "interpret_picture",
+          "inflect",
+          "compose_sentence"
+        ],
+        "support": [
+          "images",
+          "action_phrase_per_image",
+          "sentence_starter"
+        ],
+        "response_unit": "sentence",
+        "blank_turn": null,
+        "worked_example": true
+      },
+      "source_target_grammar": "GCOND_PROHIBITION",
+      "default_item_count_excluding_example": 3,
+      "source_ref": {
+        "file_name": "image(20261119-013152).png",
+        "library_file_id": "libfile_831818fe2e2c8191a33264434ad172a7",
+        "question": "2번"
+      },
+      "parameters": [
+        "target_grammar_id",
+        "level_profile_id",
+        "topic",
+        "item_count",
+        "allowed_vocabulary",
+        "register"
+      ],
+      "invariants": [
+        "그림과 행동 표현을 모두 제공한다.",
+        "공통 상황과 문장 시작 부분을 유지한다.",
+        "보기 한 개와 새 문항 세 개의 구분을 유지한다.",
+        "그림 없이 행동 이름만 제공한 버전은 별도 변형으로 표시한다."
+      ],
+      "answer_policy": "목표 문법·행동 내용·금지 의미·문체를 확인한다.",
+      "change_policy": {
+        "content_only": "문법 목표·구조·도움·응답 단위를 보존하고 소재·어휘·상황을 변경한다.",
+        "level_adapted": "레벨 프로필과 문법 카드의 호환성을 먼저 확인한다. 문법 목표를 바꿀 때는 별도 출제 요청으로 기록한다."
+      }
+    }
+  ]
+}

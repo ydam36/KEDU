@@ -1,0 +1,1418 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Korean formative report prototype v1.1",
+  "type": "object",
+  "properties": {
+    "report_version": {
+      "type": "string"
+    },
+    "is_demo": {
+      "type": "boolean"
+    },
+    "report_status": {
+      "type": "string"
+    },
+    "learner": {
+      "type": "object",
+      "properties": {
+        "learner_id": {
+          "type": "string"
+        },
+        "display_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "learner_id",
+        "display_name"
+      ],
+      "additionalProperties": false
+    },
+    "session": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "assessment_form_id": {
+          "type": "string"
+        },
+        "curriculum_stage": {
+          "type": "string"
+        },
+        "scope_label": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "rubric_id": {
+          "type": "string"
+        },
+        "source_catalog_version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "session_id",
+        "date",
+        "status",
+        "assessment_form_id",
+        "curriculum_stage",
+        "scope_label",
+        "purpose",
+        "rubric_id",
+        "source_catalog_version"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "overall_score": {
+          "type": "null"
+        },
+        "official_level": {
+          "type": "null"
+        },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "vocabulary": {
+              "type": "object",
+              "properties": {
+                "points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "max_points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "percent": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "scored_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pending_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unanswered_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "metric_label": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "partial_scoring",
+                    "illustrative_rubric_score",
+                    "demo_key_scored"
+                  ]
+                }
+              },
+              "required": [
+                "points",
+                "max_points",
+                "percent",
+                "item_count"
+              ],
+              "additionalProperties": false
+            },
+            "grammar": {
+              "type": "object",
+              "properties": {
+                "points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "max_points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "percent": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "scored_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pending_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unanswered_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "metric_label": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "partial_scoring",
+                    "illustrative_rubric_score",
+                    "demo_key_scored"
+                  ]
+                }
+              },
+              "required": [
+                "points",
+                "max_points",
+                "percent",
+                "item_count"
+              ],
+              "additionalProperties": false
+            },
+            "writing": {
+              "type": "object",
+              "properties": {
+                "points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "max_points": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "percent": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "scored_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "pending_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "unanswered_item_count": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "metric_label": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "partial_scoring",
+                    "illustrative_rubric_score",
+                    "demo_key_scored"
+                  ]
+                }
+              },
+              "required": [
+                "points",
+                "max_points",
+                "percent",
+                "item_count"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "vocabulary",
+            "grammar",
+            "writing"
+          ],
+          "additionalProperties": false
+        },
+        "message": {
+          "type": "string"
+        },
+        "evidence_note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "scope",
+        "overall_score",
+        "official_level",
+        "metrics",
+        "message",
+        "evidence_note"
+      ],
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attempt_id": {
+            "type": "string"
+          },
+          "item_id": {
+            "type": "string"
+          },
+          "phase": {
+            "enum": [
+              "independent_initial",
+              "assisted_retry",
+              "revision"
+            ]
+          },
+          "hint_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "response": {
+            "type": "string"
+          },
+          "domain": {
+            "enum": [
+              "vocabulary",
+              "grammar",
+              "writing"
+            ]
+          },
+          "type_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "target": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "max_points": {
+            "type": "number",
+            "minimum": 0
+          },
+          "source_chunk_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "points": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "status": {
+            "enum": [
+              "review_required",
+              "provisional_rubric_score",
+              "correct",
+              "incorrect",
+              "unanswered"
+            ]
+          },
+          "error_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "feedback": {
+            "type": "string"
+          },
+          "accepted_answers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rubric_scores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "enum": [
+                    "task",
+                    "organization",
+                    "language",
+                    "audience"
+                  ]
+                },
+                "points": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence_quotes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "missing_requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "max_points": {
+                  "const": 4
+                },
+                "error_codes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "points",
+                "evidence_quotes",
+                "missing_requirements",
+                "reason",
+                "label",
+                "max_points"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "review_status": {
+            "type": "string"
+          },
+          "scoring_mode": {
+            "enum": [
+              "exact",
+              "lemma",
+              "accept_list",
+              "rubric"
+            ]
+          },
+          "assessed_dimensions": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "meaning",
+                "form",
+                "register",
+                "task",
+                "organization",
+                "language",
+                "audience"
+              ]
+            },
+            "minItems": 1
+          },
+          "register": {
+            "type": "object"
+          },
+          "error_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dimension_results": {
+            "type": "object",
+            "properties": {
+              "meaning": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "form": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "target_usage": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "meaning": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "form": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "register": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "error_codes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "target",
+                "quote",
+                "meaning",
+                "form",
+                "register",
+                "error_codes"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "normalization_note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "attempt_id",
+          "item_id",
+          "phase",
+          "hint_count",
+          "response",
+          "domain",
+          "type_codes",
+          "target",
+          "prompt",
+          "max_points",
+          "source_chunk_ids",
+          "points",
+          "status",
+          "error_code",
+          "error_codes",
+          "dimension_results",
+          "feedback",
+          "accepted_answers",
+          "rubric_scores",
+          "review_status",
+          "scoring_mode",
+          "assessed_dimensions",
+          "register",
+          "target_usage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "practice_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attempt_id": {
+            "type": "string"
+          },
+          "item_id": {
+            "type": "string"
+          },
+          "phase": {
+            "enum": [
+              "independent_initial",
+              "assisted_retry",
+              "revision"
+            ]
+          },
+          "hint_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "response": {
+            "type": "string"
+          },
+          "domain": {
+            "enum": [
+              "vocabulary",
+              "grammar",
+              "writing"
+            ]
+          },
+          "type_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "target": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "max_points": {
+            "type": "number",
+            "minimum": 0
+          },
+          "source_chunk_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "points": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "status": {
+            "enum": [
+              "review_required",
+              "provisional_rubric_score",
+              "correct",
+              "incorrect",
+              "unanswered"
+            ]
+          },
+          "error_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "feedback": {
+            "type": "string"
+          },
+          "accepted_answers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rubric_scores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "enum": [
+                    "task",
+                    "organization",
+                    "language",
+                    "audience"
+                  ]
+                },
+                "points": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "evidence_quotes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "missing_requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "max_points": {
+                  "const": 4
+                },
+                "error_codes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "points",
+                "evidence_quotes",
+                "missing_requirements",
+                "reason",
+                "label",
+                "max_points"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "review_status": {
+            "type": "string"
+          },
+          "scoring_mode": {
+            "enum": [
+              "exact",
+              "lemma",
+              "accept_list",
+              "rubric"
+            ]
+          },
+          "assessed_dimensions": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "meaning",
+                "form",
+                "register",
+                "task",
+                "organization",
+                "language",
+                "audience"
+              ]
+            },
+            "minItems": 1
+          },
+          "register": {
+            "type": "object"
+          },
+          "error_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dimension_results": {
+            "type": "object",
+            "properties": {
+              "meaning": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "form": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "target_usage": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string"
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "meaning": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "form": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "register": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "error_codes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "target",
+                "quote",
+                "meaning",
+                "form",
+                "register",
+                "error_codes"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "normalization_note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "attempt_id",
+          "item_id",
+          "phase",
+          "hint_count",
+          "response",
+          "domain",
+          "type_codes",
+          "target",
+          "prompt",
+          "max_points",
+          "source_chunk_ids",
+          "points",
+          "status",
+          "error_code",
+          "error_codes",
+          "dimension_results",
+          "feedback",
+          "accepted_answers",
+          "rubric_scores",
+          "review_status",
+          "scoring_mode",
+          "assessed_dimensions",
+          "register",
+          "target_usage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "next_steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "evidence_attempt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_chunk_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "verification": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "title",
+          "action",
+          "evidence_attempt_ids",
+          "source_chunk_ids",
+          "verification",
+          "priority"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "objective_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "objective": {
+            "type": "string"
+          },
+          "domain": {
+            "enum": [
+              "vocabulary",
+              "grammar",
+              "writing"
+            ]
+          },
+          "source_chunk_id": {
+            "type": "string"
+          },
+          "target_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "assessed_target_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "item_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "correct": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "item_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "dimension_errors": {
+            "type": "object",
+            "properties": {
+              "meaning": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "form": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "required": [
+              "meaning",
+              "form"
+            ],
+            "additionalProperties": false
+          },
+          "error_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "writing_usage": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "coverage": {
+            "enum": [
+              "assessed",
+              "not_assessed"
+            ]
+          },
+          "rubric_points": {
+            "type": "number",
+            "minimum": 0
+          },
+          "rubric_max": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "objective",
+          "domain",
+          "source_chunk_id",
+          "item_ids",
+          "dimension_errors",
+          "error_codes",
+          "writing_usage",
+          "coverage"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "error_profile": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "dimension": {
+            "enum": [
+              "meaning",
+              "form",
+              "register",
+              "task"
+            ]
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "code",
+          "label",
+          "dimension",
+          "count",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "cumulative": {
+      "type": "object",
+      "properties": {
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "session_id": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "assessment_form_id": {
+                "type": "string"
+              },
+              "record_origin": {
+                "type": "string"
+              },
+              "source_attempts_available": {
+                "type": "boolean"
+              },
+              "metrics": {
+                "type": "object",
+                "properties": {
+                  "vocabulary": {
+                    "type": "object",
+                    "properties": {
+                      "points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "max_points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "percent": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "scored_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "pending_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "unanswered_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "metric_label": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "enum": [
+                          "partial_scoring",
+                          "illustrative_rubric_score",
+                          "demo_key_scored"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "points",
+                      "max_points",
+                      "percent",
+                      "item_count"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "grammar": {
+                    "type": "object",
+                    "properties": {
+                      "points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "max_points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "percent": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "scored_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "pending_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "unanswered_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "metric_label": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "enum": [
+                          "partial_scoring",
+                          "illustrative_rubric_score",
+                          "demo_key_scored"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "points",
+                      "max_points",
+                      "percent",
+                      "item_count"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "writing": {
+                    "type": "object",
+                    "properties": {
+                      "points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "max_points": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "percent": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "scored_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "pending_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "unanswered_item_count": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "metric_label": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "enum": [
+                          "partial_scoring",
+                          "illustrative_rubric_score",
+                          "demo_key_scored"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "points",
+                      "max_points",
+                      "percent",
+                      "item_count"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "vocabulary",
+                  "grammar",
+                  "writing"
+                ],
+                "additionalProperties": false
+              },
+              "condition": {
+                "type": "string"
+              },
+              "equating_evidence_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "session_id",
+              "date",
+              "assessment_form_id",
+              "record_origin",
+              "source_attempts_available",
+              "metrics",
+              "condition",
+              "equating_evidence_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "ability_comparison_allowed": {
+          "const": false
+        },
+        "ability_change": {
+          "type": "null"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "revision_note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "records",
+        "ability_comparison_allowed",
+        "ability_change",
+        "reason",
+        "revision_note"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "chunk_id": {
+            "type": "string"
+          },
+          "book_id": {
+            "type": "string"
+          },
+          "unit_id": {
+            "type": "string"
+          },
+          "unit_title": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "pdf_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "printed_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "content_summary": {
+            "type": "string"
+          },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "task_type_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "verification_method": {
+            "type": "string"
+          },
+          "verified_on": {
+            "type": "string"
+          },
+          "content_kind": {
+            "type": "string"
+          },
+          "teacher_approved": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "chunk_id",
+          "book_id",
+          "unit_id",
+          "domain",
+          "pdf_pages",
+          "printed_pages",
+          "content_summary",
+          "targets",
+          "teacher_approved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "audit": {
+      "type": "object",
+      "properties": {
+        "api_called": {
+          "type": "boolean"
+        },
+        "human_teacher_review_completed": {
+          "type": "boolean"
+        },
+        "generated_by": {
+          "type": "string"
+        },
+        "official_level_validation": {
+          "type": "boolean"
+        },
+        "numeric_aggregation": {
+          "type": "string"
+        },
+        "included_phases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded_from_initial_score": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "writing_score_origin": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prompt_version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "api_called",
+        "human_teacher_review_completed",
+        "generated_by",
+        "official_level_validation",
+        "numeric_aggregation",
+        "included_phases",
+        "excluded_from_initial_score",
+        "writing_score_origin",
+        "model_id",
+        "prompt_version"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "report_version",
+    "is_demo",
+    "report_status",
+    "learner",
+    "session",
+    "summary",
+    "details",
+    "practice_records",
+    "next_steps",
+    "objective_matrix",
+    "error_profile",
+    "cumulative",
+    "sources",
+    "audit"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "template_id": {
+      "enum": [
+        "G7-DLG-A-LEMMA",
+        "G7-DLG-B-LEMMA"
+      ]
+    },
+    "level_profile_id": {
+      "type": "string"
+    },
+    "target_grammar_id": {
+      "type": "string"
+    },
+    "student": {
+      "type": "object",
+      "properties": {
+        "instruction": {
+          "type": "string"
+        },
+        "worked_example": {
+          "type": "object",
+          "properties": {
+            "turns": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "enum": [
+                      "A",
+                      "B"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "speaker",
+                  "text"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "lemma": {
+              "type": "string"
+            },
+            "answer_surface": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "turns",
+            "lemma",
+            "answer_surface"
+          ],
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "item_id": {
+                "type": "string"
+              },
+              "turns": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "speaker": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B"
+                      ]
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "speaker",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "cue": {
+                "type": "object",
+                "properties": {
+                  "lemma": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "lemma"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "item_id",
+              "turns",
+              "cue"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "instruction",
+        "worked_example",
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "teacher": {
+      "type": "object",
+      "properties": {
+        "answers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "item_id": {
+                "type": "string"
+              },
+              "canonical_answer": {
+                "type": "string"
+              },
+              "accepted_answers": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "completed_turn": {
+                "type": "string"
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "item_id",
+              "canonical_answer",
+              "accepted_answers",
+              "completed_turn",
+              "explanation"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "review_status": {
+          "enum": [
+            "needs_review",
+            "teacher_approved"
+          ]
+        }
+      },
+      "required": [
+        "answers",
+        "review_status"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "template_id",
+    "level_profile_id",
+    "target_grammar_id",
+    "student",
+    "teacher"
+  ],
+  "additionalProperties": false
+}

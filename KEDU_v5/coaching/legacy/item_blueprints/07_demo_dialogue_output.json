@@ -1,0 +1,105 @@
+{
+  "schema_version": "0.1.0",
+  "template_id": "G7-DLG-A-LEMMA",
+  "level_profile_id": "DEMO_TRAVEL_V1",
+  "target_grammar_id": "GCOND_PURPOSE",
+  "student": {
+    "instruction": "<보기>와 같이 ‘-(으)려면’을 사용하여 대화를 완성하세요.",
+    "worked_example": {
+      "turns": [
+        {
+          "speaker": "A",
+          "text": "제주도에 가려면 무엇을 준비해야 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "먼저 비행기 표를 사세요."
+        }
+      ],
+      "lemma": "가다",
+      "answer_surface": "가려면"
+    },
+    "items": [
+      {
+        "item_id": "item_1",
+        "turns": [
+          {
+            "speaker": "A",
+            "text": "기차표를 {{blank}} 어떻게 해야 해요?"
+          },
+          {
+            "speaker": "B",
+            "text": "역에 가거나 인터넷에서 살 수 있어요."
+          }
+        ],
+        "cue": {
+          "lemma": "사다"
+        }
+      },
+      {
+        "item_id": "item_2",
+        "turns": [
+          {
+            "speaker": "A",
+            "text": "바다를 {{blank}} 어디에 가야 해요?"
+          },
+          {
+            "speaker": "B",
+            "text": "이 버스를 타고 해변에 가세요."
+          }
+        ],
+        "cue": {
+          "lemma": "보다"
+        }
+      },
+      {
+        "item_id": "item_3",
+        "turns": [
+          {
+            "speaker": "A",
+            "text": "자전거를 {{blank}} 어디에 가야 해요?"
+          },
+          {
+            "speaker": "B",
+            "text": "역 앞에 있는 가게에 가세요."
+          }
+        ],
+        "cue": {
+          "lemma": "빌리다"
+        }
+      }
+    ]
+  },
+  "teacher": {
+    "answers": [
+      {
+        "item_id": "item_1",
+        "canonical_answer": "사려면",
+        "accepted_answers": [
+          "사려면"
+        ],
+        "completed_turn": "기차표를 사려면 어떻게 해야 해요?",
+        "explanation": "제시된 사다에 목표 문법을 적용하면 사려면이 된다. 뒤 발화가 그 일을 하기 위한 방법이나 장소를 제시한다."
+      },
+      {
+        "item_id": "item_2",
+        "canonical_answer": "보려면",
+        "accepted_answers": [
+          "보려면"
+        ],
+        "completed_turn": "바다를 보려면 어디에 가야 해요?",
+        "explanation": "제시된 보다에 목표 문법을 적용하면 보려면이 된다. 뒤 발화가 그 일을 하기 위한 방법이나 장소를 제시한다."
+      },
+      {
+        "item_id": "item_3",
+        "canonical_answer": "빌리려면",
+        "accepted_answers": [
+          "빌리려면"
+        ],
+        "completed_turn": "자전거를 빌리려면 어디에 가야 해요?",
+        "explanation": "제시된 빌리다에 목표 문법을 적용하면 빌리려면이 된다. 뒤 발화가 그 일을 하기 위한 방법이나 장소를 제시한다."
+      }
+    ],
+    "review_status": "needs_review"
+  }
+}

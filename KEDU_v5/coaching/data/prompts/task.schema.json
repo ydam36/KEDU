@@ -1,0 +1,165 @@
+{
+  "$defs": {
+    "Goal": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "domain": {
+          "enum": [
+            "vocabulary",
+            "grammar",
+            "writing"
+          ],
+          "title": "Domain",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "domain",
+        "label",
+        "description"
+      ],
+      "title": "Goal",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "version": {
+      "default": "1",
+      "title": "Version",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "instruction": {
+      "title": "Instruction",
+      "type": "string"
+    },
+    "genre": {
+      "enum": [
+        "personal_plan",
+        "argumentative",
+        "free",
+        "textbook"
+      ],
+      "title": "Genre",
+      "type": "string"
+    },
+    "learner_level": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Learner Level"
+    },
+    "targets": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Targets",
+      "type": "array"
+    },
+    "goals": {
+      "items": {
+        "$ref": "#/$defs/Goal"
+      },
+      "title": "Goals",
+      "type": "array"
+    },
+    "min_sentences": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Min Sentences"
+    },
+    "max_sentences": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Max Sentences"
+    },
+    "length_policy": {
+      "default": "unspecified",
+      "enum": [
+        "guidance",
+        "criterion",
+        "unspecified",
+        "original_task_text"
+      ],
+      "title": "Length Policy",
+      "type": "string"
+    },
+    "length_declared_in_instruction": {
+      "default": false,
+      "title": "Length Declared In Instruction",
+      "type": "boolean"
+    },
+    "source_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Ids",
+      "type": "array"
+    },
+    "rubric_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rubric Id"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "instruction",
+    "genre"
+  ],
+  "title": "Task",
+  "type": "object"
+}

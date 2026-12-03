@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Report narrative only",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "details",
+    "history_note",
+    "next_steps"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "history_note": {
+      "type": "string"
+    },
+    "details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "domain",
+          "text",
+          "evidence_attempt_ids"
+        ],
+        "properties": {
+          "domain": {
+            "enum": [
+              "vocabulary",
+              "grammar",
+              "writing"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "evidence_attempt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "error_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "next_steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "evidence_attempt_ids",
+          "source_chunk_ids"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "evidence_attempt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "source_chunk_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "objective_notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "objective",
+          "text",
+          "evidence_attempt_ids"
+        ],
+        "properties": {
+          "objective": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "evidence_attempt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "not_assessed": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

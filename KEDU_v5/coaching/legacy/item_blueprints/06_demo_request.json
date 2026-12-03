@@ -1,0 +1,51 @@
+{
+  "request_id": "DEMO_001",
+  "template_id": "G7-DLG-A-LEMMA",
+  "template_version": "0.1.0",
+  "level_profile_id": "DEMO_TRAVEL_V1",
+  "target_grammar_id": "GCOND_PURPOSE",
+  "topic": "여행",
+  "item_count": 3,
+  "change_mode": "content_only",
+  "mode": "demo",
+  "avoid_source_topics": [
+    "유리창 닦기",
+    "학교 도서관 책 빌리기",
+    "스트레스 풀기"
+  ],
+  "output_contract": "05_dialogue_output.schema.json",
+  "level_profile": {
+    "profile_id": "DEMO_TRAVEL_V1",
+    "status": "illustrative_only",
+    "curriculum_id": "PROJECT_DEMO",
+    "level_label": "공식 등급 미지정 데모",
+    "teacher_approved": false,
+    "introduced_grammar_ids": [
+      "GCOND_PURPOSE"
+    ],
+    "allowed_vocabulary_lemmas": [
+      "가다",
+      "사다",
+      "보다",
+      "빌리다",
+      "준비하다",
+      "타다",
+      "표",
+      "기차표",
+      "비행기",
+      "기차",
+      "바다",
+      "해변",
+      "자전거",
+      "역",
+      "가게",
+      "버스",
+      "인터넷",
+      "앞",
+      "제주도"
+    ],
+    "vocabulary_coverage": "목표·내용 어휘 예시 목록. 조사·기능어까지 포함하는 완전 목록이 아니다.",
+    "register": "해요체",
+    "sentence_max_eojeol": 18
+  }
+}

@@ -1,0 +1,2391 @@
+[
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "동아리",
+    "meaning": "club",
+    "example": "우리 동아리는 한국 전통 노래를 배우는 동아리예요.",
+    "interpretation": "Our club learns traditional Korean songs."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "동창",
+    "meaning": "former classmate",
+    "example": "초등학교 동창을 만나서 함께 밥을 먹었어요.",
+    "interpretation": "I met an elementary school classmate and we ate together."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "동창회",
+    "meaning": "school reunion",
+    "example": "고등학교 동창회에서 오랜만에 선생님을 만났어요.",
+    "interpretation": "I saw my teacher for the first time in ages at my high school reunion."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "동호회",
+    "meaning": "hobby club",
+    "example": "요즘 주말마다 스키 동호회 사람들과 스키를 타요.",
+    "interpretation": "These days I ski with members of my ski club every weekend."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "송별회",
+    "meaning": "farewell party",
+    "example": "다음 달에 고향에 돌아가는 친구에게 송별회를 해 줬어요.",
+    "interpretation": "We held a farewell party for a friend who is going home next month."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "신입",
+    "meaning": "new member",
+    "example": "이번에 새로 들어온 신입 회원은 모두 2명입니다.",
+    "interpretation": "Two new members joined this time."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "환영회",
+    "meaning": "welcome party",
+    "example": "기숙사에 새로 들어오는 친구들에게 환영회를 해 주려고 해요.",
+    "interpretation": "We're planning a welcome party for the new students in the dorm."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "회장",
+    "meaning": "chairperson; president",
+    "example": "우리는 동창회 회장으로 정우를 뽑았어요.",
+    "interpretation": "We elected Jeongu president of our alumni association."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "가입(하다)",
+    "meaning": "membership; to join",
+    "example": "이 모임에 가입을 하려면 어떻게 해야 해요?",
+    "interpretation": "What do I need to do to join this group?"
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "각자",
+    "meaning": "each person; individually",
+    "example": "내일 점심 식사는 각자 준비해서 오세요.",
+    "interpretation": "Please bring your own lunch tomorrow."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "게시판",
+    "meaning": "bulletin board",
+    "example": "기숙사 선생님이 게시판에 기숙사 규칙을 붙였어요.",
+    "interpretation": "The dorm supervisor posted the dorm rules on the bulletin board."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "공지(하다)",
+    "meaning": "notice; to announce",
+    "example": "선생님께서 시험 일정을 공지해 주셨어요.",
+    "interpretation": "Our teacher announced the exam schedule."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "그룹",
+    "meaning": "group",
+    "example": "2학년 그룹이 먼저 출발하면 우리 3학년 그룹이 따라 가겠습니다.",
+    "interpretation": "When the second-year group sets off, our third-year group will follow."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "명단",
+    "meaning": "list of names",
+    "example": "동아리 회원 명단에서 자신의 이름을 확인하세요.",
+    "interpretation": "Check your name on the club membership list."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "모이다",
+    "meaning": "to gather",
+    "example": "축구하고 싶은 사람들은 토요일 10시까지 운동장에 모이세요.",
+    "interpretation": "If you want to play soccer, meet on the field by ten on Saturday."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "모집(하다)",
+    "meaning": "recruitment; to recruit",
+    "example": "보통 3월에 동아리 신입 회원을 모집해요.",
+    "interpretation": "We usually recruit new club members in March."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "목록",
+    "meaning": "list",
+    "example": "장을 보기 전에 사고 싶은 물건의 목록을 적었어요.",
+    "interpretation": "Before shopping, I made a list of things I wanted to buy."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "신청서",
+    "meaning": "application form",
+    "example": "동아리에 들어오고 싶은 분은 신청서에 이름과 연락처를 써 주세요.",
+    "interpretation": "If you'd like to join the club, write your name and contact details on the application form."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "정기적",
+    "meaning": "regular; periodic",
+    "example": "우리 동아리는 한 달에 한 번 정기적으로 모임을 해요.",
+    "interpretation": "Our club meets regularly once a month."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "활동",
+    "meaning": "activity",
+    "example": "앞으로 동호회 활동에 열심히 참여해 주세요.",
+    "interpretation": "Please take an active part in club activities from now on."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "vocab": "회비",
+    "meaning": "membership fee",
+    "example": "우리 모임의 회비는 30,000원입니다.",
+    "interpretation": "Our group's membership fee is 30,000 won."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "grammar": "-으려면",
+    "meaning": "If you intend or want to do something; introduces a condition required for that intention.",
+    "forms": [
+      {
+        "form": "-려면",
+        "example": "명동에 가려면 몇 번 버스를 타야 해요?",
+        "interpretation": "Which bus should I take to get to Myeongdong?"
+      },
+      {
+        "form": "-으려면",
+        "example": "수업 시간에 지각하지 않으려면 7시에 일어나야 해요.",
+        "interpretation": "You need to get up at seven to avoid being late for class."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "grammar": "-으면 되다 / 안 되다",
+    "meaning": "An action or condition is sufficient with -으면 되다; it is prohibited or restricted with -으면 안 되다.",
+    "forms": [
+      {
+        "form": "-면 되다",
+        "example": "숙제는 이메일로 보내면 돼요.",
+        "interpretation": "You can send your homework by email."
+      },
+      {
+        "form": "-면 되다",
+        "example": "쓰레기는 저쪽에 있는 쓰레기장에 버리시면 됩니다.",
+        "interpretation": "You can dispose of your trash in the garbage area over there."
+      },
+      {
+        "form": "-으면 안 되다",
+        "example": "약속 시간에 늦으면 안 돼요.",
+        "interpretation": "You must not be late for your appointment."
+      },
+      {
+        "form": "-면 안 되다",
+        "example": "여기는 공부를 하는 곳이니까 떠들면 안 됩니다.",
+        "interpretation": "This is a place for studying, so you must not make noise."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "grammar": "으로부터",
+    "meaning": "From; marks the origin or starting point of an action or event.",
+    "forms": [
+      {
+        "form": "-로부터",
+        "example": "언니로부터 생일 축하 메시지를 받았어요.",
+        "interpretation": "I received a birthday message from my older sister."
+      },
+      {
+        "form": "-로부터",
+        "example": "사무실로부터 급한 전화가 왔습니다.",
+        "interpretation": "I received an urgent call from the office."
+      },
+      {
+        "form": "-으로부터",
+        "example": "지금으로부터 삼 년 전에 한국어를 배우기 시작했어요.",
+        "interpretation": "I started learning Korean three years ago."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "section": "listening",
+    "sentence": "가: 이번 신입 회원 환영회에서는 무엇을 할까요?\n나: 회원들이 같이 밥을 먹으면서 소개도 하고 이야기도 하면 좋을 것 같아요.\n가: 모두가 함께 모이려면 장소가 커야 돼요.\n나: 그럼, 동아리방이 좋겠네요.\n가: 각자 먹을 음식을 준비해서 동아리방에서 함께 식사를 하는 것으로 합시다.\n나: 그럼, 공지는 제가 할게요. 모두에게 메시지를 보내면 되겠지요?\n가: 네. 그러면 제가 조금 더 자세한 계획을 세워 볼게요.",
+    "meaning": "A: What should we do at the welcome party for new members?\nB: I think it would be nice for the members to introduce themselves and talk while eating together.\nA: We need a large space for everyone to gather.\nB: Then the clubroom would be good.\nA: Let us each bring food and eat together in the clubroom.\nB: Then I will make the announcement. I can send everyone a message, right?\nA: Yes. Then I will work out a more detailed plan."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "section": "speaking",
+    "sentence": "가: 쯔엉 씨, 주말에 주로 뭐 해요?\n나: 저요? 그냥 집에서 쉬어요.\n가: 그래요? 혹시 요리하는 거 좋아해요?\n나: 네. 좋아하지만 잘하지는 못해요. 왜요?\n가: 제가 얼마 전에 친구들과 모임을 만들었어요. 주말마다 친구들과 함께 한국 요리를 만들어요. 정말 재미있어요. 관심 있으면 한번 와 볼래요?\n나: 와, 재미있겠네요. 저는 한국 음식은 만들어 본 적이 없어요. 모임에 참여하려면 무엇을 준비해야 해요?\n가: 준비물은 따로 없어요. 매주 토요일 오전 10시에 모임 장소로 오면 돼요.",
+    "meaning": "A: Tzuong, what do you usually do on weekends?\nB: Me? I just rest at home.\nA: Really? Do you happen to like cooking?\nB: Yes. I like it, but I am not very good at it. Why?\nA: I recently started a group with some friends. We make Korean dishes together every weekend. It is really fun. If you are interested, would you like to come sometime?\nB: Wow, that sounds fun. I have never made Korean food. What should I prepare to join the group?\nA: You do not need to bring anything. Just come to our meeting place at 10 a.m. every Saturday."
+  },
+  {
+    "level": "3A",
+    "unit": 1,
+    "section": "writing",
+    "sentence": "마라톤 동호회 회원님들께\n안녕하세요? 회장 김대한입니다.\n이번 주 금요일 저녁 6시에 모임을 하려고 합니다.\n모임 장소는 세종빌딩 1층에 있는 한아름식당입니다.\n이번 모임에 참여하시려면 답장을 보내 주세요.\n회비는 20,000원입니다. 그날 저에게 직접 주시면 됩니다.\n그럼, 모임에서 뵙겠습니다.",
+    "meaning": "Dear members of the marathon club,\nHello. This is Kim Daehan, the club president.\nWe plan to hold a gathering this Friday at 6 p.m.\nThe venue is Hanareum Restaurant on the first floor of the Sejong Building.\nPlease reply if you would like to attend.\nThe fee is 20,000 won. You can pay me directly that day.\nI look forward to seeing you at the gathering."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "결혼(하다)",
+    "meaning": "marriage; to get married",
+    "example": "대한 씨와 미카 씨는 3년 전에 결혼했어요.",
+    "interpretation": "Daehan and Mika got married three years ago."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "만남",
+    "meaning": "meeting; encounter",
+    "example": "저는 리사와의 첫 만남을 잊을 수 없어요.",
+    "interpretation": "I'll never forget my first meeting with Lisa."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "반하다",
+    "meaning": "to fall for someone",
+    "example": "후안 씨를 보고 첫눈에 반했어요.",
+    "interpretation": "I fell for Juan at first sight."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "소개팅",
+    "meaning": "blind date",
+    "example": "저는 소개팅에서 지금의 여자 친구를 만났어요.",
+    "interpretation": "I met my current girlfriend on a blind date."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "연인",
+    "meaning": "romantic partners",
+    "example": "남산은 연인들이 데이트를 하는 장소로 유명해요.",
+    "interpretation": "Namsan is a popular place for couples to go on dates."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "우연히",
+    "meaning": "by chance",
+    "example": "어제 친구를 우연히 기차역에서 만났어요.",
+    "interpretation": "Yesterday I ran into a friend at the train station."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "인상",
+    "meaning": "impression",
+    "example": "회사 동료들에게 좋은 인상을 남기고 싶어요.",
+    "interpretation": "I want to make a good impression on my coworkers."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "첫인상",
+    "meaning": "first impression",
+    "example": "그 사람은 첫인상이 좋아서 더 만나 보려고 해요.",
+    "interpretation": "That person made a good first impression, so I'd like to see them again."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "고백(하다)",
+    "meaning": "confession; to confess",
+    "example": "친구에게 제가 실수한 것을 고백했어요.",
+    "interpretation": "I admitted my mistake to my friend."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "고생(하다)",
+    "meaning": "hardship; to go through difficulties",
+    "example": "우리 부모님께서는 젊었을 때 고생을 많이 하셨어요.",
+    "interpretation": "My parents went through a lot when they were young."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "기념(하다)",
+    "meaning": "commemoration; to celebrate",
+    "example": "결혼 10주년 기념으로 여행을 다녀왔어요.",
+    "interpretation": "We went on a trip to celebrate our tenth wedding anniversary."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "담기다",
+    "meaning": "to be contained in",
+    "example": "추억이 담긴 물건은 버리기가 어려워요.",
+    "interpretation": "It's hard to throw away things that hold memories."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "떠오르다",
+    "meaning": "to come to mind",
+    "example": "오랜만에 학교에 오니까 고등학교 때 추억들이 떠오르네요.",
+    "interpretation": "Being back at school after so long brings back memories of high school."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "똑똑히",
+    "meaning": "clearly; distinctly",
+    "example": "저는 그 말을 아직도 똑똑히 기억하고 있어요.",
+    "interpretation": "I still remember those words clearly."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "소중하다",
+    "meaning": "to be precious",
+    "example": "이 사진에는 우리 가족의 소중한 기억이 담겨 있어요.",
+    "interpretation": "This photo holds a precious memory for our family."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "순간",
+    "meaning": "moment",
+    "example": "우리 팀이 홈런을 치는 순간 함께 응원하는 사람들이 기뻐서 박수를 쳤어요.",
+    "interpretation": "The moment our team hit a home run, the people cheering with me clapped with joy."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "영원히",
+    "meaning": "forever",
+    "example": "우리의 아름다운 추억을 영원히 기억할게요.",
+    "interpretation": "I'll remember our beautiful memories forever."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "우정",
+    "meaning": "friendship",
+    "example": "친구들과의 우정은 무엇보다도 소중한 거예요.",
+    "interpretation": "My friendships are more precious than anything else."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "인생",
+    "meaning": "life",
+    "example": "나는 행복한 인생을 살고 싶어요.",
+    "interpretation": "I want to live a happy life."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "vocab": "추억",
+    "meaning": "memory",
+    "example": "지나간 모든 순간은 아름다운 추억이 되는 것 같아요.",
+    "interpretation": "I think every moment becomes a beautiful memory once it has passed."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "grammar": "-어도",
+    "meaning": "Even if; even though; the following situation holds regardless of the preceding condition.",
+    "forms": [
+      {
+        "form": "-아도",
+        "example": "후안 씨는 키가 작아도 농구를 잘해요.",
+        "interpretation": "Juan is good at basketball even though he is short."
+      },
+      {
+        "form": "-어도",
+        "example": "책을 여러 번 읽어도 이해가 안 돼요.",
+        "interpretation": "I cannot understand the book even after reading it several times."
+      },
+      {
+        "form": "-라도",
+        "example": "제가 아무리 매운 것을 잘 먹는 사람이라도 이것은 못 먹겠어요.",
+        "interpretation": "Even though I can handle very spicy food, I do not think I can eat this."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "grammar": "-잖아(요)",
+    "meaning": "Reminds the listener of a known fact or checks or corrects their understanding.",
+    "forms": [
+      {
+        "form": "-잖아",
+        "example": "가: 우리 명동에 버스를 타고 갈까?\n나: 이 시간에는 길이 많이 막히잖아. 지하철을 타는 게 좋겠어.",
+        "interpretation": "A: Shall we take a bus to Myeongdong?\nB: You know the traffic is heavy at this time. We should take the subway."
+      },
+      {
+        "form": "-잖아요",
+        "example": "가: 오늘도 도서관에 가서 공부할 거예요?\n나: 네. 다음 주에 시험이 있잖아요.",
+        "interpretation": "A: Are you going to study at the library again today?\nB: Yes. You know we have an exam next week."
+      },
+      {
+        "form": "-잖아요",
+        "example": "가: 우와. 공원에 사람이 정말 많은 것 같아요.\n나: 오늘은 주말이잖아요. 놀러 나왔겠죠.",
+        "interpretation": "A: Wow. There seem to be so many people in the park.\nB: It is the weekend, you know. They must have come out to have fun."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "grammar": "-고 싶어 하다",
+    "meaning": "Describes what someone other than the speaker wants to do.",
+    "forms": [
+      {
+        "form": "-고 싶어 하다",
+        "example": "사비나 씨는 한국 전통문화를 체험하고 싶어 해요.",
+        "interpretation": "Sabina wants to experience traditional Korean culture."
+      },
+      {
+        "form": "-고 싶어 하다",
+        "example": "대한 씨가 야구를 보고 싶어 해서 야구장에 같이 갈 거예요.",
+        "interpretation": "Daehan wants to watch baseball, so we are going to the ballpark together."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "section": "listening",
+    "sentence": "가: 엄마, 아빠를 어떻게 만났어요? 첫인상은 어땠어요?\n나: 우리는 소개팅에서 만났어. 너희 아빠가 재미는 없어도 인상이 참 좋았어. 그래서 내가 먼저 반했지.\n가: 네? 엄마가 아빠한테 먼저 반했어요? 왜요?\n나: 너희 아빠가 말을 많이 하지 않는 사람이잖아. 그런데 그날 나한테 잘 보이려고 열심히 이야기를 하는 거야. 재미는 없었지만 엄마는 그 모습이 참 귀여웠어.\n가: 그럼 결혼 이야기는 누가 먼저 했어요?\n나: 엄마가 먼저 했지. 내가 먼저 반했잖아. 물론 아빠도 나랑 결혼하고 싶어 했고.",
+    "meaning": "A: Mom, how did you meet Dad? What was your first impression?\nB: We met on a blind date. Your dad was not very entertaining, but he made a very good impression. So I fell for him first.\nA: What? You fell for Dad first? Why?\nB: You know your dad is not very talkative. But that day he tried hard to keep talking to impress me. He was not very entertaining, but I found him really cute.\nA: Then who brought up marriage first?\nB: I did. I was the one who fell in love first, remember. Of course, your dad wanted to marry me too."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "section": "speaking",
+    "sentence": "가: 이건 뭐예요? 오래된 휴대 전화네요.\n나: 네. 이건 제가 중학교 때 산 휴대 전화예요.\n가: 아, 그래요? 그런데 이건 왜 가지고 있어요? 너무 오래돼서 지금 쓸 수도 없잖아요.\n나: 네. 하지만 중학교 때 추억이 가득 담긴 물건이어서 가지고 있어요. 볼 때마다 중학교 때 친구들 생각이 나요.\n가: 맞아요. 그렇게 소중한 것은 쓸 수 없어도 가지고 있게 되는 거 같아요.",
+    "meaning": "A: What is this? It is an old mobile phone.\nB: Yes. I bought this phone when I was in middle school.\nA: Oh, really? But why do you still have it? It is too old to use now, you know.\nB: Yes. But I keep it because it is full of memories from middle school. Whenever I see it, I think of my middle school friends.\nA: That is true. I think we end up keeping precious things like that even when we can no longer use them."
+  },
+  {
+    "level": "3A",
+    "unit": 2,
+    "section": "writing",
+    "sentence": "저는 지난 여름 방학에 친구들과 봉사 활동을 했습니다.\n6살 정도의 어린 아이들의 공부를 도와주고 함께 놀아 주었습니다.\n처음에는 조금 힘들었지만 시간이 지나면서 아이들과 함께 있는 시간이 즐거웠습니다.\n방학이 끝나도 봉사 활동을 한 날의 기억이 계속 떠올랐습니다.\n친구들도 아이들을 다시 만나고 싶어 해서 우리는 겨울 방학에 다시 가기로 했습니다.\n벌써부터 겨울 방학이 기대됩니다.",
+    "meaning": "Last summer vacation, I did volunteer work with my friends.\nWe helped young children around six years old with their studies and played with them.\nIt was a little difficult at first, but as time passed, I began to enjoy being with the children.\nEven after the vacation ended, I kept remembering the days we volunteered.\nMy friends also wanted to see the children again, so we decided to return during winter vacation.\nI am already looking forward to winter vacation."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "규칙적",
+    "meaning": "regular",
+    "example": "앞으로는 좀 더 규칙적으로 생활을 하려고 합니다.",
+    "interpretation": "From now on I plan to follow a more regular routine."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "미루다",
+    "meaning": "to put off",
+    "example": "일을 나중으로 미루는 버릇은 고치는 것이 좋습니다.",
+    "interpretation": "It's a good idea to break the habit of putting things off."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "세우다",
+    "meaning": "to make a plan",
+    "example": "후안 씨는 자신이 세운 계획을 잘 지켜요.",
+    "interpretation": "Juan is good at sticking to the plans he makes."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "예정",
+    "meaning": "plan; schedule",
+    "example": "다음 달에 휴가를 떠날 예정이에요.",
+    "interpretation": "I'm planning to go on vacation next month."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "짜다",
+    "meaning": "to draw up a plan",
+    "example": "휴가 계획은 다 짰어요?",
+    "interpretation": "Have you finished planning your vacation?"
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "기대(하다/되다)",
+    "meaning": "expectation; to look forward to",
+    "example": "이번 시험의 결과가 정말 기대돼요.",
+    "interpretation": "I'm really looking forward to getting the results of this exam."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "기도(하다)",
+    "meaning": "prayer; to pray",
+    "example": "친구가 하루 빨리 병이 낫기를 신에게 기도했어요.",
+    "interpretation": "I prayed to God that my friend would get well as soon as possible."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "목적",
+    "meaning": "purpose",
+    "example": "이 일을 하는 목적이 뭐예요?",
+    "interpretation": "What's the purpose of doing this?"
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "목표",
+    "meaning": "goal",
+    "example": "목표를 높게 세우는 일은 중요해요.",
+    "interpretation": "It's important to set ambitious goals."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "바라다",
+    "meaning": "to hope",
+    "example": "바라는 것이 모두 이루어졌으면 좋겠네요.",
+    "interpretation": "I hope all your wishes come true."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "바람",
+    "meaning": "wish; hope",
+    "example": "가족들과 행복하게 사는 것이 저의 가장 큰 바람입니다.",
+    "interpretation": "My greatest wish is to live happily with my family."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "빌다",
+    "meaning": "to wish; to pray",
+    "example": "올해에는 모두가 건강하시기를 빌어요.",
+    "interpretation": "I wish everyone good health this year."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "소원",
+    "meaning": "wish",
+    "example": "배를 타고 여행을 하는 것이 제 소원이에요.",
+    "interpretation": "My wish is to travel by boat."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "이루다",
+    "meaning": "to achieve",
+    "example": "꿈을 이루려면 그에 맞는 노력을 해야 해요.",
+    "interpretation": "To achieve your dream, you need to put in the effort it takes."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "이루어지다",
+    "meaning": "to come true",
+    "example": "어려워도 계속 노력하면 소원이 이루어질 거예요.",
+    "interpretation": "If you keep trying even when it's difficult, your wish will come true."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "장래",
+    "meaning": "future",
+    "example": "그 학생의 장래가 기대됩니다.",
+    "interpretation": "I look forward to seeing what that student will achieve."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "취직(하다/되다)",
+    "meaning": "employment; to get a job",
+    "example": "이번에는 꼭 취직을 하면 좋겠습니다.",
+    "interpretation": "I really hope I get a job this time."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "후회(하다)",
+    "meaning": "regret; to regret",
+    "example": "나중에 후회하고 싶지 않아서 열심히 노력하고 있어요.",
+    "interpretation": "I'm working hard because I don't want to have regrets later."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "vocab": "희망",
+    "meaning": "hope",
+    "example": "어려운 상황에서는 희망을 잃지 않는 용기가 필요해요.",
+    "interpretation": "In difficult times, it takes courage to hold on to hope."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "grammar": "-으나",
+    "meaning": "But; although; connects contrasting statements.",
+    "forms": [
+      {
+        "form": "-으나",
+        "example": "라면은 맛있으나 건강에는 별로 좋지 않습니다.",
+        "interpretation": "Instant noodles are tasty but not very good for your health."
+      },
+      {
+        "form": "-나",
+        "example": "이 가게의 물건은 가격은 싸나 질이 안 좋습니다.",
+        "interpretation": "The goods in this store are inexpensive but poor in quality."
+      },
+      {
+        "form": "-이나",
+        "example": "저는 직장인이나 동생은 아직 학생입니다.",
+        "interpretation": "I am employed, but my younger sibling is still a student."
+      },
+      {
+        "form": "-으나",
+        "example": "어제 친구를 만났으나 같이 밥을 먹지는 않았습니다.",
+        "interpretation": "I met a friend yesterday, but we did not eat together."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "grammar": "-어야",
+    "meaning": "Only if; the preceding condition is necessary for the following outcome.",
+    "forms": [
+      {
+        "form": "-아야",
+        "example": "도서관에 일찍 가야 좋은 자리를 잡을 수 있어요.",
+        "interpretation": "You need to get to the library early to get a good seat."
+      },
+      {
+        "form": "-어야",
+        "example": "아침을 먹어야 수업 시간에 열심히 공부할 수 있어요.",
+        "interpretation": "You need to eat breakfast to study hard in class."
+      },
+      {
+        "form": "-해야",
+        "example": "열심히 노력해야 목표를 이룰 수 있어요.",
+        "interpretation": "You must work hard to achieve your goal."
+      },
+      {
+        "form": "-이어야",
+        "example": "이 놀이 기구는 키가 130cm 이상이어야 탈 수 있어요.",
+        "interpretation": "You must be at least 130 cm tall to go on this ride."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "grammar": "뿐",
+    "meaning": "Only; nothing or no one other than the attached noun.",
+    "forms": [
+      {
+        "form": "-뿐",
+        "example": "정우는 일은 안 하고 휴가 갈 생각뿐이다.",
+        "interpretation": "Jeongu does no work and thinks only about going on vacation."
+      },
+      {
+        "form": "-뿐",
+        "example": "이 식당은 메뉴가 한 가지뿐이지만 음식이 아주 맛있어요.",
+        "interpretation": "This restaurant has only one dish, but it is very delicious."
+      },
+      {
+        "form": "-뿐",
+        "example": "이 배우는 연기뿐 아니고 노래도 잘해요.",
+        "interpretation": "This actor is good at singing as well as acting."
+      },
+      {
+        "form": "-뿐만 아니라",
+        "example": "지수의 대학교 합격 소식을 듣고 가족뿐만 아니라 친구들도 기뻐했어요.",
+        "interpretation": "When they heard that Jisu had been accepted to university, her friends were happy as well as her family."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "section": "listening",
+    "sentence": "가: 샤오위. 민국 씨랑 결혼 계획 있어?\n나: 아직은 없어. 몇 년 뒤에 할 생각이야.\n가: 왜?\n나: 지금은 대학원을 다니고 있으니까 몇 년 뒤에 졸업을 해야 결혼할 수 있을 것 같아. 나뿐만 아니라 민국 씨도 몇 년 뒤에 결혼을 하고 싶어 해. 취직을 먼저 해야 해서.\n가: 그렇구나. 둘 다 바라는 것이 이루어져서 결혼도 빨리 할 수 있게 되면 좋겠네.\n나: 고마워.",
+    "meaning": "A: Xiaoyu, do you have plans to marry Minguk?\nB: Not yet. We are thinking of doing it in a few years.\nA: Why?\nB: I am in graduate school now, so I think I will be able to get married after I graduate in a few years. Minguk also wants to wait a few years because he needs to get a job first.\nA: I see. I hope both of you achieve what you want and can get married soon.\nB: Thank you."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "section": "speaking",
+    "sentence": "가: 올해 새해 계획을 세웠어요?\n나: 하고 싶은 것이 많지만 우선 운동을 하려고 해요.\n가: 몸이 건강해야 모든 일을 잘할 수 있으니까 좋은 계획이네요.\n나: 그렇지요? 쯔엉 씨는 어때요? 생각해 봤어요?\n가: 저는 올해 한국 운전면허증을 따려고 해요.\n나: 우와. 쯔엉 씨 계획도 멋지네요. 올해 꼭 성공했으면 좋겠어요.",
+    "meaning": "A: Have you made your New Year's plans?\nB: There are many things I want to do, but first I plan to exercise.\nA: That is a good plan, since you need to be healthy to do everything well.\nB: Right? What about you, Tzuong? Have you thought about it?\nA: I plan to get a Korean driver's license this year.\nB: Wow. Your plan is great too. I really hope you achieve it this year."
+  },
+  {
+    "level": "3A",
+    "unit": 3,
+    "section": "writing",
+    "sentence": "1. 외국어 배우기\n저는 외교관이 되는 것이 꿈입니다. 외국어를 잘해야 외교관이 될 수 있습니다.\n2. 마라톤 대회에 참가하기\n저는 달리는 것을 매우 좋아합니다. 오랜 시간 쉬지 않고 달리는 것이 쉬운 일은 아니나 매일 연습하면 잘할 수 있을 것입니다.\n3. 나의 집 짓기\n저는 2층 집을 짓고 싶습니다. 햇빛이 잘 들어오는 거실을 만들어서 가족들과 함께 즐겁게 시간을 보내고 싶습니다.",
+    "meaning": "1. Learning foreign languages\nMy dream is to become a diplomat. I need to be good at foreign languages to become one.\n2. Taking part in a marathon\nI really enjoy running. Running for a long time without resting is not easy, but I believe I can do well if I practice every day.\n3. Building my own house\nI want to build a two-story house. I would like a living room with plenty of sunlight where I can enjoy spending time with my family."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "강의",
+    "meaning": "lecture",
+    "example": "저는 학교에서 한국 역사 강의를 듣고 있습니다.",
+    "interpretation": "I'm taking a Korean history lecture at school."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "결심(하다)",
+    "meaning": "decision; to resolve",
+    "example": "올해부터는 매일 운동을 하기로 결심했어요.",
+    "interpretation": "I've decided to exercise every day starting this year."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "과정",
+    "meaning": "process",
+    "example": "이번 프로젝트는 진행하는 과정은 힘들었으나 그 결과는 무척 좋았습니다.",
+    "interpretation": "It was difficult to carry out this project, but the result was excellent."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "꾸준히",
+    "meaning": "consistently",
+    "example": "꾸준히 노력하면 좋은 결과를 얻을 수 있어요.",
+    "interpretation": "Consistent effort can bring good results."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "동영상",
+    "meaning": "video",
+    "example": "동영상 강의는 생각보다 재미있었다.",
+    "interpretation": "The video lecture was more interesting than I expected."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "부러워하다",
+    "meaning": "to envy",
+    "example": "내 동생은 친구의 새 노트북을 보고 무척 부러워했다.",
+    "interpretation": "My younger sibling was very envious of a friend's new laptop."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "부지런하다",
+    "meaning": "to be diligent",
+    "example": "민국 씨는 매우 부지런해서 새벽에는 운동을 하고 퇴근 후에는 외국어를 배워요.",
+    "interpretation": "Minguk is very diligent. He exercises at dawn and studies a foreign language after work."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "솜씨",
+    "meaning": "skill",
+    "example": "우리 어머니는 음식 솜씨가 좋으세요.",
+    "interpretation": "My mother is a good cook."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "실력",
+    "meaning": "ability; proficiency",
+    "example": "저는 아직 한국어 실력이 부족한 것 같아요.",
+    "interpretation": "I think my Korean still needs work."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "익숙하다",
+    "meaning": "to be accustomed to",
+    "example": "후안 씨는 아직 운전에 익숙하지 않아요.",
+    "interpretation": "Juan isn't used to driving yet."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "익히다",
+    "meaning": "to learn; to master",
+    "example": "사비나 씨는 일을 하면서 한글 서류를 만드는 방법을 익혔습니다.",
+    "interpretation": "Sabina learned how to prepare documents in Korean on the job."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "자기",
+    "meaning": "one's own",
+    "example": "지수는 자기 방에서 공부를 하고 있어요.",
+    "interpretation": "Jisu is studying in her own room."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "자기 계발",
+    "meaning": "self-improvement",
+    "example": "많은 직장인들이 퇴근 후에 자기 계발을 하고 있다.",
+    "interpretation": "Many office workers spend time on self-improvement after work."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "전문적",
+    "meaning": "professional; specialized",
+    "example": "리사 씨는 사진을 전문적으로 배우고 있어요.",
+    "interpretation": "Lisa is studying photography professionally."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "직접",
+    "meaning": "personally; directly",
+    "example": "이건 제가 직접 만든 비누예요. 한번 써 보세요.",
+    "interpretation": "I made this soap myself. Give it a try."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "취향",
+    "meaning": "taste; preference",
+    "example": "저와 지수는 성격도 비슷하고 취향도 비슷해서 쉽게 친해졌어요.",
+    "interpretation": "Jisu and I became friends easily because we have similar personalities and tastes."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "특기",
+    "meaning": "special talent",
+    "example": "선이는 노래를 잘하는 특기를 살려서 가수가 됐어요.",
+    "interpretation": "Seoni put her talent for singing to use and became a singer."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "vocab": "최선을 다하다",
+    "meaning": "to do one's best",
+    "example": "우리 팀은 최선을 다했지만 이번 경기에 졌다.",
+    "interpretation": "Our team did its best but lost this game."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "grammar": "-는다",
+    "meaning": "Plain declarative ending; used in non-honorific speech or in writing without addressing the reader honorifically.",
+    "forms": [
+      {
+        "form": "-ㄴ다",
+        "example": "가: 숙제 많이 남았어? 아빠는 먼저 잔다.\n나: 네. 좀 남았어요. 먼저 주무세요.",
+        "interpretation": "A: Do you have much homework left? Dad is going to bed first.\nB: Yes, a little. Please go ahead and get some sleep."
+      },
+      {
+        "form": "-았다",
+        "example": "가: 엄마, 제 흰 원피스 못 보셨어요?\n나: 그 옷 엄마가 빨았다. 오늘은 다른 옷을 입어.",
+        "interpretation": "A: Mom, have you seen my white dress?\nB: I washed it. Wear something else today."
+      },
+      {
+        "form": "-는다",
+        "example": "나는 주말에 인터넷으로 수업을 듣는다.",
+        "interpretation": "I take classes online on weekends."
+      },
+      {
+        "form": "-다",
+        "example": "그 배우는 연기를 잘해서 인기가 많다.",
+        "interpretation": "That actor is popular because he acts well."
+      },
+      {
+        "form": "-했다",
+        "example": "지난 주말에 도서관에서 공부를 했다.",
+        "interpretation": "I studied at the library last weekend."
+      },
+      {
+        "form": "-을 것이다",
+        "example": "방학을 하면 부산으로 여행을 갈 것이다.",
+        "interpretation": "When vacation starts, I will travel to Busan."
+      },
+      {
+        "form": "-이다",
+        "example": "민국이는 운동선수이다.",
+        "interpretation": "Minguk is an athlete."
+      },
+      {
+        "form": "-이었다",
+        "example": "어제는 미카의 생일이었다.",
+        "interpretation": "Yesterday was Mika's birthday."
+      },
+      {
+        "form": "-지 않는다",
+        "example": "내 동생은 멀미가 심해서 배를 잘 타지 않는다.",
+        "interpretation": "My younger sibling gets severe motion sickness and rarely takes boats."
+      },
+      {
+        "form": "-지 않다",
+        "example": "어제 일을 다 끝내서 오늘은 바쁘지 않다.",
+        "interpretation": "I finished all my work yesterday, so I am not busy today."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "grammar": "-어지다",
+    "meaning": "To become; indicates a change into the state described by an adjective.",
+    "forms": [
+      {
+        "form": "-해지다",
+        "example": "꾸준히 운동을 하면 건강해져요.",
+        "interpretation": "You become healthier if you exercise regularly."
+      },
+      {
+        "form": "-워지다",
+        "example": "겨울이 되니까 날씨가 추워졌어요.",
+        "interpretation": "The weather turned cold as winter arrived."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "section": "listening",
+    "sentence": "가: 지훈아! 요새 출근 시간이 좀 빨라진 것 같다. 아침마다 어디 다녀?\n나: 응. 지난주부터 새벽에 컴퓨터 학원에 다니기 시작했어.\n가: 그래? 너 컴퓨터 잘하잖아. 근데 학원에 다녀?\n나: 회사에서 일하려면 좀 더 전문적으로 배워야 할 거 같아서.\n가: 아, 그래? 너 정말 부지런하다. 안 힘들어?\n나: 아침에 일찍 일어나는 게 좀 힘들지만 오랜만에 뭘 배우니까 기분이 좋아.",
+    "meaning": "A: Jihun! You seem to be leaving for work a little earlier these days. Where do you go every morning?\nB: Yes. I started taking early-morning classes at a computer academy last week.\nA: Really? You are already good with computers. Why are you taking classes?\nB: I think I need more specialized knowledge for my work at the company.\nA: Oh, really? You are so diligent. Is it not tiring?\nB: Getting up early is a little difficult, but it feels good to learn something again after a long time."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "section": "speaking",
+    "sentence": "요즘 어떤 자기 계발을 하고 있습니까?\n저는 요즘 커피와 관련된 자기 계발을 하고 있습니다. 저는 커피를 좋아해서 자주 마시고 유명한 카페에 가는 것도 좋아합니다.\n그런데 이렇게 커피를 마시기만 하는 것이 아니라 조금 더 전문적으로 알고 싶어져서 지난달부터 학원에 다니게 되었습니다. 지금은 선생님과 책으로 공부하고 있지만 다음 달부터는 직접 커피를 만들어 볼 것입니다. 모든 공부가 끝나면 시험을 보려고 합니다. 카페에서 일하시는 분들처럼 저도 제 커피를 직접 만들고 싶습니다.",
+    "meaning": "What are you doing for personal development these days?\nThese days, I am developing my knowledge and skills related to coffee. I like coffee, so I drink it often and enjoy visiting famous cafes.\nHowever, I wanted to do more than simply drink coffee and gain more specialized knowledge, so I started attending an academy last month. I am currently studying from books with my teacher, but starting next month I will try making coffee myself. After completing all the coursework, I plan to take an exam. Like the people who work in cafes, I want to make my own coffee."
+  },
+  {
+    "level": "3A",
+    "unit": 4,
+    "section": "writing",
+    "sentence": "지난 가을부터 ‘장금이 요리 학원’에 다니고 있습니다.\n처음에는 음식 만드는 것에 익숙하지 않아서 조금 힘들었으나 시간이 지나면서 점점 재미있어졌습니다.\n선생님께서는 요리 방법을 천천히 잘 가르쳐 주셨습니다.\n3개월쯤 지난 지금, 예전보다 요리 실력이 더 좋아진 것 같습니다.\n요리를 배우고 싶어 하는 친구들에게 이 학원을 추천하고 싶습니다.",
+    "meaning": "I have been attending Janggeumi Cooking Academy since last fall.\nAt first, it was a little difficult because I was not used to cooking, but it gradually became more enjoyable.\nThe teacher explained the cooking methods slowly and clearly.\nNow, about three months later, I think my cooking skills have improved.\nI would like to recommend this academy to friends who want to learn to cook."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "관찰(하다)",
+    "meaning": "observation; to observe",
+    "example": "꽃이 피는 과정을 자세히 관찰하고 매일 관찰 일기를 썼다.",
+    "interpretation": "I observed closely how the flowers bloomed and kept a daily observation journal."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "문화재",
+    "meaning": "cultural heritage",
+    "example": "경주는 역사가 오래된 도시라서 문화재가 많다.",
+    "interpretation": "Gyeongju has a long history and is home to many cultural treasures."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "분위기",
+    "meaning": "atmosphere",
+    "example": "방에 꽃이 있으니까 분위기가 환해졌다.",
+    "interpretation": "The flowers brightened up the room."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "살펴보다",
+    "meaning": "to examine",
+    "example": "의사가 환자의 상처를 살펴보았다.",
+    "interpretation": "The doctor examined the patient's wound."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "유물",
+    "meaning": "artifact",
+    "example": "이 박물관에서는 조선 시대의 다양한 유물을 볼 수 있어요.",
+    "interpretation": "You can see a variety of Joseon-era artifacts at this museum."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "유적",
+    "meaning": "historic remains",
+    "example": "저 공사장에서 500년 전 유적이 발견됐어요.",
+    "interpretation": "Remains dating back 500 years were discovered at that construction site."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "유적지",
+    "meaning": "historic site",
+    "example": "이번 여행의 목적은 이 도시에 있는 유적지를 모두 돌아보는 거예요.",
+    "interpretation": "The purpose of this trip is to visit all the historic sites in this city."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "장면",
+    "meaning": "scene",
+    "example": "그 드라마의 마지막 장면은 정말 감동적이었어요.",
+    "interpretation": "The final scene of that drama was really moving."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "감상",
+    "meaning": "appreciation; viewing",
+    "example": "제 취미는 영화 감상이에요.",
+    "interpretation": "My hobby is watching movies."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "대중가요",
+    "meaning": "popular music",
+    "example": "요즘 한국의 대중가요가 세계적으로 인기가 많아요.",
+    "interpretation": "Korean pop music is popular around the world these days."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "무용",
+    "meaning": "dance",
+    "example": "한국 전통 무용 공연은 춤뿐만 아니라 아름다운 한복을 볼 수 있어서 좋았어요.",
+    "interpretation": "I enjoyed the traditional Korean dance performance because I could see the beautiful hanbok as well as the dancing."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "뮤지컬",
+    "meaning": "musical",
+    "example": "뮤지컬 배우는 노래도 잘하고 춤도 잘 춰야 합니다.",
+    "interpretation": "Musical actors need to be good at both singing and dancing."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "신나다",
+    "meaning": "to be excited",
+    "example": "바닷가에 간 아이들은 바다에 들어가기도 전에 이미 신난 모습이었다.",
+    "interpretation": "The children at the beach were excited even before they went into the water."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "vocab": "실망(하다)",
+    "meaning": "disappointment; to be disappointed",
+    "example": "좋아하는 가수의 공연이 취소되어 리사 씨가 크게 실망했다.",
+    "interpretation": "Lisa was very disappointed when her favorite singer's show was canceled."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "grammar": "-니?, -어라, -자, -는구나",
+    "meaning": "Non-honorific endings for questions, commands, suggestions, and exclamations, respectively.",
+    "forms": [
+      {
+        "form": "-니?",
+        "example": "수업 끝나고 시간 있니?",
+        "interpretation": "Do you have time after class?"
+      },
+      {
+        "form": "-니?",
+        "example": "너는 공포 영화를 잘 보니?",
+        "interpretation": "Can you handle watching horror movies?"
+      },
+      {
+        "form": "-어라",
+        "example": "집에 들어오면 먼저 손부터 씻어라.",
+        "interpretation": "Wash your hands first when you come home."
+      },
+      {
+        "form": "-아라",
+        "example": "오늘 집에 친척들이 오니까 일찍 들어와라.",
+        "interpretation": "Come home early because relatives are visiting today."
+      },
+      {
+        "form": "-지 마라",
+        "example": "넘어지니까 뛰지 마라.",
+        "interpretation": "Do not run; you might fall."
+      },
+      {
+        "form": "-자",
+        "example": "저녁에 학교 앞 식당에 가서 불고기를 먹자.",
+        "interpretation": "Let us have bulgogi for dinner at the restaurant in front of the school."
+      },
+      {
+        "form": "-자",
+        "example": "주말에 시간이 있으면 같이 공연을 보러 가자.",
+        "interpretation": "Let us go see a performance together this weekend if you have time."
+      },
+      {
+        "form": "-지 말자",
+        "example": "날씨가 추우니까 오늘은 산책을 하지 말자.",
+        "interpretation": "It is cold, so let us skip our walk today."
+      },
+      {
+        "form": "-는구나",
+        "example": "리사는 다양한 책을 참 많이 보는구나.",
+        "interpretation": "Lisa, you really do read many different books!"
+      },
+      {
+        "form": "-구나",
+        "example": "주말이라서 백화점에 사람이 많구나.",
+        "interpretation": "The department store is crowded because it is the weekend!"
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "grammar": "-더라",
+    "meaning": "Reports something personally experienced or learned in the past, in non-honorific speech.",
+    "forms": [
+      {
+        "form": "-더라",
+        "example": "미카 씨가 불고기를 잘 먹더라.",
+        "interpretation": "I noticed Mika really enjoyed the bulgogi."
+      },
+      {
+        "form": "-더라",
+        "example": "어제 저 영화를 봤는데 재미있더라.",
+        "interpretation": "I watched that movie yesterday, and it was fun."
+      },
+      {
+        "form": "-았더라",
+        "example": "샤오위가 머리를 짧게 잘랐더라.",
+        "interpretation": "I noticed Xiaoyu had cut her hair short."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "grammar": "-더군(요)",
+    "meaning": "Expresses a realization or exclamation about a past personal experience or discovery.",
+    "forms": [
+      {
+        "form": "-더군",
+        "example": "저 식당의 비빔밥이 아주 맛있더군.",
+        "interpretation": "I found the bibimbap at that restaurant very delicious."
+      },
+      {
+        "form": "-더군",
+        "example": "지훈이가 축구를 매우 잘하더군.",
+        "interpretation": "I found that Jihun plays soccer very well."
+      },
+      {
+        "form": "-었더군요",
+        "example": "리사가 정말 맛있는 케이크를 만들었더군요.",
+        "interpretation": "I found that Lisa had made a really delicious cake."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "grammar": "-다가",
+    "meaning": "While; indicates that another event occurs during an ongoing action.",
+    "forms": [
+      {
+        "form": "-다가",
+        "example": "잠을 자다가 무서운 꿈을 꿨어요.",
+        "interpretation": "I had a scary dream while sleeping."
+      },
+      {
+        "form": "-다가",
+        "example": "밥을 먹다가 실수로 혀를 깨물었어요.",
+        "interpretation": "I accidentally bit my tongue while eating."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "section": "listening",
+    "sentence": "가: 어제 뭐 했어?\n나: 나? 어제 친구랑 야구 경기 보러 경기장에 갔어.\n가: 와, 정말? 재미있었겠다.\n나: 응. 오랜만에 갔는데 우리 팀이 이겨서 정말 신나더라.\n가: 나도 야구 좋아하는데…….\n나: 야! 너도 야구를 좋아하는구나. 그럼 우리 다음 경기에 같이 가자.\n가: 그래. 그럼 경기 일정을 함께 찾아볼까?",
+    "meaning": "A: What did you do yesterday?\nB: Me? I went to the stadium with a friend to watch a baseball game.\nA: Wow, really? That must have been fun.\nB: Yes. It was my first time going in a while, and our team won, so it was really exciting.\nA: I like baseball too…\nB: Hey! So you like baseball too. Then let us go to the next game together.\nA: Sure. Shall we look up the game schedule together?",
+    "source_pages": [
+      224,
+      225
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "section": "speaking",
+    "sentence": "가: 어제 이수연 신곡 나온 거 알아? 벌써 음악 사이트에서 1위 했더라.\n나: 그래? 몰랐어. 너는 그 노래 들어 봤니?\n가: 응, 들어 봤지. 멜로디도 좋고 가사도 정말 아름답더라.\n나: 그렇구나. 나도 빨리 들어 보고 싶다.\n가: 너도 들으면 분명히 좋아할 거야.",
+    "meaning": "A: Did you know Lee Suyeon's new song came out yesterday? I saw that it has already reached number one on a music site.\nB: Really? I did not know. Have you heard it?\nA: Yes, I have. The melody is good, and the lyrics are really beautiful.\nB: I see. I want to listen to it soon too.\nA: I am sure you will like it when you hear it."
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "section": "writing",
+    "sentence": "지금까지 보지 못한 첫사랑 이야기.\n영화가 시작되는 순간 과거로 돌아가는 환상적인 경험을 하게 될 것이다.\n별점 ★★★★★",
+    "meaning": "A story of first love unlike any you have seen before.\nThe moment the movie begins, you will have a fantastic experience of returning to the past.\nRating: ★★★★★"
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "section": "writing",
+    "sentence": "중학교 때 추억을 생각하면서 2시간 기분 좋게 보냈다.\n별점 ★★★☆☆",
+    "meaning": "I spent two pleasant hours recalling my middle school memories.\nRating: ★★★☆☆"
+  },
+  {
+    "level": "3A",
+    "unit": 5,
+    "section": "writing",
+    "sentence": "은수가 수빈이를 잊지 못하는 이유를 이해할 수 없더군요.\n별점 한 개도 아까워요.\n별점 ☆☆☆☆☆",
+    "meaning": "I could not understand why Eunsu could not forget Subin.\nEven one star would be too generous.\nRating: ☆☆☆☆☆"
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "게임(하다)",
+    "meaning": "game; to play games",
+    "example": "요즘 휴대 전화로 게임을 하는 사람들이 많아요.",
+    "interpretation": "Many people play games on their phones these days."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "드라이브",
+    "meaning": "drive",
+    "example": "주말에 가족들과 함께 시외로 드라이브를 다녀왔어요.",
+    "interpretation": "I went for a drive out of town with my family over the weekend."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "소설",
+    "meaning": "novel",
+    "example": "어제 읽은 소설이 정말 재미있었어요.",
+    "interpretation": "The novel I read yesterday was really interesting."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "수집(하다)",
+    "meaning": "collecting; to collect",
+    "example": "우리 아버지는 취미로 우표를 수집해요.",
+    "interpretation": "My father collects stamps as a hobby."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "시",
+    "meaning": "poem",
+    "example": "우리 언니는 외우고 있는 시가 많아요.",
+    "interpretation": "My older sister knows many poems by heart."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "에어로빅",
+    "meaning": "aerobics",
+    "example": "저희 어머니는 아침마다 체육관에서 에어로빅을 배우세요.",
+    "interpretation": "My mother takes aerobics classes at the gym every morning."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "요가",
+    "meaning": "yoga",
+    "example": "요가를 하면 몸과 마음이 모두 건강해져요.",
+    "interpretation": "Yoga is good for both body and mind."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "자전거",
+    "meaning": "bicycle",
+    "example": "주말마다 자전거 동호회 회원들과 자전거를 타요.",
+    "interpretation": "I ride with my cycling club every weekend."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "조깅",
+    "meaning": "jogging",
+    "example": "매일 아침 한강 공원에서 조깅을 해요.",
+    "interpretation": "I jog in Hangang Park every morning."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "탁구",
+    "meaning": "table tennis",
+    "example": "고등학교 때 수업이 끝난 후에 친구들과 자주 탁구를 쳤다.",
+    "interpretation": "In high school I often played table tennis with my friends after class."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "문화 센터",
+    "meaning": "cultural center",
+    "example": "어제 아이와 문화 센터에 가서 떡 만들기를 했어요.",
+    "interpretation": "Yesterday I went to the cultural center with my child and we made rice cakes."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "시청(하다)",
+    "meaning": "viewing; to watch",
+    "example": "우리 가족은 저녁 식사 후에 거실에서 드라마를 시청해요.",
+    "interpretation": "My family watches dramas in the living room after dinner."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "스스로",
+    "meaning": "on one's own",
+    "example": "자신의 일을 남에게 미루지 말고 스스로 해라.",
+    "interpretation": "Do your own work instead of passing it on to others."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "여가 시간",
+    "meaning": "leisure time",
+    "example": "여가 시간에는 책을 읽거나 음악을 들어요.",
+    "interpretation": "In my free time, I read or listen to music."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "움직이다",
+    "meaning": "to move",
+    "example": "저는 쉬는 날 집에 가만히 있는 것보다 밖에 나가서 몸을 움직이는 것을 좋아해요.",
+    "interpretation": "On my days off, I prefer going out and being active to sitting at home."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "자격증",
+    "meaning": "certificate; qualification",
+    "example": "커피가 좋아서 공부를 시작했다가 바리스타 자격증까지 땄어요.",
+    "interpretation": "I started studying because I liked coffee and even earned a barista certificate."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "전문가",
+    "meaning": "expert",
+    "example": "세종학당 선생님들은 모두 한국어 교육 전문가예요.",
+    "interpretation": "The teachers at the King Sejong Institute are all experts in Korean language education."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "제작(하다)",
+    "meaning": "production; to produce",
+    "example": "저는 행사 계획을 짜고 가영 씨는 포스터를 제작했어요.",
+    "interpretation": "I planned the event and Gayeong made the poster."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "체험",
+    "meaning": "experience",
+    "example": "이 글은 작가의 체험을 바탕으로 쓴 글이다.",
+    "interpretation": "This piece is based on the author's own experience."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "촬영(하다)",
+    "meaning": "filming; to film",
+    "example": "이 영상은 내가 직접 촬영한 거야.",
+    "interpretation": "I filmed this video myself."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "vocab": "헬스클럽",
+    "meaning": "fitness club",
+    "example": "우리 동네 헬스클럽에는 여러 가지 운동 기구들이 많습니다.",
+    "interpretation": "Our neighborhood gym has many different kinds of exercise equipment."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "grammar": "-나 보다, -는가 보다",
+    "meaning": "Expresses a conjecture based on observed evidence; apparently or it seems.",
+    "forms": [
+      {
+        "form": "-나 보다",
+        "example": "리사 씨는 아는 것이 참 많아요. 책을 많이 읽나 봐요.",
+        "interpretation": "Lisa knows so much. She must read a lot."
+      },
+      {
+        "form": "-나 보다",
+        "example": "저 식당은 늘 손님이 많아요. 음식이 맛있나 봐요.",
+        "interpretation": "That restaurant always has many customers. The food must be good."
+      },
+      {
+        "form": "-ㄴ가 보다",
+        "example": "수아가 아까부터 계속 우네요. 배가 고픈가 봐요.",
+        "interpretation": "Sua has been crying for a while. She must be hungry."
+      },
+      {
+        "form": "-었나 보다",
+        "example": "예전에 이곳에는 유적지가 있었나 봐요.",
+        "interpretation": "There must have been a historic site here in the past."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "grammar": "-으니",
+    "meaning": "Introduces a cause, basis, or premise for the following statement.",
+    "forms": [
+      {
+        "form": "-니",
+        "example": "오랜만에 영화를 보니 정말 재미있었다.",
+        "interpretation": "Watching a movie for the first time in a while was really enjoyable."
+      },
+      {
+        "form": "-으니",
+        "example": "이 음식은 맛이 없으니 다음에는 시키지 말아요.",
+        "interpretation": "This dish does not taste good, so let us not order it next time."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "grammar": "-은 결과",
+    "meaning": "As a result of doing something.",
+    "forms": [
+      {
+        "form": "-은 결과",
+        "example": "그동안 열심히 치료를 받은 결과 병이 다 나았다.",
+        "interpretation": "As a result of diligently receiving treatment, I fully recovered."
+      },
+      {
+        "form": "-ㄴ 결과",
+        "example": "포기하지 않고 노력한 결과 꿈을 이룰 수 있었다.",
+        "interpretation": "As a result of working hard without giving up, I was able to achieve my dream."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "section": "listening",
+    "sentence": "가: 지연 씨, 토요일에 같이 영화 볼래요?\n나: 미안해요. 토요일은 좀 어려울 거 같아요.\n가: 아, 그래요? 약속이 있나 봐요.\n나: 그건 아니고요. 제가 주말에는 가구를 만들고 있어서요.\n가: 정말요? 그런 걸 어디에서 배웠어요?\n나: 작년에 문화 센터에서 배웠어요.\n가: 와! 가구 만드는 것은 어때요? 어렵지 않아요?\n나: 많이 어렵지 않아요. 선생님이 처음부터 하나하나 가르쳐 주셔서 재미있게 배웠어요.\n가: 보통 어떤 가구를 만들어요?\n나: 의자도 만들고 책상도 만들어요. 침대나 옷장처럼 큰 가구가 아니면 대부분 만들 수 있어요.\n가: 그래요? 지연 씨의 이야기를 들으니 저도 가구 제작을 한번 해 보고 싶네요.",
+    "meaning": "A: Jiyeon, would you like to watch a movie together on Saturday?\nB: I am sorry. Saturday might be difficult.\nA: Oh, really? You must have plans.\nB: It is not that. I make furniture on weekends.\nA: Really? Where did you learn to do that?\nB: I learned at a cultural center last year.\nA: Wow! What is making furniture like? Is it not difficult?\nB: It is not very difficult. The teacher taught me everything step by step from the beginning, so I enjoyed learning.\nA: What kind of furniture do you usually make?\nB: I make chairs and desks. I can make most things as long as they are not large pieces like beds or wardrobes.\nA: Really? Hearing your story makes me want to try making furniture too."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "section": "speaking",
+    "sentence": "가: 춤 배우는 거 재미있나 봐. 한 번도 안 빠지고 매주 가네.\n나: 응, 정말 재미있어. 관심 있으면 너도 같이 배우자.\n가: 나도 예전부터 관심은 있었는데…….\n나: 그럼, 잘됐네. 너도 같이 배우러 가자. 춤을 추면 몸을 많이 움직이게 되니 건강에 좋아. 그리고 스트레스도 풀려.\n가: 그래? 그럼 나도 한번 가 볼까?",
+    "meaning": "A: You must enjoy learning to dance. You go every week without missing a class.\nB: Yes, it is really fun. If you are interested, let us learn together.\nA: I have actually been interested for a while…\nB: Then that is great. Come learn with me. Dancing makes you move your body a lot, so it is good for your health. It also relieves stress.\nA: Really? Then maybe I should give it a try."
+  },
+  {
+    "level": "3A",
+    "unit": 6,
+    "section": "writing",
+    "sentence": "받는 사람: gayong@sejong.kr\n제목: 가영 씨에게\n가영 씨, 오랜만이에요.\n메일을 쓰면서 생각해 보니 정말 오랫동안 안부를 주고받지 않았더군요.\n잘 지내죠?\n저는 요즘 시 쓰기를 배우고 있어요.\n전부터 관심이 있었는데 마침 집 근처 문화센터에 시 쓰기 교실이 생겨서 시작하게 됐어요.\n시를 쓰는 것은 쉽지 않지만 정말 재미있어요.\n머릿속에 있는 생각을 아름다운 말로 표현하니 그런가 봐요.\n가영 씨는 요즘 재미있어하는 일 없어요?\n있으면 알려 주세요.",
+    "meaning": "To: gayong@sejong.kr\nSubject: To Gayeong\nGayeong, it has been a long time.\nAs I write this email, I realize that we have not caught up for a very long time.\nYou are doing well, right?\nThese days, I am learning to write poetry.\nI had been interested for a while, and a poetry class happened to open at the cultural center near my home, so I started taking it.\nWriting poetry is not easy, but it is really enjoyable.\nPerhaps that is because I express the thoughts in my head in beautiful words.\nIs there anything you are enjoying these days, Gayeong?\nIf so, please tell me about it."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "긴장(하다/되다)",
+    "meaning": "tension; to feel nervous",
+    "example": "말하기 시험을 볼 때 너무 긴장이 되어 제대로 대답하지 못했다.",
+    "interpretation": "I was so nervous during the speaking test that I could not answer properly."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "늦잠",
+    "meaning": "sleeping late; oversleeping",
+    "example": "나는 오늘 아침에 늦잠을 자서 수업에 지각했다.",
+    "interpretation": "I overslept this morning and was late for class."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "마음대로",
+    "meaning": "as one wishes",
+    "example": "뷔페에 가면 음식을 마음대로 골라 먹을 수 있다.",
+    "interpretation": "At a buffet, you can choose whatever food you want."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "목욕(하다)",
+    "meaning": "bath; to bathe",
+    "example": "따뜻한 물로 목욕을 해서 기분이 상쾌하다.",
+    "interpretation": "I feel refreshed after taking a warm bath."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "불안(하다/되다)",
+    "meaning": "anxiety; to feel anxious",
+    "example": "집의 가스레인지를 끄지 않고 나온 것 같아 지금 매우 불안해요.",
+    "interpretation": "I am very anxious because I think I left home without turning off the gas stove."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "상담",
+    "meaning": "consultation; counseling",
+    "example": "나는 선생님께 상담을 받으려고 시간 약속을 했다.",
+    "interpretation": "I made an appointment to consult my teacher."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "수다",
+    "meaning": "chatting",
+    "example": "스트레스를 받았을 때 친구와 수다를 떨면 기분이 좋아진다.",
+    "interpretation": "Chatting with a friend makes me feel better when I am stressed."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "수면",
+    "meaning": "sleep",
+    "example": "밤에 수면이 부족하면 낮에 졸기 쉽다.",
+    "interpretation": "If you do not get enough sleep at night, you are likely to feel drowsy during the day."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "안정되다",
+    "meaning": "to become calm or stable",
+    "example": "걱정되는 일이 있을 때 친구와 이야기하면 마음이 안정된다.",
+    "interpretation": "Talking with a friend calms me down when I am worried about something."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "여유",
+    "meaning": "spare time; room to relax",
+    "example": "지난주에 바쁜 일이 끝나서 요즘은 여유가 좀 있어요.",
+    "interpretation": "My busy work ended last week, so I have some spare time these days."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "우울(하다)",
+    "meaning": "depression; to feel down",
+    "example": "비도 오고 약속도 취소돼서 기분이 우울해요.",
+    "interpretation": "I feel down because it is raining and my plans were canceled."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "치료(하다)",
+    "meaning": "treatment; to treat",
+    "example": "나는 어제 갑자기 이가 아파서 병원에 가서 치료를 받았다.",
+    "interpretation": "Yesterday I suddenly had a toothache, so I went to a clinic for treatment."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "한숨",
+    "meaning": "sigh",
+    "example": "정우는 걱정되는 일이 있는 것처럼 한숨을 쉬었다.",
+    "interpretation": "Jeongu sighed as if something was worrying him."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "휴식",
+    "meaning": "rest",
+    "example": "바쁜 현대인에게는 휴식이 꼭 필요하다.",
+    "interpretation": "Rest is essential for busy people today."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "vocab": "숨을 쉬다",
+    "meaning": "to breathe",
+    "example": "감기 때문에 코가 막혀서 숨을 쉬는 것이 어렵다.",
+    "interpretation": "It is hard to breathe because my nose is blocked from a cold."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "grammar": "-느라고",
+    "meaning": "Indicates an action that is the cause or purpose of what follows.",
+    "forms": [
+      {
+        "form": "-느라고",
+        "example": "아까 자느라고 전화를 못 받았어요.",
+        "interpretation": "I could not answer the phone earlier because I was sleeping."
+      },
+      {
+        "form": "-느라고",
+        "example": "어제 시험공부를 하느라고 늦게 잤어요.",
+        "interpretation": "I went to bed late yesterday because I was studying for an exam."
+      },
+      {
+        "form": "-느라고",
+        "example": "친구 생일 선물을 사느라고 백화점에 다녀왔어요.",
+        "interpretation": "I went to the department store to buy a birthday present for a friend."
+      },
+      {
+        "form": "-느라고",
+        "example": "동생을 마중하느라고 기차역에 갔다 왔어요.",
+        "interpretation": "I went to the train station to meet my younger sibling."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "grammar": "-자마자",
+    "meaning": "As soon as; one event immediately follows another.",
+    "forms": [
+      {
+        "form": "-자마자",
+        "example": "리사는 밥을 먹자마자 커피를 마셨다.",
+        "interpretation": "Lisa drank coffee as soon as she finished eating."
+      },
+      {
+        "form": "-자마자",
+        "example": "대학교를 졸업하자마자 취직하고 싶어요.",
+        "interpretation": "I want to get a job as soon as I graduate from university."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "grammar": "-는 대신에",
+    "meaning": "Instead of; replaces one action with an alternative.",
+    "forms": [
+      {
+        "form": "-는 대신에",
+        "example": "밤이 너무 늦어서 친구에게 전화하는 대신에 이메일을 보냈어요.",
+        "interpretation": "It was too late at night, so I emailed my friend instead of calling."
+      },
+      {
+        "form": "-는 대신에",
+        "example": "오늘은 너무 피곤해서 음식을 만들어 먹는 대신에 외식하기로 했어요.",
+        "interpretation": "I am so tired today that I decided to eat out instead of cooking."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "grammar": "-어야지",
+    "meaning": "Only if; emphasizes a necessary condition for the following outcome.",
+    "forms": [
+      {
+        "form": "-아야지",
+        "example": "이 건물은 비밀번호를 알아야지 들어갈 수 있어요.",
+        "interpretation": "You need to know the access code to enter this building."
+      },
+      {
+        "form": "-어야지",
+        "example": "한국에서는 열여덟 살이 넘어야지 운전면허증을 딸 수 있어요.",
+        "interpretation": "In Korea, you have to be over eighteen to obtain a driver's license."
+      },
+      {
+        "form": "-해야지",
+        "example": "중요한 일정은 메모를 해야지 잊어버리지 않아요.",
+        "interpretation": "You need to write down important appointments so you do not forget them."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "section": "listening",
+    "sentence": "가: 여보세요.\n나: 사비나, 뭐 하고 있었어?\n가: 어, 후안. 지금 방 정리하고 있어.\n나: 방 정리? 이렇게 늦은 시간까지 방 정리를 하고 있어?\n가: 요새 일 때문에 스트레스가 좀 많아. 그런데 나는 이럴 때 정리를 하면 좀 좋아지는 것 같아.\n나: 그래도 밤이 너무 늦었으니까 이제 그만해. 쉬어야지 내일 또 일하러 가지. 안 그러면 스트레스가 더 쌓일 거야.\n가: 이것만 하고. 요새 일하느라 청소를 못했어.\n나: 적당히 했으면 너도 나처럼 이제 그만 누워서 쉬어. 그리고 내일 퇴근하고 나랑 영화나 보러 가자.",
+    "meaning": "A: Hello.\nB: Sabina, what were you doing?\nA: Oh, Juan. I am tidying my room now.\nB: Tidying your room? You are still tidying at this late hour?\nA: I have been quite stressed because of work lately. But when I feel like this, tidying seems to help me feel better.\nB: Still, it is very late, so stop now. You need to rest so you can go to work again tomorrow. Otherwise, your stress will build up even more.\nA: Just let me finish this. I have not been able to clean because I have been busy working.\nB: If you have done enough, stop now and lie down and rest like me. And let us go see a movie after work tomorrow."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "section": "speaking",
+    "sentence": "가: 이번 휴가 계획 세웠어요?\n나: 아니요, 아직 계획을 못 세웠어요. 요새 계속 출장을 다니느라고 너무 바빴어요. 휴가가 다음 주인데 생각도 못 해 봤어요.\n가: 그러면 어딘가 여행을 가는 대신에 집에서 쉬는 것이 좋겠네요. 그렇게 피곤할 때에는 집에서 푹 쉬는 게 제일 좋아요.\n나: 그렇죠?\n가: 네. 집에서 푹 쉬면서 그동안 바빠서 못 본 드라마를 찾아서 보면 어때요? 요새 재미있는 드라마가 많아요.\n나: 오, 그거 좋겠네요. 재미있는 드라마가 있으면 알려 주세요.",
+    "meaning": "A: Have you made plans for your vacation?\nB: No, not yet. I have been very busy going on business trips lately. My vacation is next week, but I have not even had time to think about it.\nA: Then it would be good to rest at home instead of traveling somewhere. When you are that tired, getting plenty of rest at home is best.\nB: Right?\nA: Yes. While resting at home, why not look for dramas you were too busy to watch? There are many good dramas these days.\nB: Oh, that sounds good. Let me know if you know any interesting ones."
+  },
+  {
+    "level": "3A",
+    "unit": 7,
+    "section": "writing",
+    "sentence": "제목: 어떻게 하면 좋을까요?\n안녕하세요. 저는 33살 남자 직장인입니다.\n저는 평일에 일 때문에 몹시 바쁩니다. 퇴근 시간이 되어도 일을 끝내지 못하는 경우가 많습니다. 그래서 회사에 남아 2~3시간 정도 일을 더 합니다.\n그리고 퇴근 후에는 집에 도착하자마자 자격증 공부를 합니다. 직업 때문에 필요한 자격증 공부라서 꼭 해야 합니다. 휴일에도 편하게 쉬지 못하고 공부를 하는 날이 많습니다.\n그런데 이런 날들이 계속되니 너무 피곤하고 우울합니다.\n저는 어떻게 하면 좋을까요?",
+    "meaning": "Title: What should I do?\nHello. I am a 33-year-old male office worker.\nI am extremely busy with work on weekdays. I often cannot finish my work by the end of the workday, so I stay at the office and work for another two or three hours.\nAfter work, I start studying for a certification as soon as I get home. I need this certification for my job, so I have to study. Even on days off, I often study instead of relaxing.\nHowever, as these days continue, I feel very tired and depressed.\nWhat should I do?"
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "다운로드(하다)",
+    "meaning": "download; to download",
+    "example": "온라인 수업 교재는 자료실에서 다운로드해 주세요.",
+    "interpretation": "Please download the online class materials from the resources section."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "댓글",
+    "meaning": "comment; reply",
+    "example": "궁금한 것은 인터넷 게시판에 댓글로 남겨 주세요.",
+    "interpretation": "Please leave any questions as comments on the online bulletin board."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "등록(하다)",
+    "meaning": "registration; to register",
+    "example": "인터넷 카페에서 활동하려면 먼저 회원 등록을 해야 합니다.",
+    "interpretation": "You must register as a member before participating in an online community."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "메시지",
+    "meaning": "message",
+    "example": "내가 지금 전화를 못 받으니까 휴대 전화로 메시지를 보내 줘.",
+    "interpretation": "I cannot answer the phone right now, so send me a text message."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "발전(하다)",
+    "meaning": "development; to develop",
+    "example": "과학의 발전으로 사람들의 생활이 편리해졌어요.",
+    "interpretation": "Advances in science have made people's lives more convenient."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "알리다",
+    "meaning": "to inform; to let someone know",
+    "example": "선생님이 학생들에게 시험 일정을 알려 주었다.",
+    "interpretation": "The teacher told the students the exam schedule."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "업로드(하다)",
+    "meaning": "upload; to upload",
+    "example": "이번 행사 사진은 홈페이지에 업로드했으니 확인해 보세요.",
+    "interpretation": "I uploaded photos of this event to the website, so please take a look."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "에스엔에스(SNS)",
+    "meaning": "social networking services; social media",
+    "example": "사람들은 멀리 떨어져 있는 사람과 에스엔에스를 통해서 소식을 주고받는다.",
+    "interpretation": "People exchange news with those far away through social media."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "온라인",
+    "meaning": "online",
+    "example": "저희 회사의 제품은 온라인으로도 주문하실 수 있습니다.",
+    "interpretation": "You can also order our company's products online."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "온라인 강의",
+    "meaning": "online lecture; online class",
+    "example": "요즘은 요가 같은 운동도 온라인 강의로 배울 수 있게 되었다.",
+    "interpretation": "These days, even exercises such as yoga can be learned through online classes."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "올리다",
+    "meaning": "to post; to upload",
+    "example": "신입 회원 모집 글은 대한 씨가 홈페이지에 올려 주세요.",
+    "interpretation": "Daehan, please post the new member recruitment notice on the website."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "vocab": "첨부 파일",
+    "meaning": "attachment",
+    "example": "자세한 내용은 이메일의 첨부 파일을 열어서 확인해 주시기 바랍니다.",
+    "interpretation": "Please open the email attachment for details."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "grammar": "-어야겠-",
+    "meaning": "Expresses a strong intention or the need for something to be done.",
+    "forms": [
+      {
+        "form": "-아야겠-",
+        "example": "내일이 오빠 생일이니까 오늘 미리 선물을 사야겠어요.",
+        "interpretation": "Tomorrow is my older brother's birthday, so I should buy a present today."
+      },
+      {
+        "form": "-줘야겠-",
+        "example": "친구가 빌려준 책을 빨리 읽고 돌려줘야겠어요.",
+        "interpretation": "I should finish reading the book my friend lent me and return it soon."
+      },
+      {
+        "form": "-해야겠-",
+        "example": "앞으로 수업이 끝나면 도서관에 가서 공부해야겠어요.",
+        "interpretation": "From now on, I should go to the library to study after class."
+      },
+      {
+        "form": "-아야겠-",
+        "example": "민국 씨가 기침을 계속 하는 걸 보니 병원에 가야겠어요.",
+        "interpretation": "Minguk keeps coughing, so it seems he needs to go to the hospital."
+      },
+      {
+        "form": "-어야겠-",
+        "example": "날씨가 추우니까 다들 나갈 때 두꺼운 옷을 입어야겠어요.",
+        "interpretation": "It is cold, so everyone should wear warm clothes when going out."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "grammar": "-을 텐데",
+    "meaning": "Gives the speaker's assumption as the background or premise for a following statement.",
+    "forms": [
+      {
+        "form": "-ㄹ 텐데",
+        "example": "짐이 많아서 무거울 텐데 제가 좀 들어 줄까요?",
+        "interpretation": "You have a lot of luggage, so it must be heavy. Shall I carry some for you?"
+      },
+      {
+        "form": "-ㄹ 텐데",
+        "example": "운동하느라 목이 마를 텐데 물 좀 드세요.",
+        "interpretation": "You must be thirsty from exercising. Have some water."
+      },
+      {
+        "form": "-을 텐데",
+        "example": "오시느라 힘드셨을 텐데 얼른 들어와서 앉으세요.",
+        "interpretation": "You must be tired from the journey. Please come in and sit down."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "grammar": "요",
+    "meaning": "A particle added to words or phrases to show politeness toward the listener.",
+    "forms": [
+      {
+        "form": "-요",
+        "example": "엄마, 지수가요. 갑자기요. 저한테요. 화를 냈어요.",
+        "interpretation": "Mom, Jisu suddenly got angry with me."
+      },
+      {
+        "form": "-요",
+        "example": "백화점에서요. 오늘부터 세일을 해요. 우리 빨리 가 봐요. 빨리요.",
+        "interpretation": "The department store has a sale starting today. Let us hurry over. Quickly!"
+      },
+      {
+        "form": "-요",
+        "example": "가: 한국에서 가 보고 싶은 여행지가 있어요?\n나: 제주도요. 한국에서 제일 유명한 관광지잖아요.",
+        "interpretation": "A: Is there a place in Korea you would like to visit?\nB: Jeju Island. It is the most famous tourist destination in Korea, you know."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "section": "listening",
+    "sentence": "가: 미카 씨, 뭐 보고 있어요?\n나: ‘유쾌한 민우 씨’의 동영상요. 유명한 블로그 중 하나잖아요.\n가: 아, 저도 이 사람 알아요.\n나: 어쩌면 이렇게 재미있을까요? 특별한 것도 없는데. 그냥 자신의 일상생활을 찍어서 올린 거잖아요.\n가: 바로 그 점이 다른 동영상과 다른 점 아닐까요? 사람들은 이런 일상생활을 보여 주는 동영상을 통해 다른 사람의 생활을 구경하면서 결국 자신의 하루를 들여다보는 거예요. 그러면서 남들도 나와 별로 다르지 않은 것을 확인하는 거죠.\n나: 이런 영상들을 보고 있으면 저도 한번 만들어 보고 싶어져요. 제 일상으로도 영상을 만들 수 있을 것 같아서요.\n가: 그럼 우리도 오늘부터 우리의 일상을 찍어서 올려 볼까요?\n나: 좋아요. 블로그에 영상을 올리려면 좋은 카메라부터 사야겠어요.\n가: 비쌀 텐데 괜찮겠어요? 우선 휴대 전화 카메라로 찍고 다음에 사요.",
+    "meaning": "A: Mika, what are you watching?\nB: A video by Cheerful Minu. It is one of the famous blogs, you know.\nA: Oh, I know him too.\nB: How can it be so entertaining? There is nothing special about it. He just films his daily life and posts it.\nA: Is that not exactly what makes it different from other videos? Through videos showing everyday life, people watch how others live and ultimately reflect on their own day. In doing so, they see that other people are not so different from themselves.\nB: Watching these videos makes me want to try making one too. I think I could make videos about my own daily life.\nA: Then shall we start filming and posting our daily lives today?\nB: Good idea. I should buy a good camera first if I am going to post videos on a blog.\nA: It will probably be expensive. Will that be all right? Let us film with our phone cameras first and buy one later."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "section": "speaking",
+    "sentence": "가: 사비나 씨, 뭐 했어요?\n나: 엄마하고 컴퓨터로 영상 통화했어요.\n가: 어머니하고 자주 통화해요?\n나: 일주일에 세 번 정도요.\n가: 외국에 있으면 부모님 생각이 많이 날 텐데 영상 통화를 하면 얼굴을 볼 수 있어서 좋을 것 같아요.\n나: 맞아요. 인터넷 덕분에 멀리 떨어져 있는 가족들과 바로 옆에 있는 것처럼 이야기할 수 있어서 정말 좋아요.\n가: 그렇겠네요. 저는 부모님께서 근처에 사시는데도 부모님께 한참 동안 연락을 못 드렸네요. 얼른 전화해 봐야겠어요.\n나: 그럼 가영 씨도 영상 통화를 해 보세요. 부모님께서 더 반가워하실 거예요.",
+    "meaning": "A: Sabina, what were you doing?\nB: I had a video call with my mom on the computer.\nA: Do you talk with your mother often?\nB: About three times a week.\nA: You must miss your parents a lot when you are abroad. It must be nice to see their faces on a video call.\nB: That is right. Thanks to the internet, I can talk with my family far away as if they were right beside me. It is wonderful.\nA: I can imagine. Even though my parents live nearby, I have not contacted them for quite a while. I should call them soon.\nB: Then try a video call too, Gayeong. Your parents will be even happier to hear from you."
+  },
+  {
+    "level": "3A",
+    "unit": 8,
+    "section": "writing",
+    "sentence": "<여행 정보 관련 애플리케이션 중에서 이것이 가장 좋아요.>\n제가 이 애플리케이션을 선택한 이유는 다른 사람들의 평가가 좋았기 때문입니다.\n여러 기능을 알기 쉽게 표시했기 때문에 특별한 설명이 없어도 사용하는 것이 어렵지 않았습니다.\n또한 여행지 정보를 빠르고 쉽게 찾을 수 있어서 여행을 하는 동안 정말 편리하게 사용했습니다.\n그런데 한 가지 아쉬운 점이 있습니다. 좋은 정보를 찾았을 때 그것을 따로 저장하는 기능이 없어서 불편했습니다. 저장 기능이 없으니까 정보가 필요할 때마다 새로 찾아야 합니다.\n이것만 있으면 여행 계획을 세울 때 훨씬 편할 텐데 지금은 없어서 아쉽습니다.\n앞으로도 잘 사용하겠습니다. 다른 사람들에게도 많이 추천하겠습니다.\n감사합니다.",
+    "meaning": "<This is the best travel information app.>\nI chose this app because other users gave it good reviews.\nIts features were clearly labeled, so it was not difficult to use even without special instructions.\nIt also let me find destination information quickly and easily, which made it very useful during my trip.\nHowever, there is one drawback. When I found useful information, there was no feature to save it separately, which was inconvenient. Without a save feature, I have to search again whenever I need the information.\nIf it had this feature, planning trips would be much easier. It is a shame that it does not have it yet.\nI will continue using the app and recommend it to many other people.\nThank you."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "내성적",
+    "meaning": "introverted",
+    "example": "저는 내성적이어서 다른 사람들 앞에서 말을 잘 못해요.",
+    "interpretation": "I am introverted, so I find it hard to speak in front of others."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "농담",
+    "meaning": "joke",
+    "example": "반 친구들은 쯔엉의 농담을 듣고 크게 웃었다.",
+    "interpretation": "The classmates laughed loudly at Tzuong's joke."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "밝다",
+    "meaning": "to be cheerful; bright",
+    "example": "미카 씨는 성격이 밝아서 같이 있으면 기분이 좋아져요.",
+    "interpretation": "Mika is cheerful, so being with her lifts my spirits."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "사교적",
+    "meaning": "sociable",
+    "example": "지연 씨는 사교적이어서 어디에서나 친구를 잘 사귀어요.",
+    "interpretation": "Jiyeon is sociable and makes friends easily wherever she goes."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "적극적",
+    "meaning": "proactive; enthusiastic",
+    "example": "나타샤는 어려운 친구가 있으면 적극적으로 도와준다.",
+    "interpretation": "Natasha actively helps friends who are having difficulties."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "조용하다",
+    "meaning": "to be quiet",
+    "example": "제 친구는 조용한 성격이지만 저랑 있을 때는 말을 많이 해요.",
+    "interpretation": "My friend is quiet but talks a lot when we are together."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "활발하다",
+    "meaning": "to be outgoing; lively",
+    "example": "리사는 성격이 활발해서 친구들에게 인기가 많다.",
+    "interpretation": "Lisa is outgoing and popular with her friends."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "유머가 있다",
+    "meaning": "to have a sense of humor",
+    "example": "제 동생은 유머가 있어서 재미있는 이야기를 잘해요.",
+    "interpretation": "My younger sibling has a sense of humor and tells funny stories well."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "깔끔하다",
+    "meaning": "to be neat; clean",
+    "example": "미카 씨가 새로 산 옷은 디자인이 깔끔하고 예뻤어요.",
+    "interpretation": "The clothes Mika bought had a neat, pretty design."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "(안경, 반지) 끼다",
+    "meaning": "to wear (glasses, a ring)",
+    "example": "나타샤 씨는 눈이 나빠서 안경을 껴요.",
+    "interpretation": "Natasha wears glasses because her eyesight is poor."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "단정하다",
+    "meaning": "to be neat; tidy",
+    "example": "나타샤 씨는 언제나 옷을 단정하게 입어요.",
+    "interpretation": "Natasha always dresses neatly."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "(가방) 들다",
+    "meaning": "to carry (a bag)",
+    "example": "저는 오늘 검은색 가방을 들 거예요.",
+    "interpretation": "I will carry a black bag today."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "(넥타이, 스카프) 매다",
+    "meaning": "to tie; to wear (a tie, scarf)",
+    "example": "민국 씨가 파란색 넥타이를 매고 있어요.",
+    "interpretation": "Minguk is wearing a blue tie."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "(안경, 모자, 우산) 쓰다",
+    "meaning": "to wear (glasses, a hat); to use (an umbrella)",
+    "example": "빨간색 우산을 쓰고 있는 사람이 가영 씨예요.",
+    "interpretation": "The person holding the red umbrella is Gayeong."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "(시계, 팔찌) 차다",
+    "meaning": "to wear (a watch, bracelet)",
+    "example": "부부가 같은 시계를 차고 있다.",
+    "interpretation": "The couple are wearing matching watches."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "표정",
+    "meaning": "facial expression",
+    "example": "샤오위는 매우 즐거운 표정으로 웃었다.",
+    "interpretation": "Xiaoyu smiled with a very happy expression."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "미소를 짓다",
+    "meaning": "to smile",
+    "example": "엄마는 우리를 보면서 항상 미소를 짓고 있어요.",
+    "interpretation": "Mom always smiles when she looks at us."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "vocab": "액세서리(귀걸이, 목걸이, 팔찌)를 하다",
+    "meaning": "to wear accessories (earrings, a necklace, a bracelet)",
+    "example": "리사 씨는 예쁜 귀걸이와 목걸이를 하고 있어요.",
+    "interpretation": "Lisa is wearing pretty earrings and a necklace."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "grammar": "-었었-",
+    "meaning": "Marks a past situation that differs from the present or no longer continues.",
+    "forms": [
+      {
+        "form": "-었었-",
+        "example": "한국에 있을 때는 김치찌개를 자주 먹었었습니다.",
+        "interpretation": "When I was in Korea, I used to eat kimchi stew often."
+      },
+      {
+        "form": "-았었-",
+        "example": "저는 어렸을 때 나이가 비슷한 다른 아이들보다 키가 작았었어요.",
+        "interpretation": "When I was young, I was shorter than other children around my age."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "grammar": "-어 보이다",
+    "meaning": "To look or seem; expresses an impression based on appearance.",
+    "forms": [
+      {
+        "form": "-어 보이다",
+        "example": "청바지를 입으니까 다리가 길어 보여요.",
+        "interpretation": "Your legs look long in jeans."
+      },
+      {
+        "form": "-아 보이다",
+        "example": "기분이 좋아 보이는데 무슨 좋은 일 있어요?",
+        "interpretation": "You look happy. Did something good happen?"
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "grammar": "-거든",
+    "meaning": "Provides the speaker's reason or explanation for the preceding statement.",
+    "forms": [
+      {
+        "form": "-거든",
+        "example": "가: 빵 먹을래?\n나: 아니. 배불러. 좀 아까 밥 먹었거든.",
+        "interpretation": "A: Would you like some bread?\nB: No, I am full. I ate a little while ago."
+      },
+      {
+        "form": "-거든요",
+        "example": "가: 후안 씨 생일 선물로 왜 책을 샀어요?\n나: 후안 씨가 책을 좋아하거든요.",
+        "interpretation": "A: Why did you buy a book for Juan's birthday?\nB: Because he likes books."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "section": "listening",
+    "sentence": "가: 이건 언제 찍은 사진이야?\n나: 이거? 고등학생 때 찍은 사진이야.\n가: 어느 쪽이 너야?\n나: 왼쪽.\n가: 고등학생 때는 안경을 썼어?\n나: 응. 지금은 렌즈를 끼지만 그때는 안경을 썼었어.\n가: 그렇구나. 근데 오른쪽에 있는 사람은 너랑 아주 비슷해 보이네.\n나: 얘는 내 사촌이거든. 고등학생 때 같은 학교에 다녔어.",
+    "meaning": "A: When was this photo taken?\nB: This one? It was taken when I was in high school.\nA: Which one is you?\nB: The one on the left.\nA: Did you wear glasses in high school?\nB: Yes. I wear contact lenses now, but I wore glasses back then.\nA: I see. The person on the right looks a lot like you.\nB: That is because this is my cousin. We went to the same high school."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "section": "speaking",
+    "sentence": "안녕하세요?\n제 이름은 김가영입니다.\n저는 성격이 매우 활발합니다.\n처음 만난 사람들과 이야기하는 것을 좋아합니다.\n그리고 다른 사람들을 도와주는 것도 좋아합니다.\n고등학생 때는 봉사 동아리에서 활동을 했었습니다.",
+    "meaning": "Hello.\nMy name is Kim Gayeong.\nI am very outgoing.\nI enjoy talking with people I have just met.\nI also like helping other people.\nWhen I was in high school, I was active in a volunteer club."
+  },
+  {
+    "level": "3A",
+    "unit": 9,
+    "section": "writing",
+    "sentence": "나와 가장 친한 친구의 이름은 김미라이다.\n우리는 고등학생 때 처음 만났다.\n미라의 첫인상은 조금 차가워 보였었다.\n그런데 실제로는 친절하고 밝은 성격이다.\n힘든 일이 있는 친구들에게 미라는 힘이 되는 말을 많이 해 준다.\n나도 미라에게 위로를 많이 받았다.\n미라는 나에게 정말 둘도 없는 좋은 친구이다.",
+    "meaning": "My best friend's name is Kim Mira.\nWe first met in high school.\nMy first impression of Mira was that she seemed a little cold.\nIn fact, however, she is kind and cheerful.\nMira offers many encouraging words to friends who are having a hard time.\nShe has comforted me a great deal too.\nMira is a truly irreplaceable friend to me."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "가능하다",
+    "meaning": "to be possible",
+    "example": "저는 한 번에 두 가지 일을 하는 것이 가능해요.",
+    "interpretation": "I can do two things at once."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "관찰력",
+    "meaning": "powers of observation",
+    "example": "쯔엉 씨는 관찰력이 좋아서 그림을 잘 그려요.",
+    "interpretation": "Tzuong has good powers of observation and draws well."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "기억력",
+    "meaning": "memory",
+    "example": "저는 기억력이 나빠서 중요한 일을 자주 잊어버려요.",
+    "interpretation": "I have a poor memory, so I often forget important things."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "(악기를) 다루다",
+    "meaning": "to play (a musical instrument)",
+    "example": "나타샤 씨는 무슨 악기를 다룰 수 있어요?",
+    "interpretation": "Natasha, what instruments can you play?"
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "재능",
+    "meaning": "talent",
+    "example": "지훈 씨는 외국어에 재능이 있어서 여러 나라의 말을 할 수 있어요.",
+    "interpretation": "Jihun has a talent for foreign languages and can speak several languages."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "집중(하다)",
+    "meaning": "concentration; to concentrate",
+    "example": "저는 공부를 할 때 주변이 시끄러우면 집중이 안 돼요.",
+    "interpretation": "I cannot concentrate on studying when it is noisy around me."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "호기심",
+    "meaning": "curiosity",
+    "example": "가영 씨는 호기심이 많아서 질문이 많아요.",
+    "interpretation": "Gayeong is very curious and asks many questions."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "대단하다",
+    "meaning": "to be impressive; great",
+    "example": "리사 씨, 정말 발표를 잘하네요. 대단해요.",
+    "interpretation": "Lisa, you are really good at giving presentations. That is impressive."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "뛰어나다",
+    "meaning": "to be outstanding; to excel",
+    "example": "샤오위는 다른 사람들보다 운동 능력이 뛰어나요.",
+    "interpretation": "Xiaoyu is more athletic than other people."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "마음씨",
+    "meaning": "disposition; heart",
+    "example": "샤오위 씨는 어려운 사람을 보면 도와주는 착한 마음씨를 가졌어요.",
+    "interpretation": "Xiaoyu has a kind heart and helps people in need."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "배려심",
+    "meaning": "consideration for others",
+    "example": "미카 씨는 배려심이 깊어서 친구들이 좋아합니다.",
+    "interpretation": "Mika is very considerate, so her friends like her."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "부족하다",
+    "meaning": "to be insufficient; to be lacking",
+    "example": "저는 아직 부족한 점이 많습니다. 많이 도와주세요.",
+    "interpretation": "I still have many shortcomings. Please give me plenty of help."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "서투르다",
+    "meaning": "to be unskilled; clumsy",
+    "example": "사비나는 한국말이 서툴러서 실수할 때가 있다.",
+    "interpretation": "Sabina is not fluent in Korean, so she sometimes makes mistakes."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "성실하다",
+    "meaning": "to be diligent; conscientious",
+    "example": "후안 씨는 성실해서 회사에 한 번도 지각한 적이 없어요.",
+    "interpretation": "Juan is diligent and has never been late for work."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "예의",
+    "meaning": "manners; courtesy",
+    "example": "어른들께 말할 때는 예의를 잘 지켜야 한다.",
+    "interpretation": "You should be polite when speaking to elders."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "존경(하다)",
+    "meaning": "respect; to respect",
+    "example": "명숙 씨는 가족들에게서 사랑과 존경을 받고 있어요.",
+    "interpretation": "Myeongsuk is loved and respected by her family."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "책임감",
+    "meaning": "sense of responsibility",
+    "example": "민국 씨는 책임감이 강해서 좋은 아버지가 될 거예요.",
+    "interpretation": "Minguk has a strong sense of responsibility and will be a good father."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "vocab": "태도",
+    "meaning": "attitude",
+    "example": "정우는 수업 태도가 좋아서 선생님들께 자주 칭찬을 받았다.",
+    "interpretation": "Jeongu was often praised by his teachers for his good attitude in class."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "grammar": "-는 편이다",
+    "meaning": "Tends to; is relatively; places something broadly in a category without making an absolute claim.",
+    "forms": [
+      {
+        "form": "-는 편이다",
+        "example": "쯔엉 씨는 컴퓨터를 좀 다루는 편이에요.",
+        "interpretation": "Tzuong is fairly good with computers."
+      },
+      {
+        "form": "-은 편이다",
+        "example": "리사 씨는 모든 일에 호기심이 많은 편이다.",
+        "interpretation": "Lisa tends to be curious about everything."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "grammar": "같이",
+    "meaning": "Like; compares something to a characteristic associated with a noun.",
+    "forms": [
+      {
+        "form": "-같이",
+        "example": "나타샤는 가수같이 노래를 잘해요.",
+        "interpretation": "Natasha sings well, like a professional singer."
+      },
+      {
+        "form": "-같이",
+        "example": "외출에서 돌아온 언니의 손이 얼음같이 차가웠다.",
+        "interpretation": "My older sister's hands were as cold as ice when she came back from going out."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "grammar": "이면",
+    "meaning": "Links two or more nouns on equal terms, often listing areas in which someone or something excels.",
+    "forms": [
+      {
+        "form": "-면",
+        "example": "민국 씨는 청소면 청소, 요리면 요리 못하는 집안일이 없어요.",
+        "interpretation": "Whether it is cleaning or cooking, there is no household task Minguk cannot do."
+      },
+      {
+        "form": "-이면",
+        "example": "그 가수는 노래면 노래, 춤이면 춤 뭐 하나 부족한 것이 없다.",
+        "interpretation": "Whether singing or dancing, that singer lacks nothing."
+      }
+    ]
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "section": "listening",
+    "sentence": "가: 쯔엉 씨는 한국 사람같이 한국어를 잘하네요.\n나: 아니에요. 저는 그렇게 잘하는 편이 아니에요.\n가: 쯔엉 씨는 못하는 게 뭐예요? 컴퓨터면 컴퓨터, 한국어면 한국어. 정말 대단해요.\n나: 한국어는 아직 부족한 게 많아요. 앞으로도 많이 가르쳐 주세요.\n가: 제가 아는 거면 다 가르쳐 줄게요.",
+    "meaning": "A: Tzuong, you speak Korean as well as a Korean person.\nB: Not at all. I am not that good.\nA: Is there anything you cannot do? Whether it is computers or Korean, you are really impressive.\nB: I still have many shortcomings in Korean. Please keep teaching me.\nA: I will teach you everything I know."
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "section": "speaking",
+    "sentence": "가: 수정 선배는 정말 운동선수같이 달리기를 잘하네요.\n나: 맞아요. 동아리 다른 선배들보다 더 빨리 뛰네요.\n가: 그렇죠? 수정 선배는 전공 공부도 잘해요. 공부면 공부, 운동이면 운동. 정말 못하는 게 없는 것 같아요.\n나: 저는 운동을 좀 못하는 편이라 수정 선배가 정말 부러워요.\n가: 우리 부러워하지만 말고 연습을 좀 해 볼까요?",
+    "meaning": "A: Sujeong really runs well, like an athlete.\nB: That is right. She runs faster than the other senior members of our club.\nA: Right? Sujeong also does well in her major. Whether studying or sports, there seems to be nothing she cannot do.\nB: I am not very good at sports, so I really envy her.\nA: Instead of just envying her, shall we practice a little?"
+  },
+  {
+    "level": "3A",
+    "unit": 10,
+    "section": "writing",
+    "sentence": "제가 존경하는 사람은 저희 할아버지입니다.\n저희 할아버지는 매우 부지런한 의사였습니다.\n병원에서 열심히 일을 하셨고 집에 와서는 좋은 아버지로 아이들을 돌보셨습니다.\n그리고 제가 어렸을 때 저를 많이 사랑해 주셨습니다.\n할아버지는 자신의 일이면 일, 아이들 교육이면 교육 모든 일에 뛰어나셔서 가족들에게 많은 사랑과 존경을 받으셨습니다.",
+    "meaning": "The person I respect is my grandfather.\nMy grandfather was a very hardworking doctor.\nHe worked hard at the hospital and, when he came home, cared for his children as a good father.\nHe also gave me a great deal of love when I was young.\nWhether in his work or his children's education, my grandfather excelled at everything and was greatly loved and respected by his family."
+  }
+]

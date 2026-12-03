@@ -1,0 +1,62 @@
+[
+  {
+    "file": "kolla_m2",
+    "url": "https://zenodo.org/records/16908784/files/KoLLA_multi-refs.m2?download=1",
+    "sha256": "d848bac8095bf4280e9c8f6bb7ef2733434cf0eb2c2977d34fd4a0eb6c061ed4",
+    "bytes": 349760
+  },
+  {
+    "file": "kolla_v2_FB.csv",
+    "url": "https://zenodo.org/records/16908784/files/FB.csv?download=1",
+    "sha256": "0f5e2fb7e27ad4a43b2d065c1889a26c207c6ef8eda48f22e00ebf70c00d03b2",
+    "bytes": 2082
+  },
+  {
+    "file": "kolla_v2_FI.csv",
+    "url": "https://zenodo.org/records/16908784/files/FI.csv?download=1",
+    "sha256": "d2712084234e618d02ea303ca065078dc440e899ed19c6d6e290b4000aac05fb",
+    "bytes": 2086
+  },
+  {
+    "file": "kolla_v2_HB.csv",
+    "url": "https://zenodo.org/records/16908784/files/HB.csv?download=1",
+    "sha256": "09874de6496bae42ff005d42271b1df5e10b38048999661526256cce0b1380d7",
+    "bytes": 2082
+  },
+  {
+    "file": "kolla_v2_HI.csv",
+    "url": "https://zenodo.org/records/16908784/files/HI.csv?download=1",
+    "sha256": "1ccc6f2fa049e42bb126bb1a0239a6390f864b0af31a6e92b096c485dd589f16",
+    "bytes": 2082
+  },
+  {
+    "file": "l2k_jsonl",
+    "url": "https://raw.githubusercontent.com/NLPxL2Korean/L2K-ARG/main/L2K-ARG.jsonl",
+    "sha256": "106e6c6d8547e545ef2e4b8e7e533f264f5caeb99d16b2fbda078a391e5ba853",
+    "bytes": 4613564
+  },
+  {
+    "file": "l2k_scores",
+    "url": "https://raw.githubusercontent.com/NLPxL2Korean/L2K-ARG/main/metadata_writing_scores.csv",
+    "sha256": "b8cd14e3ad98ad3ac9feaa40dd92a2cd4129b01e2ba59c33c05c79c97e145d2c",
+    "bytes": 12731
+  },
+  {
+    "file": "l2k_rubric",
+    "url": "https://raw.githubusercontent.com/NLPxL2Korean/L2K-ARG/main/writing_scoring_rubric.pdf",
+    "sha256": "0391838af95170fd97023805cc2ced8333631ad7eb75aff3047fb11aa744d438",
+    "bytes": 99226
+  },
+  {
+    "file": "l2k_ctest",
+    "url": "https://raw.githubusercontent.com/NLPxL2Korean/L2K-ARG/main/metadata_c-test.csv",
+    "sha256": "e05d756ffcc3ce54c976bd7ed4871b6cae14e23f7cf417229baf35cdf6581280",
+    "bytes": 11774
+  },
+  {
+    "file": "l2k_readme",
+    "url": "https://raw.githubusercontent.com/NLPxL2Korean/L2K-ARG/main/README.md",
+    "sha256": "9c35ce34de19f7a494deefac07a178efcb01552675d099ab24a8496e76c41ec4",
+    "bytes": 3565
+  }
+]
